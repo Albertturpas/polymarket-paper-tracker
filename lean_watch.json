@@ -1,112 +1,398 @@
 {
- "updated_et": "2026-11-28 05:29:57 EST",
- "updated_at": 1795861797.48572,
- "count": 4,
+ "updated_et": "2026-11-28 22:58:31 EST",
+ "updated_at": 1795924689.3354928,
+ "count": 15,
  "by_league": {
-  "NCAAB": 3,
-  "CFB": 1
+  "ITF": 8,
+  "NCAAB": 7
  },
  "games": [
   {
-   "key": "cbb-wkent-ill-2026-11-27",
-   "market_id": "7006444",
+   "key": "itf-uygung1-muzini1-2026-11-29",
+   "market_id": "7426721",
    "tokens": [
-    "1236506896130526325301312460316615297442995703349986211111952623028379148466",
-    "72547487314173890586461396699588130382218122515322764547113056304876274534122"
+    "97643343818009995371270958928176608563682829372845038845354178735882890590384",
+    "101359595300483013695094096165007369407156651408277454152029462961474355878567"
    ],
-   "token": "72547487314173890586461396699588130382218122515322764547113056304876274534122",
-   "fav": "Illinois Fighting Illini",
-   "pregame": 0.988,
-   "start": 1795820400.0,
-   "start_et": "2026-11-27 18:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-wkent-ill-2026-11-27",
-   "league": "NCAAB",
-   "title": "Western Kentucky Hilltoppers vs. Illinois Fighting Illini",
+   "token": "97643343818009995371270958928176608563682829372845038845354178735882890590384",
+   "fav": "Noa Krznaric Uygungul",
+   "pregame": 0.915,
+   "start": 1795935600.0,
+   "start_et": "2026-11-29 02:00:00 EST",
+   "url": "https://polymarket.com/event/itf-uygung1-muzini1-2026-11-29",
+   "league": "ITF",
+   "title": "W50 Heraklion: Noa Krznaric Uygungul vs Helena Muzinic",
    "outcomes": [
-    "Western Kentucky Hilltoppers",
-    "Illinois Fighting Illini"
+    "Noa Krznaric Uygungul",
+    "Helena Muzinic"
    ],
-   "eslug": "cbb-wkent-ill-2026-11-27",
-   "screened_et": "2026-11-26 21:27:11 EST",
-   "screened_at": 1795746402.3048775,
+   "eslug": "itf-uygung1-muzini1-2026-11-29",
+   "screened_et": "2026-11-28 22:58:31 EST",
+   "screened_at": 1795924689.3354928,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-bowlgr-ind-2026-11-27",
-   "market_id": "7006449",
+   "key": "itf-chatzi2-pescuc1-2026-11-29",
+   "market_id": "7426727",
    "tokens": [
-    "33804843774726040251543263534839329822594980252341887059360028401608690651948",
-    "5840280505611762407723496094141141926173925632375763169364770847307441384844"
+    "34693402818534589868255967506791740851336122047386387499689137003225455553061",
+    "80916560041597524143029912712764377878381977159538713141831531342630942350195"
    ],
-   "token": "5840280505611762407723496094141141926173925632375763169364770847307441384844",
-   "fav": "Indiana Hoosiers",
-   "pregame": 0.9655,
-   "start": 1795820400.0,
-   "start_et": "2026-11-27 18:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-bowlgr-ind-2026-11-27",
-   "league": "NCAAB",
-   "title": "Bowling Green Falcons vs. Indiana Hoosiers",
+   "token": "80916560041597524143029912712764377878381977159538713141831531342630942350195",
+   "fav": "Cristina PESCUCCI",
+   "pregame": 0.905,
+   "start": 1795939200.0,
+   "start_et": "2026-11-29 03:00:00 EST",
+   "url": "https://polymarket.com/event/itf-chatzi2-pescuc1-2026-11-29",
+   "league": "ITF",
+   "title": "W50 Heraklion: Eleni Chatziavraam vs Cristina PESCUCCI",
    "outcomes": [
-    "Bowling Green Falcons",
-    "Indiana Hoosiers"
+    "Eleni Chatziavraam",
+    "Cristina PESCUCCI"
    ],
-   "eslug": "cbb-bowlgr-ind-2026-11-27",
-   "screened_et": "2026-11-26 21:27:11 EST",
-   "screened_at": 1795746402.3048775,
+   "eslug": "itf-chatzi2-pescuc1-2026-11-29",
+   "screened_et": "2026-11-28 22:58:31 EST",
+   "screened_at": 1795924689.3354928,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-oak-hou-2026-11-27",
-   "market_id": "7006472",
+   "key": "itf-ogescu1-poulka1-2026-11-29",
+   "market_id": "7426728",
    "tokens": [
-    "103691008277361218673297155815799758340570417088385325173004878591191475247294",
-    "60928707596861164834559162653868085560316060422843667589094613123869225972586"
+    "103607920186835136543158317639683796966845555922724145332931062818180738779505",
+    "36798918950597549732379392171751286806916396976912737216346440616707855004186"
    ],
-   "token": "60928707596861164834559162653868085560316060422843667589094613123869225972586",
-   "fav": "Houston Cougars",
-   "pregame": 0.98,
-   "start": 1795825800.0,
-   "start_et": "2026-11-27 19:30:00 EST",
-   "url": "https://polymarket.com/event/cbb-oak-hou-2026-11-27",
-   "league": "NCAAB",
-   "title": "Oakland Golden Grizzlies vs. Houston Cougars",
+   "token": "103607920186835136543158317639683796966845555922724145332931062818180738779505",
+   "fav": "Simona Ogescu",
+   "pregame": 0.9415,
+   "start": 1795941000.0,
+   "start_et": "2026-11-29 03:30:00 EST",
+   "url": "https://polymarket.com/event/itf-ogescu1-poulka1-2026-11-29",
+   "league": "ITF",
+   "title": "W50 Heraklion: Simona Ogescu vs Maria Eleni Poulka",
    "outcomes": [
-    "Oakland Golden Grizzlies",
-    "Houston Cougars"
+    "Simona Ogescu",
+    "Maria Eleni Poulka"
    ],
-   "eslug": "cbb-oak-hou-2026-11-27",
-   "screened_et": "2026-11-26 21:27:11 EST",
-   "screened_at": 1795746402.3048775,
+   "eslug": "itf-ogescu1-poulka1-2026-11-29",
+   "screened_et": "2026-11-28 22:58:31 EST",
+   "screened_at": 1795924689.3354928,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cfb-wvir-utah-2026-11-27",
-   "market_id": "7050114",
+   "key": "itf-valava1-chudej1-2026-11-29",
+   "market_id": "7426733",
    "tokens": [
-    "49760708663865436634459562420058121936280775024313500775095679673083487230124",
-    "74106191470611100574192679908476462424612256819342935459649137538344052386565"
+    "10531835869100138148135965137965452648588372570664714644154282532921335154233",
+    "38293333266645343604545335197623261664273030874110186292169202430721314427279"
    ],
-   "token": "74106191470611100574192679908476462424612256819342935459649137538344052386565",
-   "fav": "Utah",
-   "pregame": 0.945,
-   "start": 1795831200.0,
-   "start_et": "2026-11-27 21:00:00 EST",
-   "url": "https://polymarket.com/event/cfb-wvir-utah-2026-11-27",
-   "league": "CFB",
-   "title": "West Virginia vs. Utah",
+   "token": "38293333266645343604545335197623261664273030874110186292169202430721314427279",
+   "fav": "Mia Chudejova",
+   "pregame": 0.966,
+   "start": 1795942800.0,
+   "start_et": "2026-11-29 04:00:00 EST",
+   "url": "https://polymarket.com/event/itf-valava1-chudej1-2026-11-29",
+   "league": "ITF",
+   "title": "W50 Heraklion: Niovi Valavani vs Mia Chudejova",
    "outcomes": [
-    "West Virginia",
-    "Utah"
+    "Niovi Valavani",
+    "Mia Chudejova"
    ],
-   "eslug": "cfb-wvir-utah-2026-11-27",
-   "screened_et": "2026-11-26 21:27:11 EST",
-   "screened_at": 1795746402.3048775,
+   "eslug": "itf-valava1-chudej1-2026-11-29",
+   "screened_et": "2026-11-28 22:58:31 EST",
+   "screened_at": 1795924689.3354928,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-mazzon2-sakell3-2026-11-29",
+   "market_id": "7426734",
+   "tokens": [
+    "27199261792187669044391270599604636710482566074071913408390115955879036190146",
+    "94680627662286959596285538680020718245814080455469632128524495187142095802573"
+   ],
+   "token": "27199261792187669044391270599604636710482566074071913408390115955879036190146",
+   "fav": "Emma Mazzoni",
+   "pregame": 0.95,
+   "start": 1795942800.0,
+   "start_et": "2026-11-29 04:00:00 EST",
+   "url": "https://polymarket.com/event/itf-mazzon2-sakell3-2026-11-29",
+   "league": "ITF",
+   "title": "W50 Heraklion: Emma Mazzoni vs Alexandra Sakellaridi",
+   "outcomes": [
+    "Emma Mazzoni",
+    "Alexandra Sakellaridi"
+   ],
+   "eslug": "itf-mazzon2-sakell3-2026-11-29",
+   "screened_et": "2026-11-28 22:58:31 EST",
+   "screened_at": 1795924689.3354928,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-seraph1-jaeger1-2026-11-29",
+   "market_id": "7426735",
+   "tokens": [
+    "99444140496819228613182511976791788776226563330243931937534768537733024845851",
+    "102974613040437299058078097850220689491478411632060804540666605582784221225365"
+   ],
+   "token": "102974613040437299058078097850220689491478411632060804540666605582784221225365",
+   "fav": "Estella Jaeger",
+   "pregame": 0.95,
+   "start": 1795942800.0,
+   "start_et": "2026-11-29 04:00:00 EST",
+   "url": "https://polymarket.com/event/itf-seraph1-jaeger1-2026-11-29",
+   "league": "ITF",
+   "title": "W50 Heraklion: Marilyn Seraphidou vs Estella Jaeger",
+   "outcomes": [
+    "Marilyn Seraphidou",
+    "Estella Jaeger"
+   ],
+   "eslug": "itf-seraph1-jaeger1-2026-11-29",
+   "screened_et": "2026-11-28 22:58:31 EST",
+   "screened_at": 1795924689.3354928,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-mandel2-manesh1-2026-11-29",
+   "market_id": "7426744",
+   "tokens": [
+    "73196171357676794514190992718640087443161102754972499632511431127782744868916",
+    "76576979739433856285208228345367522892162729791082263738791628650168666246615"
+   ],
+   "token": "73196171357676794514190992718640087443161102754972499632511431127782744868916",
+   "fav": "Katerina Mandelikova",
+   "pregame": 0.94,
+   "start": 1795948200.0,
+   "start_et": "2026-11-29 05:30:00 EST",
+   "url": "https://polymarket.com/event/itf-mandel2-manesh1-2026-11-29",
+   "league": "ITF",
+   "title": "W50 Heraklion: Katerina Mandelikova vs Polina Maneshina",
+   "outcomes": [
+    "Katerina Mandelikova",
+    "Polina Maneshina"
+   ],
+   "eslug": "itf-mandel2-manesh1-2026-11-29",
+   "screened_et": "2026-11-28 22:58:31 EST",
+   "screened_at": 1795924689.3354928,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-peer2-bougou1-2026-11-29",
+   "market_id": "7428398",
+   "tokens": [
+    "73090116777441894181023792977607431627982570338014974914767924130961155583585",
+    "47404128862219117014671209049078250722244773208705220537248007424525243743900"
+   ],
+   "token": "47404128862219117014671209049078250722244773208705220537248007424525243743900",
+   "fav": "Hanna Bougouffa",
+   "pregame": 0.9,
+   "start": 1795955400.0,
+   "start_et": "2026-11-29 07:30:00 EST",
+   "url": "https://polymarket.com/event/itf-peer2-bougou1-2026-11-29",
+   "league": "ITF",
+   "title": "W50 Selva Gardena: Lisa Peer vs Hanna Bougouffa",
+   "outcomes": [
+    "Lisa Peer",
+    "Hanna Bougouffa"
+   ],
+   "eslug": "itf-peer2-bougou1-2026-11-29",
+   "screened_et": "2026-11-28 22:58:31 EST",
+   "screened_at": 1795924689.3354928,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-cans-illchi-2026-11-29",
+   "market_id": "7058060",
+   "tokens": [
+    "9881542724825086558784769238885036703668599753809957281754825521804172564518",
+    "56710347695314151455476827320378758962013016154691857145344364573118690537773"
+   ],
+   "token": "56710347695314151455476827320378758962013016154691857145344364573118690537773",
+   "fav": "UIC Flames",
+   "pregame": 0.9715,
+   "start": 1795977000.0,
+   "start_et": "2026-11-29 13:30:00 EST",
+   "url": "https://polymarket.com/event/cbb-cans-illchi-2026-11-29",
+   "league": "NCAAB",
+   "title": "Canisius Golden Griffins vs. UIC Flames",
+   "outcomes": [
+    "Canisius Golden Griffins",
+    "UIC Flames"
+   ],
+   "eslug": "cbb-cans-illchi-2026-11-29",
+   "screened_et": "2026-11-28 22:58:31 EST",
+   "screened_at": 1795924689.3354928,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-iupui-tulsa-2026-11-29",
+   "market_id": "7058109",
+   "tokens": [
+    "103942019647943987381085652954180162878637289296945505992985247031723391382551",
+    "112083308042557480963661595858123903963063568507901814148864711238990207699820"
+   ],
+   "token": "112083308042557480963661595858123903963063568507901814148864711238990207699820",
+   "fav": "Tulsa Golden Hurricane",
+   "pregame": 0.91,
+   "start": 1795978800.0,
+   "start_et": "2026-11-29 14:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-iupui-tulsa-2026-11-29",
+   "league": "NCAAB",
+   "title": "IU Indy Jaguars vs. Tulsa Golden Hurricane",
+   "outcomes": [
+    "IU Indy Jaguars",
+    "Tulsa Golden Hurricane"
+   ],
+   "eslug": "cbb-iupui-tulsa-2026-11-29",
+   "screened_et": "2026-11-28 22:58:31 EST",
+   "screened_at": 1795924689.3354928,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-wbd-oregst-2026-11-29",
+   "market_id": "7058121",
+   "tokens": [
+    "92812660845630417876875869878787439241576674715647034428246214128698231861825",
+    "61703938876322423335999429298432193539607988807739503458652158808260686861267"
+   ],
+   "token": "61703938876322423335999429298432193539607988807739503458652158808260686861267",
+   "fav": "Oregon State Beavers",
+   "pregame": 0.96,
+   "start": 1795980600.0,
+   "start_et": "2026-11-29 14:30:00 EST",
+   "url": "https://polymarket.com/event/cbb-wbd-oregst-2026-11-29",
+   "league": "NCAAB",
+   "title": "Milwaukee Panthers vs. Oregon State Beavers",
+   "outcomes": [
+    "Milwaukee Panthers",
+    "Oregon State Beavers"
+   ],
+   "eslug": "cbb-wbd-oregst-2026-11-29",
+   "screened_et": "2026-11-28 22:58:31 EST",
+   "screened_at": 1795924689.3354928,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-tenst-okst-2026-11-29",
+   "market_id": "7058048",
+   "tokens": [
+    "113877046879703986811889880903913603571197299552307088655793353843988449586117",
+    "74545917071564462647845278114082753441853797251855752407122880655599640499617"
+   ],
+   "token": "74545917071564462647845278114082753441853797251855752407122880655599640499617",
+   "fav": "Oklahoma State Cowboys",
+   "pregame": 0.9765,
+   "start": 1795982400.0,
+   "start_et": "2026-11-29 15:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-tenst-okst-2026-11-29",
+   "league": "NCAAB",
+   "title": "Tennessee State Tigers vs. Oklahoma State Cowboys",
+   "outcomes": [
+    "Tennessee State Tigers",
+    "Oklahoma State Cowboys"
+   ],
+   "eslug": "cbb-tenst-okst-2026-11-29",
+   "screened_et": "2026-11-28 22:58:31 EST",
+   "screened_at": 1795924689.3354928,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-uwf-flst-2026-11-29",
+   "market_id": "7058068",
+   "tokens": [
+    "94560320780367199165844170820797156653202943017774423404416716196228683359763",
+    "108138381989174402688618505387673309647293659377411523953580667743279052362332"
+   ],
+   "token": "108138381989174402688618505387673309647293659377411523953580667743279052362332",
+   "fav": "Florida State Seminoles",
+   "pregame": 0.9885,
+   "start": 1795982400.0,
+   "start_et": "2026-11-29 15:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-uwf-flst-2026-11-29",
+   "league": "NCAAB",
+   "title": "West Florida Argonauts vs. Florida State Seminoles",
+   "outcomes": [
+    "West Florida Argonauts",
+    "Florida State Seminoles"
+   ],
+   "eslug": "cbb-uwf-flst-2026-11-29",
+   "screened_et": "2026-11-28 22:58:31 EST",
+   "screened_at": 1795924689.3354928,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-mdes-longwd-2026-11-29",
+   "market_id": "7058072",
+   "tokens": [
+    "69502953931296198903134280119651513198157303576190573255782905968222127345622",
+    "54434209576384575523959365463493477811157005392080575438722055534609036063418"
+   ],
+   "token": "54434209576384575523959365463493477811157005392080575438722055534609036063418",
+   "fav": "Longwood Lancers",
+   "pregame": 0.91,
+   "start": 1795982400.0,
+   "start_et": "2026-11-29 15:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-mdes-longwd-2026-11-29",
+   "league": "NCAAB",
+   "title": "Maryland Eastern Shore Hawks vs. Longwood Lancers",
+   "outcomes": [
+    "Maryland Eastern Shore Hawks",
+    "Longwood Lancers"
+   ],
+   "eslug": "cbb-mdes-longwd-2026-11-29",
+   "screened_et": "2026-11-28 22:58:31 EST",
+   "screened_at": 1795924689.3354928,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-port-stan-2026-11-29",
+   "market_id": "7058056",
+   "tokens": [
+    "46653599972295725616769748248320952802119076091214538647150523680885430827054",
+    "91068760595047333513191800729788146621523832074674797082700367424017268847159"
+   ],
+   "token": "91068760595047333513191800729788146621523832074674797082700367424017268847159",
+   "fav": "Stanford Cardinal",
+   "pregame": 0.935,
+   "start": 1795986000.0,
+   "start_et": "2026-11-29 16:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-port-stan-2026-11-29",
+   "league": "NCAAB",
+   "title": "Portland Pilots vs. Stanford Cardinal",
+   "outcomes": [
+    "Portland Pilots",
+    "Stanford Cardinal"
+   ],
+   "eslug": "cbb-port-stan-2026-11-29",
+   "screened_et": "2026-11-28 22:58:31 EST",
+   "screened_at": 1795924689.3354928,
    "bet": false,
    "settled": false,
    "recorded": false
