@@ -1,20 +1,5 @@
 {
  "games": {
-  "cfb-wvir-utah-2026-11-27": {
-   "title": "West Virginia vs. Utah",
-   "league": "CFB",
-   "start": 1795831200.0,
-   "market_id": "7050114",
-   "fav": "Utah",
-   "token": "74106191470611100574192679908476462424612256819342935459649137538344052386565",
-   "pregame": 0.945,
-   "recorded": 1795832165.338194,
-   "recorded_et": "2026-11-27 21:16:05 EST",
-   "url": "https://polymarket.com/event/cfb-wvir-utah-2026-11-27",
-   "bet": false,
-   "settled": false,
-   "below_since": null
-  },
   "cbb-mont-arzst-2026-11-30": {
    "title": "Montana Grizzlies vs. Arizona State Sun Devils",
    "league": "NCAAB",
@@ -226,6 +211,6 @@
    "below_since": null
   }
  },
- "last_run_et": "2026-11-30 20:58:08 EST",
- "last_lean_check_et": "2026-11-30 20:58:08 EST"
+ "last_run_et": "2026-12-01 13:34:49 EST",
+ "last_lean_check_et": "2026-12-01 13:34:49 EST"
 }
