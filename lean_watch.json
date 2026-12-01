@@ -1,116 +1,12 @@
 {
- "updated_et": "2026-11-30 07:13:13 EST",
- "updated_at": 1796040766.1808443,
- "count": 15,
+ "updated_et": "2026-11-30 20:58:08 EST",
+ "updated_at": 1796090288.3730676,
+ "count": 11,
  "by_league": {
-  "ITF": 10,
+  "ITF": 6,
   "NCAAB": 5
  },
  "games": [
-  {
-   "key": "itf-kuhl1-costap1-2026-11-30",
-   "market_id": "7456081",
-   "tokens": [
-    "62422354639378550669199855975132795081350293645656616703145600660202129524645",
-    "73486203615866817860716148310026192042302430185047582589421480800919332528550"
-   ],
-   "token": "62422354639378550669199855975132795081350293645656616703145600660202129524645",
-   "fav": "Carolina Kuhl",
-   "pregame": 0.945,
-   "start": 1796041646.873,
-   "start_et": "2026-11-30 07:27:26 EST",
-   "url": "https://polymarket.com/event/itf-kuhl1-costap1-2026-11-30",
-   "league": "ITF",
-   "title": "W50 Selva Gardena: Carolina Kuhl vs Anna Costaperaria",
-   "outcomes": [
-    "Carolina Kuhl",
-    "Anna Costaperaria"
-   ],
-   "eslug": "itf-kuhl1-costap1-2026-11-30",
-   "screened_et": "2026-11-30 07:13:13 EST",
-   "screened_at": 1796040766.1808443,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "itf-bowers2-fu3-2026-11-30",
-   "market_id": "7461796",
-   "tokens": [
-    "73565693614997365020790038063728608755114625354987331548663168656235550616189",
-    "59710479996148015038464637175042901916365283439232866752348758842342431715028"
-   ],
-   "token": "73565693614997365020790038063728608755114625354987331548663168656235550616189",
-   "fav": "Ashton Bowers",
-   "pregame": 0.955,
-   "start": 1796043600.0,
-   "start_et": "2026-11-30 08:00:00 EST",
-   "url": "https://polymarket.com/event/itf-bowers2-fu3-2026-11-30",
-   "league": "ITF",
-   "title": "W50 Punta Cana: Ashton Bowers vs Kairrie Fu",
-   "outcomes": [
-    "Ashton Bowers",
-    "Kairrie Fu"
-   ],
-   "eslug": "itf-bowers2-fu3-2026-11-30",
-   "screened_et": "2026-11-30 07:13:13 EST",
-   "screened_at": 1796040766.1808443,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "itf-garcia12-artome1-2026-11-30",
-   "market_id": "7461797",
-   "tokens": [
-    "62640244949690839552948471743945517532313327701026330338656427759804574640345",
-    "63893423399619968038897824097996370280573881734348175125828091112246676508722"
-   ],
-   "token": "62640244949690839552948471743945517532313327701026330338656427759804574640345",
-   "fav": "Julia Garcia",
-   "pregame": 0.935,
-   "start": 1796043600.0,
-   "start_et": "2026-11-30 08:00:00 EST",
-   "url": "https://polymarket.com/event/itf-garcia12-artome1-2026-11-30",
-   "league": "ITF",
-   "title": "W50 Punta Cana: Julia Garcia vs Aleksandrina Artomenko",
-   "outcomes": [
-    "Julia Garcia",
-    "Aleksandrina Artomenko"
-   ],
-   "eslug": "itf-garcia12-artome1-2026-11-30",
-   "screened_et": "2026-11-30 07:13:13 EST",
-   "screened_at": 1796040766.1808443,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "itf-wirges1-kaler1-2026-11-30",
-   "market_id": "7461798",
-   "tokens": [
-    "81040894449980105665508359521518205719721956897705200053853489903437396039350",
-    "104055308307258453071742559610313864250810624523622161454252988486578413359199"
-   ],
-   "token": "81040894449980105665508359521518205719721956897705200053853489903437396039350",
-   "fav": "Angelina Wirges",
-   "pregame": 0.96,
-   "start": 1796043600.0,
-   "start_et": "2026-11-30 08:00:00 EST",
-   "url": "https://polymarket.com/event/itf-wirges1-kaler1-2026-11-30",
-   "league": "ITF",
-   "title": "W50 Punta Cana: Angelina Wirges vs Nalah Kaler",
-   "outcomes": [
-    "Angelina Wirges",
-    "Nalah Kaler"
-   ],
-   "eslug": "itf-wirges1-kaler1-2026-11-30",
-   "screened_et": "2026-11-30 07:13:13 EST",
-   "screened_at": 1796040766.1808443,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
   {
    "key": "itf-pereir2-vyas1-2026-11-30",
    "market_id": "7461799",
@@ -354,7 +250,7 @@
    ],
    "token": "59144927757769053925033909497520589096046064997486209784265268454803100413125",
    "fav": "Arizona State Sun Devils",
-   "pregame": 0.9725,
+   "pregame": 0.9655,
    "start": 1796090400.0,
    "start_et": "2026-11-30 21:00:00 EST",
    "url": "https://polymarket.com/event/cbb-mont-arzst-2026-11-30",
@@ -369,7 +265,10 @@
    "screened_at": 1796040766.1808443,
    "bet": false,
    "settled": false,
-   "recorded": false
+   "recorded": true,
+   "recorded_at": 1796090288.3730676,
+   "recorded_et": "2026-11-30 20:58:08 EST",
+   "qualifies": true
   },
   {
    "key": "cbb-colmb-stjohn-2026-12-01",

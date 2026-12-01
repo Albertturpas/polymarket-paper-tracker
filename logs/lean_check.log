@@ -58,3 +58,6 @@
 2026-11-28 05:29:57 EST start check
 2026-11-28 05:29:57 EST done {"watch": 4, "recorded_pregame": 0, "live_checked": 0, "new_bets": 0, "settlements": 0, "open_bets": 0}
 {"event": "lean_check", "ok": true, "paper": true, "run_et": "2026-11-28 05:29:57 EST", "watch": 4, "recorded_pregame": 0, "live_checked": 0, "new_bets": 0, "settlements": 0, "open_bets": 0, "errors": []}
+2026-11-30 20:58:08 EST start check
+2026-11-30 20:58:08 EST done {"watch": 11, "recorded_pregame": 1, "live_checked": 0, "new_bets": 0, "settlements": 0, "open_bets": 0}
+{"event": "lean_check", "ok": true, "paper": true, "run_et": "2026-11-30 20:58:08 EST", "watch": 11, "recorded_pregame": 1, "live_checked": 0, "new_bets": 0, "settlements": 0, "open_bets": 0, "errors": []}
