@@ -1,33 +1,414 @@
 {
- "updated_et": "2026-12-01 13:34:49 EST",
- "updated_at": 1796150089.3190916,
- "count": 1,
+ "updated_et": "2026-12-03 12:21:18 EST",
+ "updated_at": 1796318476.9804575,
+ "count": 15,
  "by_league": {
+  "ITF": 13,
+  "Counter-Strike": 1,
   "NCAAB": 1
  },
  "games": [
   {
-   "key": "cbb-colmb-stjohn-2026-12-01",
-   "market_id": "7110427",
+   "key": "itf-mcgary1-nagel1-2026-12-03",
+   "market_id": "7547195",
    "tokens": [
-    "111520961673278457334510609351915759341495499132676117135213502260854003487598",
-    "787717654315266364226135996929862114073696740199772815672217661990659455630"
+    "568277512326542015977097971474578031541170023430054022381982924024750014464",
+    "568277512326542015977097971474578031541170023430054022381982924024750014465"
    ],
-   "token": "787717654315266364226135996929862114073696740199772815672217661990659455630",
-   "fav": "St. John's Red Storm",
-   "pregame": 0.981,
-   "start": 1796167800.0,
-   "start_et": "2026-12-01 18:30:00 EST",
-   "url": "https://polymarket.com/event/cbb-colmb-stjohn-2026-12-01",
-   "league": "NCAAB",
-   "title": "Columbia Lions vs. St. John's Red Storm",
+   "token": "568277512326542015977097971474578031541170023430054022381982924024750014465",
+   "fav": "Arthur Nagel",
+   "pregame": 0.9585,
+   "start": 1796318465.311,
+   "start_et": "2026-12-03 12:21:05 EST",
+   "url": "https://polymarket.com/event/itf-mcgary1-nagel1-2026-12-03",
+   "league": "ITF",
+   "title": "M25 Punta Cana: Jack McGary vs Arthur Nagel",
    "outcomes": [
-    "Columbia Lions",
-    "St. John's Red Storm"
+    "Jack McGary",
+    "Arthur Nagel"
    ],
-   "eslug": "cbb-colmb-stjohn-2026-12-01",
-   "screened_et": "2026-11-30 07:13:13 EST",
-   "screened_at": 1796040766.1808443,
+   "eslug": "itf-mcgary1-nagel1-2026-12-03",
+   "screened_et": "2026-12-03 12:21:16 EST",
+   "screened_at": 1796318438.8622546,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-george1-puello1-2026-12-03",
+   "market_id": "7547198",
+   "tokens": [
+    "577516828474861551601172457461166792338885234531552723545299381812163772416",
+    "577516828474861551601172457461166792338885234531552723545299381812163772417"
+   ],
+   "token": "577516828474861551601172457461166792338885234531552723545299381812163772416",
+   "fav": "Benjamin Thomas George",
+   "pregame": 0.94,
+   "start": 1796318465.311,
+   "start_et": "2026-12-03 12:21:05 EST",
+   "url": "https://polymarket.com/event/itf-george1-puello1-2026-12-03",
+   "league": "ITF",
+   "title": "M25 Punta Cana: Benjamin Thomas George vs Alberto Puello",
+   "outcomes": [
+    "Benjamin Thomas George",
+    "Alberto Puello"
+   ],
+   "eslug": "itf-george1-puello1-2026-12-03",
+   "screened_et": "2026-12-03 12:21:16 EST",
+   "screened_at": 1796318438.8622546,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-lizara1-ocampo2-2026-12-03",
+   "market_id": "7549013",
+   "tokens": [
+    "869081638763682036139252602574172758704631054039639000556339761551538913280",
+    "869081638763682036139252602574172758704631054039639000556339761551538913281"
+   ],
+   "token": "869081638763682036139252602574172758704631054039639000556339761551538913280",
+   "fav": "Yuliana Lizarazo",
+   "pregame": 0.956,
+   "start": 1796318646.496,
+   "start_et": "2026-12-03 12:24:06 EST",
+   "url": "https://polymarket.com/event/itf-lizara1-ocampo2-2026-12-03",
+   "league": "ITF",
+   "title": "W15 Lima: Yuliana Lizarazo vs Andrea Ocampo",
+   "outcomes": [
+    "Yuliana Lizarazo",
+    "Andrea Ocampo"
+   ],
+   "eslug": "itf-lizara1-ocampo2-2026-12-03",
+   "screened_et": "2026-12-03 12:21:16 EST",
+   "screened_at": 1796318438.8622546,
+   "bet": false,
+   "settled": false,
+   "recorded": true,
+   "recorded_at": 1796318476.9804575,
+   "recorded_et": "2026-12-03 12:21:17 EST",
+   "qualifies": true
+  },
+  {
+   "key": "itf-dermen1-carbaj1-2026-12-01",
+   "market_id": "7479611",
+   "tokens": [
+    "13907468196546825543006346578540318968422516713247360909627593195916088405083",
+    "85584389955309925408321230488693639179465089492389502402653344792343654876649"
+   ],
+   "token": "85584389955309925408321230488693639179465089492389502402653344792343654876649",
+   "fav": "Alejandro Garcia Carbajal",
+   "pregame": 0.94,
+   "start": 1796318704.979,
+   "start_et": "2026-12-03 12:25:04 EST",
+   "url": "https://polymarket.com/event/itf-dermen1-carbaj1-2026-12-01",
+   "league": "ITF",
+   "title": "M15 Heraklion: Jack Dermenjyan vs Alejandro Garcia Carbajal",
+   "outcomes": [
+    "Jack Dermenjyan",
+    "Alejandro Garcia Carbajal"
+   ],
+   "eslug": "itf-dermen1-carbaj1-2026-12-01",
+   "screened_et": "2026-12-03 12:21:16 EST",
+   "screened_at": 1796318438.8622546,
+   "bet": false,
+   "settled": false,
+   "recorded": true,
+   "recorded_at": 1796318476.9804575,
+   "recorded_et": "2026-12-03 12:21:17 EST",
+   "qualifies": true
+  },
+  {
+   "key": "itf-zanted1-pulcha1-2026-12-03",
+   "market_id": "7547778",
+   "tokens": [
+    "509512568501879849300528231273993567056837194768541989347626813932288606208",
+    "509512568501879849300528231273993567056837194768541989347626813932288606209"
+   ],
+   "token": "509512568501879849300528231273993567056837194768541989347626813932288606208",
+   "fav": "Aurora Zantedeschi",
+   "pregame": 0.9675,
+   "start": 1796318707.068,
+   "start_et": "2026-12-03 12:25:07 EST",
+   "url": "https://polymarket.com/event/itf-zanted1-pulcha1-2026-12-03",
+   "league": "ITF",
+   "title": "W50 Punta Cana: Aurora Zantedeschi vs Laetitia Pulchartova",
+   "outcomes": [
+    "Aurora Zantedeschi",
+    "Laetitia Pulchartova"
+   ],
+   "eslug": "itf-zanted1-pulcha1-2026-12-03",
+   "screened_et": "2026-12-03 12:21:16 EST",
+   "screened_at": 1796318438.8622546,
+   "bet": false,
+   "settled": false,
+   "recorded": true,
+   "recorded_at": 1796318476.9804575,
+   "recorded_et": "2026-12-03 12:21:17 EST",
+   "qualifies": true
+  },
+  {
+   "key": "itf-lopez8-sieg1-2026-12-03",
+   "market_id": "7549675",
+   "tokens": [
+    "638148932123098991706579602435664723484759198450927734145373402724007149568",
+    "638148932123098991706579602435664723484759198450927734145373402724007149569"
+   ],
+   "token": "638148932123098991706579602435664723484759198450927734145373402724007149569",
+   "fav": "Madison Sieg",
+   "pregame": 0.935,
+   "start": 1796318708.483,
+   "start_et": "2026-12-03 12:25:08 EST",
+   "url": "https://polymarket.com/event/itf-lopez8-sieg1-2026-12-03",
+   "league": "ITF",
+   "title": "W35 Boca Raton, FL: Adla Lopez vs Madison Sieg",
+   "outcomes": [
+    "Adla Lopez",
+    "Madison Sieg"
+   ],
+   "eslug": "itf-lopez8-sieg1-2026-12-03",
+   "screened_et": "2026-12-03 12:21:16 EST",
+   "screened_at": 1796318438.8622546,
+   "bet": false,
+   "settled": false,
+   "recorded": true,
+   "recorded_at": 1796318476.9804575,
+   "recorded_et": "2026-12-03 12:21:17 EST",
+   "qualifies": true
+  },
+  {
+   "key": "itf-zambur1-ce1-2026-12-03",
+   "market_id": "7547777",
+   "tokens": [
+    "483044018531425647205416453420515209035328688957592106952915852210840010752",
+    "483044018531425647205416453420515209035328688957592106952915852210840010753"
+   ],
+   "token": "483044018531425647205416453420515209035328688957592106952915852210840010753",
+   "fav": "Gabriela Ce",
+   "pregame": 0.915,
+   "start": 1796318826.361,
+   "start_et": "2026-12-03 12:27:06 EST",
+   "url": "https://polymarket.com/event/itf-zambur1-ce1-2026-12-03",
+   "league": "ITF",
+   "title": "W50 Punta Cana: Ana Carmen Zamburek vs Gabriela Ce",
+   "outcomes": [
+    "Ana Carmen Zamburek",
+    "Gabriela Ce"
+   ],
+   "eslug": "itf-zambur1-ce1-2026-12-03",
+   "screened_et": "2026-12-03 12:21:16 EST",
+   "screened_at": 1796318438.8622546,
+   "bet": false,
+   "settled": false,
+   "recorded": true,
+   "recorded_at": 1796318476.9804575,
+   "recorded_et": "2026-12-03 12:21:18 EST",
+   "qualifies": true
+  },
+  {
+   "key": "itf-torres4-osorio2-2026-12-03",
+   "market_id": "7547197",
+   "tokens": [
+    "459754925171059551379704814270995227494283154587805775426823913312012468224",
+    "459754925171059551379704814270995227494283154587805775426823913312012468225"
+   ],
+   "token": "459754925171059551379704814270995227494283154587805775426823913312012468224",
+   "fav": "Juan Bautista Torres",
+   "pregame": 0.9675,
+   "start": 1796321405.587,
+   "start_et": "2026-12-03 13:10:05 EST",
+   "url": "https://polymarket.com/event/itf-torres4-osorio2-2026-12-03",
+   "league": "ITF",
+   "title": "M25 Punta Cana: Juan Bautista Torres vs Aydan Gomez Osorio",
+   "outcomes": [
+    "Juan Bautista Torres",
+    "Aydan Gomez Osorio"
+   ],
+   "eslug": "itf-torres4-osorio2-2026-12-03",
+   "screened_et": "2026-12-03 12:21:16 EST",
+   "screened_at": 1796318438.8622546,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-weight1-shamia1-2026-12-02",
+   "market_id": "7517797",
+   "tokens": [
+    "63417500281741275436774447701439379793883787961324344539548124039756153378569",
+    "81808115973775278044643673854916715004419200145037446874740876025763615550151"
+   ],
+   "token": "63417500281741275436774447701439379793883787961324344539548124039756153378569",
+   "fav": "Oscar Weightman",
+   "pregame": 0.934,
+   "start": 1796322304.979,
+   "start_et": "2026-12-03 13:25:04 EST",
+   "url": "https://polymarket.com/event/itf-weight1-shamia1-2026-12-02",
+   "league": "ITF",
+   "title": "M15 Heraklion: Oscar Weightman vs Omer Shamian",
+   "outcomes": [
+    "Oscar Weightman",
+    "Omer Shamian"
+   ],
+   "eslug": "itf-weight1-shamia1-2026-12-02",
+   "screened_et": "2026-12-03 12:21:16 EST",
+   "screened_at": 1796318438.8622546,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-dimitr3-gelada1-2026-12-02",
+   "market_id": "7517793",
+   "tokens": [
+    "60912165131505474504799207166018066954162530482898779073929013807906171802489",
+    "46779500849246768010434364629952392595240087357896295929454470711002893607070"
+   ],
+   "token": "46779500849246768010434364629952392595240087357896295929454470711002893607070",
+   "fav": "Odysseas Geladaris",
+   "pregame": 0.92,
+   "start": 1796322600.0,
+   "start_et": "2026-12-03 13:30:00 EST",
+   "url": "https://polymarket.com/event/itf-dimitr3-gelada1-2026-12-02",
+   "league": "ITF",
+   "title": "M15 Heraklion: Georgios Dimitriou vs Odysseas Geladaris",
+   "outcomes": [
+    "Georgios Dimitriou",
+    "Odysseas Geladaris"
+   ],
+   "eslug": "itf-dimitr3-gelada1-2026-12-02",
+   "screened_et": "2026-12-03 12:21:16 EST",
+   "screened_at": 1796318438.8622546,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-papama1-kleege1-2026-12-02",
+   "market_id": "7512290",
+   "tokens": [
+    "9425380262655232614548522728449527092473362653864364032348349276460017652192",
+    "991725891859519092036044796791354028839066800388381444963973732091631907101"
+   ],
+   "token": "9425380262655232614548522728449527092473362653864364032348349276460017652192",
+   "fav": "Theo Papamalamis",
+   "pregame": 0.958,
+   "start": 1796324400.0,
+   "start_et": "2026-12-03 14:00:00 EST",
+   "url": "https://polymarket.com/event/itf-papama1-kleege1-2026-12-02",
+   "league": "ITF",
+   "title": "M15 San Diego, CA: Theo Papamalamis vs William Kleege",
+   "outcomes": [
+    "Theo Papamalamis",
+    "William Kleege"
+   ],
+   "eslug": "itf-papama1-kleege1-2026-12-02",
+   "screened_et": "2026-12-03 12:21:16 EST",
+   "screened_at": 1796318438.8622546,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-dios1-correa2-2026-12-02",
+   "market_id": "7520773",
+   "tokens": [
+    "45993595783929828339232326383066977343763384809699599930048293974942368932639",
+    "36500012873878709277597643386319300365359381885763054826325712686457659355736"
+   ],
+   "token": "45993595783929828339232326383066977343763384809699599930048293974942368932639",
+   "fav": "Felipe De Dios",
+   "pregame": 0.91,
+   "start": 1796324400.0,
+   "start_et": "2026-12-03 14:00:00 EST",
+   "url": "https://polymarket.com/event/itf-dios1-correa2-2026-12-02",
+   "league": "ITF",
+   "title": "M15 Santa Cruz: Felipe De Dios vs Leon Achurra Correa",
+   "outcomes": [
+    "Felipe De Dios",
+    "Leon Achurra Correa"
+   ],
+   "eslug": "itf-dios1-correa2-2026-12-02",
+   "screened_et": "2026-12-03 12:21:16 EST",
+   "screened_at": 1796318438.8622546,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-lora1-malla1-2026-12-02",
+   "market_id": "7520774",
+   "tokens": [
+    "76412903904601826548021373601758998109874225501125424853810854747195147984712",
+    "78755982552442704596086554225983392987784867414592251820980412179526457246683"
+   ],
+   "token": "78755982552442704596086554225983392987784867414592251820980412179526457246683",
+   "fav": "Bastian Malla",
+   "pregame": 0.905,
+   "start": 1796324400.0,
+   "start_et": "2026-12-03 14:00:00 EST",
+   "url": "https://polymarket.com/event/itf-lora1-malla1-2026-12-02",
+   "league": "ITF",
+   "title": "M15 Santa Cruz: Santiago Lora vs Bastian Malla",
+   "outcomes": [
+    "Santiago Lora",
+    "Bastian Malla"
+   ],
+   "eslug": "itf-lora1-malla1-2026-12-02",
+   "screened_et": "2026-12-03 12:21:16 EST",
+   "screened_at": 1796318438.8622546,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cs2-dendel-bth-2026-12-03",
+   "market_id": "7511669",
+   "tokens": [
+    "97936806601581779546467866425973862659326816886182662497237516707205136015063",
+    "31804906703242313031795779385201673727837817223896485760820743315163784326309"
+   ],
+   "token": "97936806601581779546467866425973862659326816886182662497237516707205136015063",
+   "fav": "DENDELE CS",
+   "pregame": 0.95,
+   "start": 1796335200.0,
+   "start_et": "2026-12-03 17:00:00 EST",
+   "url": "https://polymarket.com/event/cs2-dendel-bth-2026-12-03",
+   "league": "Counter-Strike",
+   "title": "Counter-Strike: DENDELE CS vs BTH (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+   "outcomes": [
+    "DENDELE CS",
+    "BTH"
+   ],
+   "eslug": "cs2-dendel-bth-2026-12-03",
+   "screened_et": "2026-12-03 12:21:16 EST",
+   "screened_at": 1796318438.8622546,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-will-ind-2026-12-03",
+   "market_id": "7165620",
+   "tokens": [
+    "110061003130106660060456187337948031423447217061464304161189862259633709618179",
+    "38152196265297885646469748878141586546188760082783303049996693241476246919391"
+   ],
+   "token": "38152196265297885646469748878141586546188760082783303049996693241476246919391",
+   "fav": "Indiana Hoosiers",
+   "pregame": 0.9875,
+   "start": 1796338800.0,
+   "start_et": "2026-12-03 18:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-will-ind-2026-12-03",
+   "league": "NCAAB",
+   "title": "Western Illinois Leathernecks vs. Indiana Hoosiers",
+   "outcomes": [
+    "Western Illinois Leathernecks",
+    "Indiana Hoosiers"
+   ],
+   "eslug": "cbb-will-ind-2026-12-03",
+   "screened_et": "2026-12-03 12:21:16 EST",
+   "screened_at": 1796318438.8622546,
    "bet": false,
    "settled": false,
    "recorded": false
