@@ -1,60 +1,398 @@
 {
- "updated_et": "2026-12-04 04:12:30 EST",
- "updated_at": 1796375549.793752,
- "count": 2,
+ "updated_et": "2026-12-05 12:02:42 EST",
+ "updated_at": 1796490138.4539168,
+ "count": 15,
  "by_league": {
-  "Counter-Strike": 1,
-  "NCAAB": 1
+  "NCAAB": 14,
+  "CFB": 1
  },
  "games": [
   {
-   "key": "cs2-dendel-bth-2026-12-03",
-   "market_id": "7511669",
+   "key": "cbb-applst-uk-2026-12-05",
+   "market_id": "7218044",
    "tokens": [
-    "97936806601581779546467866425973862659326816886182662497237516707205136015063",
-    "31804906703242313031795779385201673727837817223896485760820743315163784326309"
+    "75445140158461874627664663409072450993631172374650107092614433191784603171190",
+    "90465070390700157891292352054819829328100350209518148975074407404030841636574"
    ],
-   "token": "97936806601581779546467866425973862659326816886182662497237516707205136015063",
-   "fav": "DENDELE CS",
-   "pregame": 0.95,
-   "start": 1796335200.0,
-   "start_et": "2026-12-03 17:00:00 EST",
-   "url": "https://polymarket.com/event/cs2-dendel-bth-2026-12-03",
-   "league": "Counter-Strike",
-   "title": "Counter-Strike: DENDELE CS vs BTH (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+   "token": "90465070390700157891292352054819829328100350209518148975074407404030841636574",
+   "fav": "Kentucky Wildcats",
+   "pregame": 0.94,
+   "start": 1796493600.0,
+   "start_et": "2026-12-05 13:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-applst-uk-2026-12-05",
+   "league": "NCAAB",
+   "title": "Appalachian State Mountaineers vs. Kentucky Wildcats",
    "outcomes": [
-    "DENDELE CS",
-    "BTH"
+    "Appalachian State Mountaineers",
+    "Kentucky Wildcats"
    ],
-   "eslug": "cs2-dendel-bth-2026-12-03",
-   "screened_et": "2026-12-03 12:21:16 EST",
-   "screened_at": 1796318438.8622546,
+   "eslug": "cbb-applst-uk-2026-12-05",
+   "screened_et": "2026-12-05 12:02:42 EST",
+   "screened_at": 1796490138.4539168,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-will-ind-2026-12-03",
-   "market_id": "7165620",
+   "key": "cbb-liub-geows-2026-12-05",
+   "market_id": "7217942",
    "tokens": [
-    "110061003130106660060456187337948031423447217061464304161189862259633709618179",
-    "38152196265297885646469748878141586546188760082783303049996693241476246919391"
+    "88545081978655078587652082724894341302452224568177470985091119191346398559761",
+    "37401827743503498445945772309839977694424068560750484016691778762781465901414"
    ],
-   "token": "38152196265297885646469748878141586546188760082783303049996693241476246919391",
-   "fav": "Indiana Hoosiers",
-   "pregame": 0.9875,
-   "start": 1796338800.0,
-   "start_et": "2026-12-03 18:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-will-ind-2026-12-03",
+   "token": "37401827743503498445945772309839977694424068560750484016691778762781465901414",
+   "fav": "George Washington Revolutionaries",
+   "pregame": 0.966,
+   "start": 1796497200.0,
+   "start_et": "2026-12-05 14:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-liub-geows-2026-12-05",
    "league": "NCAAB",
-   "title": "Western Illinois Leathernecks vs. Indiana Hoosiers",
+   "title": "LIU Sharks vs. George Washington Revolutionaries",
    "outcomes": [
-    "Western Illinois Leathernecks",
-    "Indiana Hoosiers"
+    "LIU Sharks",
+    "George Washington Revolutionaries"
    ],
-   "eslug": "cbb-will-ind-2026-12-03",
-   "screened_et": "2026-12-03 12:21:16 EST",
-   "screened_at": 1796318438.8622546,
+   "eslug": "cbb-liub-geows-2026-12-05",
+   "screened_et": "2026-12-05 12:02:42 EST",
+   "screened_at": 1796490138.4539168,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-illst-chist-2026-12-05",
+   "market_id": "7217949",
+   "tokens": [
+    "74872927068891767021218722311335651242857452429182320487625385236927747912698",
+    "94433935143696871178781371595146535550235087187860415858465267485399253077999"
+   ],
+   "token": "74872927068891767021218722311335651242857452429182320487625385236927747912698",
+   "fav": "Illinois State Redbirds",
+   "pregame": 0.915,
+   "start": 1796497200.0,
+   "start_et": "2026-12-05 14:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-illst-chist-2026-12-05",
+   "league": "NCAAB",
+   "title": "Illinois State Redbirds vs. Chicago State Cougars",
+   "outcomes": [
+    "Illinois State Redbirds",
+    "Chicago State Cougars"
+   ],
+   "eslug": "cbb-illst-chist-2026-12-05",
+   "screened_et": "2026-12-05 12:02:42 EST",
+   "screened_at": 1796490138.4539168,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-hofst-lsu-2026-12-05",
+   "market_id": "7218041",
+   "tokens": [
+    "9509597442338462314300021996686736801160466302545661479121809463592397512906",
+    "69092609077777244462976963608396413184596736194978200099524101603605461778309"
+   ],
+   "token": "69092609077777244462976963608396413184596736194978200099524101603605461778309",
+   "fav": "LSU Tigers",
+   "pregame": 0.9825,
+   "start": 1796497200.0,
+   "start_et": "2026-12-05 14:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-hofst-lsu-2026-12-05",
+   "league": "NCAAB",
+   "title": "Hofstra Pride vs. LSU Tigers",
+   "outcomes": [
+    "Hofstra Pride",
+    "LSU Tigers"
+   ],
+   "eslug": "cbb-hofst-lsu-2026-12-05",
+   "screened_et": "2026-12-05 12:02:42 EST",
+   "screened_at": 1796490138.4539168,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-nmxst-nmx-2026-12-05",
+   "market_id": "7218074",
+   "tokens": [
+    "34145504206294782420825798212199928436073242537627765717548999405715577320725",
+    "35080391599866762295360004786508274238223267682888297986971460051231918968385"
+   ],
+   "token": "35080391599866762295360004786508274238223267682888297986971460051231918968385",
+   "fav": "New Mexico Lobos",
+   "pregame": 0.955,
+   "start": 1796498100.0,
+   "start_et": "2026-12-05 14:15:00 EST",
+   "url": "https://polymarket.com/event/cbb-nmxst-nmx-2026-12-05",
+   "league": "NCAAB",
+   "title": "New Mexico State Aggies vs. New Mexico Lobos",
+   "outcomes": [
+    "New Mexico State Aggies",
+    "New Mexico Lobos"
+   ],
+   "eslug": "cbb-nmxst-nmx-2026-12-05",
+   "screened_et": "2026-12-05 12:02:42 EST",
+   "screened_at": 1796490138.4539168,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-drake-mst-2026-12-05",
+   "market_id": "7218088",
+   "tokens": [
+    "38134500710812295487156806145071922762888008977303081623632309499371151953195",
+    "55688738166919315294134690069550982087589707133343909255672057334110620595083"
+   ],
+   "token": "55688738166919315294134690069550982087589707133343909255672057334110620595083",
+   "fav": "Michigan State Spartans",
+   "pregame": 0.973,
+   "start": 1796499000.0,
+   "start_et": "2026-12-05 14:30:00 EST",
+   "url": "https://polymarket.com/event/cbb-drake-mst-2026-12-05",
+   "league": "NCAAB",
+   "title": "Drake Bulldogs vs. Michigan State Spartans",
+   "outcomes": [
+    "Drake Bulldogs",
+    "Michigan State Spartans"
+   ],
+   "eslug": "cbb-drake-mst-2026-12-05",
+   "screened_et": "2026-12-05 12:02:42 EST",
+   "screened_at": 1796490138.4539168,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-tarl-pitt-2026-12-05",
+   "market_id": "7217913",
+   "tokens": [
+    "94201933782308101311415334238678336634025066895703137756829866852117063945408",
+    "18703106999107554971562328476797266164830643604612571616505599265563967458240"
+   ],
+   "token": "18703106999107554971562328476797266164830643604612571616505599265563967458240",
+   "fav": "Pittsburgh Panthers",
+   "pregame": 0.9705,
+   "start": 1796500800.0,
+   "start_et": "2026-12-05 15:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-tarl-pitt-2026-12-05",
+   "league": "NCAAB",
+   "title": "Tarleton State Texans vs. Pittsburgh Panthers",
+   "outcomes": [
+    "Tarleton State Texans",
+    "Pittsburgh Panthers"
+   ],
+   "eslug": "cbb-tarl-pitt-2026-12-05",
+   "screened_et": "2026-12-05 12:02:42 EST",
+   "screened_at": 1796490138.4539168,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cfb-harv-monst-2026-12-05",
+   "market_id": "7435342",
+   "tokens": [
+    "96961223586539359375624800567926620811797979764420489913743067272476156646288",
+    "88805562597238593964293884184004801951582511306430886877035517038869527294565"
+   ],
+   "token": "88805562597238593964293884184004801951582511306430886877035517038869527294565",
+   "fav": "Montana State",
+   "pregame": 0.905,
+   "start": 1796500800.0,
+   "start_et": "2026-12-05 15:00:00 EST",
+   "url": "https://polymarket.com/event/cfb-harv-monst-2026-12-05",
+   "league": "CFB",
+   "title": "Harvard vs. Montana State",
+   "outcomes": [
+    "Harvard",
+    "Montana State"
+   ],
+   "eslug": "cfb-harv-monst-2026-12-05",
+   "screened_et": "2026-12-05 12:02:42 EST",
+   "screened_at": 1796490138.4539168,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-nw-byu-2026-12-05",
+   "market_id": "7218000",
+   "tokens": [
+    "79911410963495082648857682868050845345890464819951919609835136301299069006947",
+    "95715075666575345474662670618950577889956448733812860382757328219375352943992"
+   ],
+   "token": "95715075666575345474662670618950577889956448733812860382757328219375352943992",
+   "fav": "BYU Cougars",
+   "pregame": 0.905,
+   "start": 1796504400.0,
+   "start_et": "2026-12-05 16:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-nw-byu-2026-12-05",
+   "league": "NCAAB",
+   "title": "Northwestern Wildcats vs. BYU Cougars",
+   "outcomes": [
+    "Northwestern Wildcats",
+    "BYU Cougars"
+   ],
+   "eslug": "cbb-nw-byu-2026-12-05",
+   "screened_et": "2026-12-05 12:02:42 EST",
+   "screened_at": 1796490138.4539168,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-oral-ark-2026-12-05",
+   "market_id": "7218133",
+   "tokens": [
+    "34712142714102788361344555408349057974826484533899780188592929176932600266685",
+    "61639823057318835120466817305882687424649816445324746762563833744133032019332"
+   ],
+   "token": "61639823057318835120466817305882687424649816445324746762563833744133032019332",
+   "fav": "Arkansas Razorbacks",
+   "pregame": 0.9705,
+   "start": 1796504400.0,
+   "start_et": "2026-12-05 16:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-oral-ark-2026-12-05",
+   "league": "NCAAB",
+   "title": "Oral Roberts Golden Eagles vs. Arkansas Razorbacks",
+   "outcomes": [
+    "Oral Roberts Golden Eagles",
+    "Arkansas Razorbacks"
+   ],
+   "eslug": "cbb-oral-ark-2026-12-05",
+   "screened_et": "2026-12-05 12:02:42 EST",
+   "screened_at": 1796490138.4539168,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-stetsn-mia-2026-12-05",
+   "market_id": "7218051",
+   "tokens": [
+    "3332035702766558255591888716850889280027552847004393099019763302945493974792",
+    "73080089145162596123470555208788832480323085683646657826926058411729359072986"
+   ],
+   "token": "73080089145162596123470555208788832480323085683646657826926058411729359072986",
+   "fav": "Miami Hurricanes",
+   "pregame": 0.992,
+   "start": 1796508000.0,
+   "start_et": "2026-12-05 17:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-stetsn-mia-2026-12-05",
+   "league": "NCAAB",
+   "title": "Stetson Hatters vs. Miami Hurricanes",
+   "outcomes": [
+    "Stetson Hatters",
+    "Miami Hurricanes"
+   ],
+   "eslug": "cbb-stetsn-mia-2026-12-05",
+   "screened_et": "2026-12-05 12:02:42 EST",
+   "screened_at": 1796490138.4539168,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-txst-hou-2026-12-05",
+   "market_id": "7218095",
+   "tokens": [
+    "43673594678908058642428342275086079119164791270614578151460081886083027489657",
+    "79108228034889737794963501972043403508983560776405700081633029102579381440082"
+   ],
+   "token": "79108228034889737794963501972043403508983560776405700081633029102579381440082",
+   "fav": "Houston Cougars",
+   "pregame": 0.971,
+   "start": 1796509800.0,
+   "start_et": "2026-12-05 17:30:00 EST",
+   "url": "https://polymarket.com/event/cbb-txst-hou-2026-12-05",
+   "league": "NCAAB",
+   "title": "Texas State Bobcats vs. Houston Cougars",
+   "outcomes": [
+    "Texas State Bobcats",
+    "Houston Cougars"
+   ],
+   "eslug": "cbb-txst-hou-2026-12-05",
+   "screened_et": "2026-12-05 12:02:42 EST",
+   "screened_at": 1796490138.4539168,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-flam-tenst-2026-12-05",
+   "market_id": "7217936",
+   "tokens": [
+    "74941546898067751802013687291465099144879354330862655416955856435632718694874",
+    "27266829370052079352695163301628443698847316686363671401076862763516159753501"
+   ],
+   "token": "27266829370052079352695163301628443698847316686363671401076862763516159753501",
+   "fav": "Tennessee State Tigers",
+   "pregame": 0.945,
+   "start": 1796511600.0,
+   "start_et": "2026-12-05 18:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-flam-tenst-2026-12-05",
+   "league": "NCAAB",
+   "title": "Florida A&M Rattlers vs. Tennessee State Tigers",
+   "outcomes": [
+    "Florida A&M Rattlers",
+    "Tennessee State Tigers"
+   ],
+   "eslug": "cbb-flam-tenst-2026-12-05",
+   "screened_et": "2026-12-05 12:02:42 EST",
+   "screened_at": 1796490138.4539168,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-mont-utahst-2026-12-05",
+   "market_id": "7218037",
+   "tokens": [
+    "55791714587031358620977269986523720970494830675331078508764003204112270576772",
+    "46562453752084655329897045178550889298978699073450702871808022505779078537283"
+   ],
+   "token": "46562453752084655329897045178550889298978699073450702871808022505779078537283",
+   "fav": "Utah State Aggies",
+   "pregame": 0.981,
+   "start": 1796513400.0,
+   "start_et": "2026-12-05 18:30:00 EST",
+   "url": "https://polymarket.com/event/cbb-mont-utahst-2026-12-05",
+   "league": "NCAAB",
+   "title": "Montana Grizzlies vs. Utah State Aggies",
+   "outcomes": [
+    "Montana Grizzlies",
+    "Utah State Aggies"
+   ],
+   "eslug": "cbb-mont-utahst-2026-12-05",
+   "screened_et": "2026-12-05 12:02:42 EST",
+   "screened_at": 1796490138.4539168,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-maslow-boscol-2026-12-05",
+   "market_id": "7217915",
+   "tokens": [
+    "41093791975447945546511325904518085606314761964042120700681309442112963492496",
+    "105499678439449352944667264088027342595299413048286456797683341314350422332515"
+   ],
+   "token": "105499678439449352944667264088027342595299413048286456797683341314350422332515",
+   "fav": "Boston College Eagles",
+   "pregame": 0.93,
+   "start": 1796515200.0,
+   "start_et": "2026-12-05 19:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-maslow-boscol-2026-12-05",
+   "league": "NCAAB",
+   "title": "Massachusetts-Lowell River Hawks vs. Boston College Eagles",
+   "outcomes": [
+    "Massachusetts-Lowell River Hawks",
+    "Boston College Eagles"
+   ],
+   "eslug": "cbb-maslow-boscol-2026-12-05",
+   "screened_et": "2026-12-05 12:02:42 EST",
+   "screened_at": 1796490138.4539168,
    "bet": false,
    "settled": false,
    "recorded": false
