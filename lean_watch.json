@@ -1,398 +1,400 @@
 {
- "updated_et": "2026-12-05 12:02:42 EST",
- "updated_at": 1796490138.4539168,
+ "updated_et": "2026-12-05 22:44:48 EST",
+ "updated_at": 1796528688.1328962,
  "count": 15,
  "by_league": {
-  "NCAAB": 14,
-  "CFB": 1
+  "ITF": 15
  },
  "games": [
   {
-   "key": "cbb-applst-uk-2026-12-05",
-   "market_id": "7218044",
+   "key": "itf-messer1-jani2-2026-12-06",
+   "market_id": "7600187",
    "tokens": [
-    "75445140158461874627664663409072450993631172374650107092614433191784603171190",
-    "90465070390700157891292352054819829328100350209518148975074407404030841636574"
+    "460118252288627707917431039724417184855597620813961531904763653298287804416",
+    "460118252288627707917431039724417184855597620813961531904763653298287804417"
    ],
-   "token": "90465070390700157891292352054819829328100350209518148975074407404030841636574",
-   "fav": "Kentucky Wildcats",
+   "token": "460118252288627707917431039724417184855597620813961531904763653298287804416",
+   "fav": "Tia Messerli",
+   "pregame": 0.92,
+   "start": 1796528886.277,
+   "start_et": "2026-12-05 22:48:06 EST",
+   "url": "https://polymarket.com/event/itf-messer1-jani2-2026-12-06",
+   "league": "ITF",
+   "title": "W35 Singapore: Tia Messerli vs Vidhi Jani",
+   "outcomes": [
+    "Tia Messerli",
+    "Vidhi Jani"
+   ],
+   "eslug": "itf-messer1-jani2-2026-12-06",
+   "screened_et": "2026-12-05 22:44:48 EST",
+   "screened_at": 1796528663.5547874,
+   "bet": false,
+   "settled": false,
+   "recorded": true,
+   "recorded_at": 1796528688.1328962,
+   "recorded_et": "2026-12-05 22:44:48 EST",
+   "qualifies": true
+  },
+  {
+   "key": "itf-shrest1-cheng1-2026-12-06",
+   "market_id": "7604155",
+   "tokens": [
+    "813015057331949553267024957139216035010586851901647667436655062462110892032",
+    "813015057331949553267024957139216035010586851901647667436655062462110892033"
+   ],
+   "token": "813015057331949553267024957139216035010586851901647667436655062462110892033",
+   "fav": "Siu Chi Nicholas Cheng",
    "pregame": 0.94,
-   "start": 1796493600.0,
-   "start_et": "2026-12-05 13:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-applst-uk-2026-12-05",
-   "league": "NCAAB",
-   "title": "Appalachian State Mountaineers vs. Kentucky Wildcats",
+   "start": 1796529600.0,
+   "start_et": "2026-12-05 23:00:00 EST",
+   "url": "https://polymarket.com/event/itf-shrest1-cheng1-2026-12-06",
+   "league": "ITF",
+   "title": "M25 Islamabad: Nisan Shrestha vs Siu Chi Nicholas Cheng",
    "outcomes": [
-    "Appalachian State Mountaineers",
-    "Kentucky Wildcats"
+    "Nisan Shrestha",
+    "Siu Chi Nicholas Cheng"
    ],
-   "eslug": "cbb-applst-uk-2026-12-05",
-   "screened_et": "2026-12-05 12:02:42 EST",
-   "screened_at": 1796490138.4539168,
+   "eslug": "itf-shrest1-cheng1-2026-12-06",
+   "screened_et": "2026-12-05 22:44:48 EST",
+   "screened_at": 1796528663.5547874,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-liub-geows-2026-12-05",
-   "market_id": "7217942",
+   "key": "itf-hong2-chen18-2026-12-06",
+   "market_id": "7600182",
    "tokens": [
-    "88545081978655078587652082724894341302452224568177470985091119191346398559761",
-    "37401827743503498445945772309839977694424068560750484016691778762781465901414"
+    "731412555059783617361335681213058077142551285129760174535331641542228049920",
+    "731412555059783617361335681213058077142551285129760174535331641542228049921"
    ],
-   "token": "37401827743503498445945772309839977694424068560750484016691778762781465901414",
-   "fav": "George Washington Revolutionaries",
-   "pregame": 0.966,
-   "start": 1796497200.0,
-   "start_et": "2026-12-05 14:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-liub-geows-2026-12-05",
-   "league": "NCAAB",
-   "title": "LIU Sharks vs. George Washington Revolutionaries",
-   "outcomes": [
-    "LIU Sharks",
-    "George Washington Revolutionaries"
-   ],
-   "eslug": "cbb-liub-geows-2026-12-05",
-   "screened_et": "2026-12-05 12:02:42 EST",
-   "screened_at": 1796490138.4539168,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-illst-chist-2026-12-05",
-   "market_id": "7217949",
-   "tokens": [
-    "74872927068891767021218722311335651242857452429182320487625385236927747912698",
-    "94433935143696871178781371595146535550235087187860415858465267485399253077999"
-   ],
-   "token": "74872927068891767021218722311335651242857452429182320487625385236927747912698",
-   "fav": "Illinois State Redbirds",
-   "pregame": 0.915,
-   "start": 1796497200.0,
-   "start_et": "2026-12-05 14:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-illst-chist-2026-12-05",
-   "league": "NCAAB",
-   "title": "Illinois State Redbirds vs. Chicago State Cougars",
-   "outcomes": [
-    "Illinois State Redbirds",
-    "Chicago State Cougars"
-   ],
-   "eslug": "cbb-illst-chist-2026-12-05",
-   "screened_et": "2026-12-05 12:02:42 EST",
-   "screened_at": 1796490138.4539168,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-hofst-lsu-2026-12-05",
-   "market_id": "7218041",
-   "tokens": [
-    "9509597442338462314300021996686736801160466302545661479121809463592397512906",
-    "69092609077777244462976963608396413184596736194978200099524101603605461778309"
-   ],
-   "token": "69092609077777244462976963608396413184596736194978200099524101603605461778309",
-   "fav": "LSU Tigers",
-   "pregame": 0.9825,
-   "start": 1796497200.0,
-   "start_et": "2026-12-05 14:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-hofst-lsu-2026-12-05",
-   "league": "NCAAB",
-   "title": "Hofstra Pride vs. LSU Tigers",
-   "outcomes": [
-    "Hofstra Pride",
-    "LSU Tigers"
-   ],
-   "eslug": "cbb-hofst-lsu-2026-12-05",
-   "screened_et": "2026-12-05 12:02:42 EST",
-   "screened_at": 1796490138.4539168,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-nmxst-nmx-2026-12-05",
-   "market_id": "7218074",
-   "tokens": [
-    "34145504206294782420825798212199928436073242537627765717548999405715577320725",
-    "35080391599866762295360004786508274238223267682888297986971460051231918968385"
-   ],
-   "token": "35080391599866762295360004786508274238223267682888297986971460051231918968385",
-   "fav": "New Mexico Lobos",
-   "pregame": 0.955,
-   "start": 1796498100.0,
-   "start_et": "2026-12-05 14:15:00 EST",
-   "url": "https://polymarket.com/event/cbb-nmxst-nmx-2026-12-05",
-   "league": "NCAAB",
-   "title": "New Mexico State Aggies vs. New Mexico Lobos",
-   "outcomes": [
-    "New Mexico State Aggies",
-    "New Mexico Lobos"
-   ],
-   "eslug": "cbb-nmxst-nmx-2026-12-05",
-   "screened_et": "2026-12-05 12:02:42 EST",
-   "screened_at": 1796490138.4539168,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-drake-mst-2026-12-05",
-   "market_id": "7218088",
-   "tokens": [
-    "38134500710812295487156806145071922762888008977303081623632309499371151953195",
-    "55688738166919315294134690069550982087589707133343909255672057334110620595083"
-   ],
-   "token": "55688738166919315294134690069550982087589707133343909255672057334110620595083",
-   "fav": "Michigan State Spartans",
-   "pregame": 0.973,
-   "start": 1796499000.0,
-   "start_et": "2026-12-05 14:30:00 EST",
-   "url": "https://polymarket.com/event/cbb-drake-mst-2026-12-05",
-   "league": "NCAAB",
-   "title": "Drake Bulldogs vs. Michigan State Spartans",
-   "outcomes": [
-    "Drake Bulldogs",
-    "Michigan State Spartans"
-   ],
-   "eslug": "cbb-drake-mst-2026-12-05",
-   "screened_et": "2026-12-05 12:02:42 EST",
-   "screened_at": 1796490138.4539168,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-tarl-pitt-2026-12-05",
-   "market_id": "7217913",
-   "tokens": [
-    "94201933782308101311415334238678336634025066895703137756829866852117063945408",
-    "18703106999107554971562328476797266164830643604612571616505599265563967458240"
-   ],
-   "token": "18703106999107554971562328476797266164830643604612571616505599265563967458240",
-   "fav": "Pittsburgh Panthers",
-   "pregame": 0.9705,
-   "start": 1796500800.0,
-   "start_et": "2026-12-05 15:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-tarl-pitt-2026-12-05",
-   "league": "NCAAB",
-   "title": "Tarleton State Texans vs. Pittsburgh Panthers",
-   "outcomes": [
-    "Tarleton State Texans",
-    "Pittsburgh Panthers"
-   ],
-   "eslug": "cbb-tarl-pitt-2026-12-05",
-   "screened_et": "2026-12-05 12:02:42 EST",
-   "screened_at": 1796490138.4539168,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cfb-harv-monst-2026-12-05",
-   "market_id": "7435342",
-   "tokens": [
-    "96961223586539359375624800567926620811797979764420489913743067272476156646288",
-    "88805562597238593964293884184004801951582511306430886877035517038869527294565"
-   ],
-   "token": "88805562597238593964293884184004801951582511306430886877035517038869527294565",
-   "fav": "Montana State",
-   "pregame": 0.905,
-   "start": 1796500800.0,
-   "start_et": "2026-12-05 15:00:00 EST",
-   "url": "https://polymarket.com/event/cfb-harv-monst-2026-12-05",
-   "league": "CFB",
-   "title": "Harvard vs. Montana State",
-   "outcomes": [
-    "Harvard",
-    "Montana State"
-   ],
-   "eslug": "cfb-harv-monst-2026-12-05",
-   "screened_et": "2026-12-05 12:02:42 EST",
-   "screened_at": 1796490138.4539168,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-nw-byu-2026-12-05",
-   "market_id": "7218000",
-   "tokens": [
-    "79911410963495082648857682868050845345890464819951919609835136301299069006947",
-    "95715075666575345474662670618950577889956448733812860382757328219375352943992"
-   ],
-   "token": "95715075666575345474662670618950577889956448733812860382757328219375352943992",
-   "fav": "BYU Cougars",
-   "pregame": 0.905,
-   "start": 1796504400.0,
-   "start_et": "2026-12-05 16:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-nw-byu-2026-12-05",
-   "league": "NCAAB",
-   "title": "Northwestern Wildcats vs. BYU Cougars",
-   "outcomes": [
-    "Northwestern Wildcats",
-    "BYU Cougars"
-   ],
-   "eslug": "cbb-nw-byu-2026-12-05",
-   "screened_et": "2026-12-05 12:02:42 EST",
-   "screened_at": 1796490138.4539168,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-oral-ark-2026-12-05",
-   "market_id": "7218133",
-   "tokens": [
-    "34712142714102788361344555408349057974826484533899780188592929176932600266685",
-    "61639823057318835120466817305882687424649816445324746762563833744133032019332"
-   ],
-   "token": "61639823057318835120466817305882687424649816445324746762563833744133032019332",
-   "fav": "Arkansas Razorbacks",
-   "pregame": 0.9705,
-   "start": 1796504400.0,
-   "start_et": "2026-12-05 16:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-oral-ark-2026-12-05",
-   "league": "NCAAB",
-   "title": "Oral Roberts Golden Eagles vs. Arkansas Razorbacks",
-   "outcomes": [
-    "Oral Roberts Golden Eagles",
-    "Arkansas Razorbacks"
-   ],
-   "eslug": "cbb-oral-ark-2026-12-05",
-   "screened_et": "2026-12-05 12:02:42 EST",
-   "screened_at": 1796490138.4539168,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-stetsn-mia-2026-12-05",
-   "market_id": "7218051",
-   "tokens": [
-    "3332035702766558255591888716850889280027552847004393099019763302945493974792",
-    "73080089145162596123470555208788832480323085683646657826926058411729359072986"
-   ],
-   "token": "73080089145162596123470555208788832480323085683646657826926058411729359072986",
-   "fav": "Miami Hurricanes",
-   "pregame": 0.992,
-   "start": 1796508000.0,
-   "start_et": "2026-12-05 17:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-stetsn-mia-2026-12-05",
-   "league": "NCAAB",
-   "title": "Stetson Hatters vs. Miami Hurricanes",
-   "outcomes": [
-    "Stetson Hatters",
-    "Miami Hurricanes"
-   ],
-   "eslug": "cbb-stetsn-mia-2026-12-05",
-   "screened_et": "2026-12-05 12:02:42 EST",
-   "screened_at": 1796490138.4539168,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-txst-hou-2026-12-05",
-   "market_id": "7218095",
-   "tokens": [
-    "43673594678908058642428342275086079119164791270614578151460081886083027489657",
-    "79108228034889737794963501972043403508983560776405700081633029102579381440082"
-   ],
-   "token": "79108228034889737794963501972043403508983560776405700081633029102579381440082",
-   "fav": "Houston Cougars",
-   "pregame": 0.971,
-   "start": 1796509800.0,
-   "start_et": "2026-12-05 17:30:00 EST",
-   "url": "https://polymarket.com/event/cbb-txst-hou-2026-12-05",
-   "league": "NCAAB",
-   "title": "Texas State Bobcats vs. Houston Cougars",
-   "outcomes": [
-    "Texas State Bobcats",
-    "Houston Cougars"
-   ],
-   "eslug": "cbb-txst-hou-2026-12-05",
-   "screened_et": "2026-12-05 12:02:42 EST",
-   "screened_at": 1796490138.4539168,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-flam-tenst-2026-12-05",
-   "market_id": "7217936",
-   "tokens": [
-    "74941546898067751802013687291465099144879354330862655416955856435632718694874",
-    "27266829370052079352695163301628443698847316686363671401076862763516159753501"
-   ],
-   "token": "27266829370052079352695163301628443698847316686363671401076862763516159753501",
-   "fav": "Tennessee State Tigers",
+   "token": "731412555059783617361335681213058077142551285129760174535331641542228049920",
+   "fav": "Yeri Hong",
    "pregame": 0.945,
-   "start": 1796511600.0,
-   "start_et": "2026-12-05 18:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-flam-tenst-2026-12-05",
-   "league": "NCAAB",
-   "title": "Florida A&M Rattlers vs. Tennessee State Tigers",
+   "start": 1796530985.549,
+   "start_et": "2026-12-05 23:23:05 EST",
+   "url": "https://polymarket.com/event/itf-hong2-chen18-2026-12-06",
+   "league": "ITF",
+   "title": "W35 Singapore: Yeri Hong vs Kelly Yi Xian CHEN",
    "outcomes": [
-    "Florida A&M Rattlers",
-    "Tennessee State Tigers"
+    "Yeri Hong",
+    "Kelly Yi Xian CHEN"
    ],
-   "eslug": "cbb-flam-tenst-2026-12-05",
-   "screened_et": "2026-12-05 12:02:42 EST",
-   "screened_at": 1796490138.4539168,
+   "eslug": "itf-hong2-chen18-2026-12-06",
+   "screened_et": "2026-12-05 22:44:48 EST",
+   "screened_at": 1796528663.5547874,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-mont-utahst-2026-12-05",
-   "market_id": "7218037",
+   "key": "itf-tzeng1-shang1-2026-12-06",
+   "market_id": "7600185",
    "tokens": [
-    "55791714587031358620977269986523720970494830675331078508764003204112270576772",
-    "46562453752084655329897045178550889298978699073450702871808022505779078537283"
+    "463502198454051005407211811565927272179274658021786435116438370660361699328",
+    "463502198454051005407211811565927272179274658021786435116438370660361699329"
    ],
-   "token": "46562453752084655329897045178550889298978699073450702871808022505779078537283",
-   "fav": "Utah State Aggies",
-   "pregame": 0.981,
-   "start": 1796513400.0,
-   "start_et": "2026-12-05 18:30:00 EST",
-   "url": "https://polymarket.com/event/cbb-mont-utahst-2026-12-05",
-   "league": "NCAAB",
-   "title": "Montana Grizzlies vs. Utah State Aggies",
+   "token": "463502198454051005407211811565927272179274658021786435116438370660361699328",
+   "fav": "Mu Jie Tzeng",
+   "pregame": 0.935,
+   "start": 1796533200.0,
+   "start_et": "2026-12-06 00:00:00 EST",
+   "url": "https://polymarket.com/event/itf-tzeng1-shang1-2026-12-06",
+   "league": "ITF",
+   "title": "W35 Singapore: Mu Jie Tzeng vs Zi Qi Shang",
    "outcomes": [
-    "Montana Grizzlies",
-    "Utah State Aggies"
+    "Mu Jie Tzeng",
+    "Zi Qi Shang"
    ],
-   "eslug": "cbb-mont-utahst-2026-12-05",
-   "screened_et": "2026-12-05 12:02:42 EST",
-   "screened_at": 1796490138.4539168,
+   "eslug": "itf-tzeng1-shang1-2026-12-06",
+   "screened_et": "2026-12-05 22:44:48 EST",
+   "screened_at": 1796528663.5547874,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-maslow-boscol-2026-12-05",
-   "market_id": "7217915",
+   "key": "itf-woo1-anugon1-2026-12-06",
+   "market_id": "7600184",
    "tokens": [
-    "41093791975447945546511325904518085606314761964042120700681309442112963492496",
-    "105499678439449352944667264088027342595299413048286456797683341314350422332515"
+    "795712981564934770924296102905091608834247573172638439968119520366749024256",
+    "795712981564934770924296102905091608834247573172638439968119520366749024257"
    ],
-   "token": "105499678439449352944667264088027342595299413048286456797683341314350422332515",
-   "fav": "Boston College Eagles",
-   "pregame": 0.93,
-   "start": 1796515200.0,
-   "start_et": "2026-12-05 19:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-maslow-boscol-2026-12-05",
-   "league": "NCAAB",
-   "title": "Massachusetts-Lowell River Hawks vs. Boston College Eagles",
+   "token": "795712981564934770924296102905091608834247573172638439968119520366749024257",
+   "fav": "Sreemanya Reddy Anugonda",
+   "pregame": 0.915,
+   "start": 1796538600.0,
+   "start_et": "2026-12-06 01:30:00 EST",
+   "url": "https://polymarket.com/event/itf-woo1-anugon1-2026-12-06",
+   "league": "ITF",
+   "title": "W35 Singapore: Caitlin Diane Woo vs Sreemanya Reddy Anugonda",
    "outcomes": [
-    "Massachusetts-Lowell River Hawks",
-    "Boston College Eagles"
+    "Caitlin Diane Woo",
+    "Sreemanya Reddy Anugonda"
    ],
-   "eslug": "cbb-maslow-boscol-2026-12-05",
-   "screened_et": "2026-12-05 12:02:42 EST",
-   "screened_at": 1796490138.4539168,
+   "eslug": "itf-woo1-anugon1-2026-12-06",
+   "screened_et": "2026-12-05 22:44:48 EST",
+   "screened_at": 1796528663.5547874,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-aubin1-hosoki1-2026-12-06",
+   "market_id": "7600183",
+   "tokens": [
+    "509776356733750979047839149130153923819054440195827015867033770959453552640",
+    "509776356733750979047839149130153923819054440195827015867033770959453552641"
+   ],
+   "token": "509776356733750979047839149130153923819054440195827015867033770959453552641",
+   "fav": "Yuka Hosoki",
+   "pregame": 0.945,
+   "start": 1796538845.505,
+   "start_et": "2026-12-06 01:34:05 EST",
+   "url": "https://polymarket.com/event/itf-aubin1-hosoki1-2026-12-06",
+   "league": "ITF",
+   "title": "W35 Singapore: Aziza Aubin vs Yuka Hosoki",
+   "outcomes": [
+    "Aziza Aubin",
+    "Yuka Hosoki"
+   ],
+   "eslug": "itf-aubin1-hosoki1-2026-12-06",
+   "screened_et": "2026-12-05 22:44:48 EST",
+   "screened_at": 1796528663.5547874,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-malik3-alkoto1-2026-12-06",
+   "market_id": "7604175",
+   "tokens": [
+    "639955981502313202240137837845493330066155802785054236333195487636195639296",
+    "639955981502313202240137837845493330066155802785054236333195487636195639297"
+   ],
+   "token": "639955981502313202240137837845493330066155802785054236333195487636195639297",
+   "fav": "Mousa Alkotop",
+   "pregame": 0.945,
+   "start": 1796540400.0,
+   "start_et": "2026-12-06 02:00:00 EST",
+   "url": "https://polymarket.com/event/itf-malik3-alkoto1-2026-12-06",
+   "league": "ITF",
+   "title": "M25 Islamabad: Zohaib Afzal Malik vs Mousa Alkotop",
+   "outcomes": [
+    "Zohaib Afzal Malik",
+    "Mousa Alkotop"
+   ],
+   "eslug": "itf-malik3-alkoto1-2026-12-06",
+   "screened_et": "2026-12-05 22:44:48 EST",
+   "screened_at": 1796528663.5547874,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-koenig1-limani1-2026-12-06",
+   "market_id": "7611295",
+   "tokens": [
+    "683023894932875076547601291472135932830982526536377546340591805938242945024",
+    "683023894932875076547601291472135932830982526536377546340591805938242945025"
+   ],
+   "token": "683023894932875076547601291472135932830982526536377546340591805938242945024",
+   "fav": "Timo Rosenkranz Koenig",
+   "pregame": 0.965,
+   "start": 1796540400.0,
+   "start_et": "2026-12-06 02:00:00 EST",
+   "url": "https://polymarket.com/event/itf-koenig1-limani1-2026-12-06",
+   "league": "ITF",
+   "title": "M15 Antalya: Timo Rosenkranz Koenig vs Florent Limani",
+   "outcomes": [
+    "Timo Rosenkranz Koenig",
+    "Florent Limani"
+   ],
+   "eslug": "itf-koenig1-limani1-2026-12-06",
+   "screened_et": "2026-12-05 22:44:48 EST",
+   "screened_at": 1796528663.5547874,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-esteve3-kodzhe1-2026-12-06",
+   "market_id": "7611972",
+   "tokens": [
+    "626886357637507225067689912514421080297455610109235505555657499826754420736",
+    "626886357637507225067689912514421080297455610109235505555657499826754420737"
+   ],
+   "token": "626886357637507225067689912514421080297455610109235505555657499826754420737",
+   "fav": "Alisa Kodzhebash",
+   "pregame": 0.935,
+   "start": 1796540400.0,
+   "start_et": "2026-12-06 02:00:00 EST",
+   "url": "https://polymarket.com/event/itf-esteve3-kodzhe1-2026-12-06",
+   "league": "ITF",
+   "title": "W15 Antalya: Ines Esteves vs Alisa Kodzhebash",
+   "outcomes": [
+    "Ines Esteves",
+    "Alisa Kodzhebash"
+   ],
+   "eslug": "itf-esteve3-kodzhe1-2026-12-06",
+   "screened_et": "2026-12-05 22:44:48 EST",
+   "screened_at": 1796528663.5547874,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-knese1-alkoto2-2026-12-06",
+   "market_id": "7604182",
+   "tokens": [
+    "691694265235629201487295127084107290963155168133518318149798019168829702144",
+    "691694265235629201487295127084107290963155168133518318149798019168829702145"
+   ],
+   "token": "691694265235629201487295127084107290963155168133518318149798019168829702145",
+   "fav": "Mohammad Alkotop",
+   "pregame": 0.94,
+   "start": 1796544000.0,
+   "start_et": "2026-12-06 03:00:00 EST",
+   "url": "https://polymarket.com/event/itf-knese1-alkoto2-2026-12-06",
+   "league": "ITF",
+   "title": "M25 Islamabad: Luca Emanuel Knese vs Mohammad Alkotop",
+   "outcomes": [
+    "Luca Emanuel Knese",
+    "Mohammad Alkotop"
+   ],
+   "eslug": "itf-knese1-alkoto2-2026-12-06",
+   "screened_et": "2026-12-05 22:44:48 EST",
+   "screened_at": 1796528663.5547874,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-mintz1-siband1-2026-12-06",
+   "market_id": "7604181",
+   "tokens": [
+    "731194895436342557825390199134261216530935087386688332272075310813497262080",
+    "731194895436342557825390199134261216530935087386688332272075310813497262081"
+   ],
+   "token": "731194895436342557825390199134261216530935087386688332272075310813497262081",
+   "fav": "Mehluli Don Ayanda Sibanda",
+   "pregame": 0.97,
+   "start": 1796544000.0,
+   "start_et": "2026-12-06 03:00:00 EST",
+   "url": "https://polymarket.com/event/itf-mintz1-siband1-2026-12-06",
+   "league": "ITF",
+   "title": "M25 Islamabad: Zachary Mintz vs Mehluli Don Ayanda Sibanda",
+   "outcomes": [
+    "Zachary Mintz",
+    "Mehluli Don Ayanda Sibanda"
+   ],
+   "eslug": "itf-mintz1-siband1-2026-12-06",
+   "screened_et": "2026-12-05 22:44:48 EST",
+   "screened_at": 1796528663.5547874,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-miller4-profil1-2026-12-06",
+   "market_id": "7611316",
+   "tokens": [
+    "598232372175712628166188799742595949712409661859536835893962938209607352320",
+    "598232372175712628166188799742595949712409661859536835893962938209607352321"
+   ],
+   "token": "598232372175712628166188799742595949712409661859536835893962938209607352321",
+   "fav": "Davide Profili",
+   "pregame": 0.965,
+   "start": 1796544000.0,
+   "start_et": "2026-12-06 03:00:00 EST",
+   "url": "https://polymarket.com/event/itf-miller4-profil1-2026-12-06",
+   "league": "ITF",
+   "title": "M15 Antalya: Kai Miller vs Davide Profili",
+   "outcomes": [
+    "Kai Miller",
+    "Davide Profili"
+   ],
+   "eslug": "itf-miller4-profil1-2026-12-06",
+   "screened_et": "2026-12-05 22:44:48 EST",
+   "screened_at": 1796528663.5547874,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-libera1-petit1-2026-12-06",
+   "market_id": "7612927",
+   "tokens": [
+    "596390045790208554972412137807808224504622991901311162268580526819368763392",
+    "596390045790208554972412137807808224504622991901311162268580526819368763393"
+   ],
+   "token": "596390045790208554972412137807808224504622991901311162268580526819368763393",
+   "fav": "Lenny Petit",
+   "pregame": 0.9,
+   "start": 1796545800.0,
+   "start_et": "2026-12-06 03:30:00 EST",
+   "url": "https://polymarket.com/event/itf-libera1-petit1-2026-12-06",
+   "league": "ITF",
+   "title": "M15 Monastir: Davide Liberati vs Lenny Petit",
+   "outcomes": [
+    "Davide Liberati",
+    "Lenny Petit"
+   ],
+   "eslug": "itf-libera1-petit1-2026-12-06",
+   "screened_et": "2026-12-05 22:44:48 EST",
+   "screened_at": 1796528663.5547874,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-catald1-marc1-2026-12-06",
+   "market_id": "7611327",
+   "tokens": [
+    "477967593408343765041766925624318110344982421303804721784074047761105813504",
+    "477967593408343765041766925624318110344982421303804721784074047761105813505"
+   ],
+   "token": "477967593408343765041766925624318110344982421303804721784074047761105813504",
+   "fav": "Carlo Cataldi",
+   "pregame": 0.9735,
+   "start": 1796547600.0,
+   "start_et": "2026-12-06 04:00:00 EST",
+   "url": "https://polymarket.com/event/itf-catald1-marc1-2026-12-06",
+   "league": "ITF",
+   "title": "M15 Antalya: Carlo Cataldi vs Luca Alexandru Marc",
+   "outcomes": [
+    "Carlo Cataldi",
+    "Luca Alexandru Marc"
+   ],
+   "eslug": "itf-catald1-marc1-2026-12-06",
+   "screened_et": "2026-12-05 22:44:48 EST",
+   "screened_at": 1796528663.5547874,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-karaka1-tufekc1-2026-12-06",
+   "market_id": "7611326",
+   "tokens": [
+    "818935517517689768992023345284339038013234046221277625511957665356531630080",
+    "818935517517689768992023345284339038013234046221277625511957665356531630081"
+   ],
+   "token": "818935517517689768992023345284339038013234046221277625511957665356531630081",
+   "fav": "Cagan Efe Tufekci",
+   "pregame": 0.9695,
+   "start": 1796547600.0,
+   "start_et": "2026-12-06 04:00:00 EST",
+   "url": "https://polymarket.com/event/itf-karaka1-tufekc1-2026-12-06",
+   "league": "ITF",
+   "title": "M15 Antalya: Muzaffer Karakaya vs Cagan Efe Tufekci",
+   "outcomes": [
+    "Muzaffer Karakaya",
+    "Cagan Efe Tufekci"
+   ],
+   "eslug": "itf-karaka1-tufekc1-2026-12-06",
+   "screened_et": "2026-12-05 22:44:48 EST",
+   "screened_at": 1796528663.5547874,
    "bet": false,
    "settled": false,
    "recorded": false

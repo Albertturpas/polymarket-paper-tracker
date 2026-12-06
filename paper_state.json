@@ -224,8 +224,23 @@
    "bet": false,
    "settled": false,
    "below_since": null
+  },
+  "itf-messer1-jani2-2026-12-06": {
+   "title": "W35 Singapore: Tia Messerli vs Vidhi Jani",
+   "league": "ITF",
+   "start": 1796528886.277,
+   "market_id": "7600187",
+   "fav": "Tia Messerli",
+   "token": "460118252288627707917431039724417184855597620813961531904763653298287804416",
+   "pregame": 0.92,
+   "recorded": 1796528688.1328962,
+   "recorded_et": "2026-12-05 22:44:48 EST",
+   "url": "https://polymarket.com/event/itf-messer1-jani2-2026-12-06",
+   "bet": false,
+   "settled": false,
+   "below_since": null
   }
  },
- "last_run_et": "2026-12-04 04:12:30 EST",
- "last_lean_check_et": "2026-12-04 04:12:30 EST"
+ "last_run_et": "2026-12-05 22:44:48 EST",
+ "last_lean_check_et": "2026-12-05 22:44:48 EST"
 }
