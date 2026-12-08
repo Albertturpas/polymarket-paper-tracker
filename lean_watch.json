@@ -1,59 +1,398 @@
 {
- "updated_et": "2026-12-06 15:54:26 EST",
- "updated_at": 1796590466.5314085,
- "count": 2,
+ "updated_et": "2026-12-07 19:39:54 EST",
+ "updated_at": 1796690374.8022602,
+ "count": 15,
  "by_league": {
-  "ITF": 2
+  "NCAAB": 2,
+  "ITF": 13
  },
  "games": [
   {
-   "key": "itf-catald1-marc1-2026-12-06",
-   "market_id": "7611327",
+   "key": "cbb-wm-miss-2026-12-07",
+   "market_id": "7279836",
    "tokens": [
-    "477967593408343765041766925624318110344982421303804721784074047761105813504",
-    "477967593408343765041766925624318110344982421303804721784074047761105813505"
+    "111633673977548866605880717536985252204901497016915858586668073394653355854298",
+    "16082250884906945581112923150192528344199122114936298583520699894652723862217"
    ],
-   "token": "477967593408343765041766925624318110344982421303804721784074047761105813504",
-   "fav": "Carlo Cataldi",
-   "pregame": 0.9735,
-   "start": 1796547600.0,
-   "start_et": "2026-12-06 04:00:00 EST",
-   "url": "https://polymarket.com/event/itf-catald1-marc1-2026-12-06",
-   "league": "ITF",
-   "title": "M15 Antalya: Carlo Cataldi vs Luca Alexandru Marc",
+   "token": "16082250884906945581112923150192528344199122114936298583520699894652723862217",
+   "fav": "Ole Miss Rebels",
+   "pregame": 0.972,
+   "start": 1796691600.0,
+   "start_et": "2026-12-07 20:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-wm-miss-2026-12-07",
+   "league": "NCAAB",
+   "title": "William & Mary Tribe vs. Ole Miss Rebels",
    "outcomes": [
-    "Carlo Cataldi",
-    "Luca Alexandru Marc"
+    "William & Mary Tribe",
+    "Ole Miss Rebels"
    ],
-   "eslug": "itf-catald1-marc1-2026-12-06",
-   "screened_et": "2026-12-05 22:44:48 EST",
-   "screened_at": 1796528663.5547874,
+   "eslug": "cbb-wm-miss-2026-12-07",
+   "screened_et": "2026-12-07 19:39:54 EST",
+   "screened_at": 1796690374.8022602,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "itf-karaka1-tufekc1-2026-12-06",
-   "market_id": "7611326",
+   "key": "itf-lin5-lim3-2026-12-08",
+   "market_id": "7653304",
    "tokens": [
-    "818935517517689768992023345284339038013234046221277625511957665356531630080",
-    "818935517517689768992023345284339038013234046221277625511957665356531630081"
+    "778262493427047775674064685113212434603466014197033546911335133853077471232",
+    "778262493427047775674064685113212434603466014197033546911335133853077471233"
    ],
-   "token": "818935517517689768992023345284339038013234046221277625511957665356531630081",
-   "fav": "Cagan Efe Tufekci",
-   "pregame": 0.9695,
-   "start": 1796547600.0,
-   "start_et": "2026-12-06 04:00:00 EST",
-   "url": "https://polymarket.com/event/itf-karaka1-tufekc1-2026-12-06",
+   "token": "778262493427047775674064685113212434603466014197033546911335133853077471232",
+   "fav": "Yu Jun Lin",
+   "pregame": 0.9495,
+   "start": 1796693400.0,
+   "start_et": "2026-12-07 20:30:00 EST",
+   "url": "https://polymarket.com/event/itf-lin5-lim3-2026-12-08",
    "league": "ITF",
-   "title": "M15 Antalya: Muzaffer Karakaya vs Cagan Efe Tufekci",
+   "title": "W35 Singapore: Yu Jun Lin vs Lynelle En Tong Lim",
    "outcomes": [
-    "Muzaffer Karakaya",
-    "Cagan Efe Tufekci"
+    "Yu Jun Lin",
+    "Lynelle En Tong Lim"
    ],
-   "eslug": "itf-karaka1-tufekc1-2026-12-06",
-   "screened_et": "2026-12-05 22:44:48 EST",
-   "screened_at": 1796528663.5547874,
+   "eslug": "itf-lin5-lim3-2026-12-08",
+   "screened_et": "2026-12-07 19:39:54 EST",
+   "screened_at": 1796690374.8022602,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-messer1-yuan2-2026-12-08",
+   "market_id": "7653306",
+   "tokens": [
+    "761290819017385408211798099207764517181140955649893107397133926262259056640",
+    "761290819017385408211798099207764517181140955649893107397133926262259056641"
+   ],
+   "token": "761290819017385408211798099207764517181140955649893107397133926262259056641",
+   "fav": "Chengyiyi Yuan",
+   "pregame": 0.95,
+   "start": 1796693400.0,
+   "start_et": "2026-12-07 20:30:00 EST",
+   "url": "https://polymarket.com/event/itf-messer1-yuan2-2026-12-08",
+   "league": "ITF",
+   "title": "W35 Singapore: Tia Messerli vs Chengyiyi Yuan",
+   "outcomes": [
+    "Tia Messerli",
+    "Chengyiyi Yuan"
+   ],
+   "eslug": "itf-messer1-yuan2-2026-12-08",
+   "screened_et": "2026-12-07 19:39:54 EST",
+   "screened_at": 1796690374.8022602,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-giam1-apisah1-2026-12-08",
+   "market_id": "7653309",
+   "tokens": [
+    "784445059036229532005900553742853281408441426607960065748306205497339412480",
+    "784445059036229532005900553742853281408441426607960065748306205497339412481"
+   ],
+   "token": "784445059036229532005900553742853281408441426607960065748306205497339412481",
+   "fav": "Violet Apisah",
+   "pregame": 0.955,
+   "start": 1796693400.0,
+   "start_et": "2026-12-07 20:30:00 EST",
+   "url": "https://polymarket.com/event/itf-giam1-apisah1-2026-12-08",
+   "league": "ITF",
+   "title": "W35 Singapore: Hannah Giam vs Violet Apisah",
+   "outcomes": [
+    "Hannah Giam",
+    "Violet Apisah"
+   ],
+   "eslug": "itf-giam1-apisah1-2026-12-08",
+   "screened_et": "2026-12-07 19:39:54 EST",
+   "screened_at": 1796690374.8022602,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-alast-okl-2026-12-07",
+   "market_id": "7279839",
+   "tokens": [
+    "107185316266264876062760967705335571175080546994918032591391662721386639757701",
+    "80381310893116736024430560205474055268233586724639003236411146695279660230396"
+   ],
+   "token": "80381310893116736024430560205474055268233586724639003236411146695279660230396",
+   "fav": "Oklahoma Sooners",
+   "pregame": 0.9805,
+   "start": 1796695200.0,
+   "start_et": "2026-12-07 21:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-alast-okl-2026-12-07",
+   "league": "NCAAB",
+   "title": "Alabama State Hornets vs. Oklahoma Sooners",
+   "outcomes": [
+    "Alabama State Hornets",
+    "Oklahoma Sooners"
+   ],
+   "eslug": "cbb-alast-okl-2026-12-07",
+   "screened_et": "2026-12-07 19:39:54 EST",
+   "screened_at": 1796690374.8022602,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-hazli1-hadzia1-2026-12-08",
+   "market_id": "7653723",
+   "tokens": [
+    "463526693373354864615164495131233627238389081128233660878178456553270542336",
+    "463526693373354864615164495131233627238389081128233660878178456553270542337"
+   ],
+   "token": "463526693373354864615164495131233627238389081128233660878178456553270542336",
+   "fav": "Imran Daniel Abdul Hazli",
+   "pregame": 0.93,
+   "start": 1796697000.0,
+   "start_et": "2026-12-07 21:30:00 EST",
+   "url": "https://polymarket.com/event/itf-hazli1-hadzia1-2026-12-08",
+   "league": "ITF",
+   "title": "M25 Singapore: Imran Daniel Abdul Hazli vs Deni Hadzialijagic",
+   "outcomes": [
+    "Imran Daniel Abdul Hazli",
+    "Deni Hadzialijagic"
+   ],
+   "eslug": "itf-hazli1-hadzia1-2026-12-08",
+   "screened_et": "2026-12-07 19:39:54 EST",
+   "screened_at": 1796690374.8022602,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-kulphi2-lin1-2026-12-08",
+   "market_id": "7653868",
+   "tokens": [
+    "461331181982225651713412453819684824619617312653379577964439207692562595840",
+    "461331181982225651713412453819684824619617312653379577964439207692562595841"
+   ],
+   "token": "461331181982225651713412453819684824619617312653379577964439207692562595841",
+   "fav": "Fang An Lin",
+   "pregame": 0.9545,
+   "start": 1796698800.0,
+   "start_et": "2026-12-07 22:00:00 EST",
+   "url": "https://polymarket.com/event/itf-kulphi2-lin1-2026-12-08",
+   "league": "ITF",
+   "title": "W15 Hua Hin: Sorvisa Kulphisanrat vs Fang An Lin",
+   "outcomes": [
+    "Sorvisa Kulphisanrat",
+    "Fang An Lin"
+   ],
+   "eslug": "itf-kulphi2-lin1-2026-12-08",
+   "screened_et": "2026-12-07 19:39:54 EST",
+   "screened_at": 1796690374.8022602,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-hansen1-naklo1-2026-12-08",
+   "market_id": "7653871",
+   "tokens": [
+    "513298773073467486820344364659785815055933786343772192944079745726883561472",
+    "513298773073467486820344364659785815055933786343772192944079745726883561473"
+   ],
+   "token": "513298773073467486820344364659785815055933786343772192944079745726883561473",
+   "fav": "Thasaporn Naklo",
+   "pregame": 0.9605,
+   "start": 1796698800.0,
+   "start_et": "2026-12-07 22:00:00 EST",
+   "url": "https://polymarket.com/event/itf-hansen1-naklo1-2026-12-08",
+   "league": "ITF",
+   "title": "W15 Hua Hin: Sarafina Olivia Hansen vs Thasaporn Naklo",
+   "outcomes": [
+    "Sarafina Olivia Hansen",
+    "Thasaporn Naklo"
+   ],
+   "eslug": "itf-hansen1-naklo1-2026-12-08",
+   "screened_et": "2026-12-07 19:39:54 EST",
+   "screened_at": 1796690374.8022602,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-salbie1-abdela2-2026-12-08",
+   "market_id": "7657456",
+   "tokens": [
+    "546055341356077748039108243197194448966146208907896677848772069069131087872",
+    "546055341356077748039108243197194448966146208907896677848772069069131087873"
+   ],
+   "token": "546055341356077748039108243197194448966146208907896677848772069069131087872",
+   "fav": "Marat Salbiev",
+   "pregame": 0.935,
+   "start": 1796720400.0,
+   "start_et": "2026-12-08 04:00:00 EST",
+   "url": "https://polymarket.com/event/itf-salbie1-abdela2-2026-12-08",
+   "league": "ITF",
+   "title": "M15 Sharm ElSheikh: Marat Salbiev vs Ahmed Abdelaziz",
+   "outcomes": [
+    "Marat Salbiev",
+    "Ahmed Abdelaziz"
+   ],
+   "eslug": "itf-salbie1-abdela2-2026-12-08",
+   "screened_et": "2026-12-07 19:39:54 EST",
+   "screened_at": 1796690374.8022602,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-giotis1-mazza1-2026-12-08",
+   "market_id": "7657514",
+   "tokens": [
+    "744972396353528757761010226039909917747403464327378847943336134314309976064",
+    "744972396353528757761010226039909917747403464327378847943336134314309976065"
+   ],
+   "token": "744972396353528757761010226039909917747403464327378847943336134314309976065",
+   "fav": "Manuel Mazza",
+   "pregame": 0.925,
+   "start": 1796720400.0,
+   "start_et": "2026-12-08 04:00:00 EST",
+   "url": "https://polymarket.com/event/itf-giotis1-mazza1-2026-12-08",
+   "league": "ITF",
+   "title": "M15 Antalya: Rafael Giotis vs Manuel Mazza",
+   "outcomes": [
+    "Rafael Giotis",
+    "Manuel Mazza"
+   ],
+   "eslug": "itf-giotis1-mazza1-2026-12-08",
+   "screened_et": "2026-12-07 19:39:54 EST",
+   "screened_at": 1796690374.8022602,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-lukosi1-sahnou1-2026-12-08",
+   "market_id": "7661085",
+   "tokens": [
+    "835086734012432921317385997219539008782661967598196622350043144695756881920",
+    "835086734012432921317385997219539008782661967598196622350043144695756881921"
+   ],
+   "token": "835086734012432921317385997219539008782661967598196622350043144695756881920",
+   "fav": "Andre Lukosiute",
+   "pregame": 0.925,
+   "start": 1796725800.0,
+   "start_et": "2026-12-08 05:30:00 EST",
+   "url": "https://polymarket.com/event/itf-lukosi1-sahnou1-2026-12-08",
+   "league": "ITF",
+   "title": "W15 Monastir: Andre Lukosiute vs nour sahnoun",
+   "outcomes": [
+    "Andre Lukosiute",
+    "nour sahnoun"
+   ],
+   "eslug": "itf-lukosi1-sahnou1-2026-12-08",
+   "screened_et": "2026-12-07 19:39:54 EST",
+   "screened_at": 1796690374.8022602,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-boussa1-rojas2-2026-12-08",
+   "market_id": "7661087",
+   "tokens": [
+    "778824568333191692023981505042196882648433685274883448166281271781709840384",
+    "778824568333191692023981505042196882648433685274883448166281271781709840385"
+   ],
+   "token": "778824568333191692023981505042196882648433685274883448166281271781709840385",
+   "fav": "Sofia Camila Rojas",
+   "pregame": 0.94,
+   "start": 1796725800.0,
+   "start_et": "2026-12-08 05:30:00 EST",
+   "url": "https://polymarket.com/event/itf-boussa1-rojas2-2026-12-08",
+   "league": "ITF",
+   "title": "W15 Monastir: Sarah Boussaffir vs Sofia Camila Rojas",
+   "outcomes": [
+    "Sarah Boussaffir",
+    "Sofia Camila Rojas"
+   ],
+   "eslug": "itf-boussa1-rojas2-2026-12-08",
+   "screened_et": "2026-12-07 19:39:54 EST",
+   "screened_at": 1796690374.8022602,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-alexan3-correa2-2026-12-08",
+   "market_id": "7661676",
+   "tokens": [
+    "660547786292687712887551643910736529486308680738430255537593997077463957504",
+    "660547786292687712887551643910736529486308680738430255537593997077463957505"
+   ],
+   "token": "660547786292687712887551643910736529486308680738430255537593997077463957504",
+   "fav": "Yannick Theodor Alexandrescou",
+   "pregame": 0.965,
+   "start": 1796742000.0,
+   "start_et": "2026-12-08 10:00:00 EST",
+   "url": "https://polymarket.com/event/itf-alexan3-correa2-2026-12-08",
+   "league": "ITF",
+   "title": "M15 Santiago: Yannick Theodor Alexandrescou vs Leon Achurra Correa",
+   "outcomes": [
+    "Yannick Theodor Alexandrescou",
+    "Leon Achurra Correa"
+   ],
+   "eslug": "itf-alexan3-correa2-2026-12-08",
+   "screened_et": "2026-12-07 19:39:54 EST",
+   "screened_at": 1796690374.8022602,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-tona1-citoli1-2026-12-08",
+   "market_id": "7666223",
+   "tokens": [
+    "523567146312218925732432029213838371158620835094322283931794356472131878912",
+    "523567146312218925732432029213838371158620835094322283931794356472131878913"
+   ],
+   "token": "523567146312218925732432029213838371158620835094322283931794356472131878912",
+   "fav": "Miriana Tona",
+   "pregame": 0.93,
+   "start": 1796745600.0,
+   "start_et": "2026-12-08 11:00:00 EST",
+   "url": "https://polymarket.com/event/itf-tona1-citoli1-2026-12-08",
+   "league": "ITF",
+   "title": "W15 Mogi das Cruzes: Miriana Tona vs Manuela Maia Citolino",
+   "outcomes": [
+    "Miriana Tona",
+    "Manuela Maia Citolino"
+   ],
+   "eslug": "itf-tona1-citoli1-2026-12-08",
+   "screened_et": "2026-12-07 19:39:54 EST",
+   "screened_at": 1796690374.8022602,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-barbos1-sigris1-2026-12-08",
+   "market_id": "7666224",
+   "tokens": [
+    "903464196473857796714109343856947159878116668279518939853837015596367085568",
+    "903464196473857796714109343856947159878116668279518939853837015596367085569"
+   ],
+   "token": "903464196473857796714109343856947159878116668279518939853837015596367085568",
+   "fav": "Giovana Schincariol Delatorre Barbosa",
+   "pregame": 0.91,
+   "start": 1796745600.0,
+   "start_et": "2026-12-08 11:00:00 EST",
+   "url": "https://polymarket.com/event/itf-barbos1-sigris1-2026-12-08",
+   "league": "ITF",
+   "title": "W15 Mogi das Cruzes: Giovana Schincariol Delatorre Barbosa vs Isadora Sigrist",
+   "outcomes": [
+    "Giovana Schincariol Delatorre Barbosa",
+    "Isadora Sigrist"
+   ],
+   "eslug": "itf-barbos1-sigris1-2026-12-08",
+   "screened_et": "2026-12-07 19:39:54 EST",
+   "screened_at": 1796690374.8022602,
    "bet": false,
    "settled": false,
    "recorded": false
