@@ -1,10 +1,10 @@
 {
- "updated_et": "2026-12-10 05:00:41 EST",
- "updated_at": 1796896809.4012299,
- "count": 15,
+ "updated_et": "2026-12-10 22:06:53 EST",
+ "updated_at": 1796958392.036761,
+ "count": 10,
  "by_league": {
-  "ITF": 12,
-  "NCAAB": 3
+  "ITF": 5,
+  "NCAAB": 5
  },
  "games": [
   {
@@ -16,9 +16,9 @@
    ],
    "token": "537843652100607070291273404136058505876108396610222847550373021780996521984",
    "fav": "Ergi Kirkin",
-   "pregame": 0.935,
-   "start": 1796900400.0,
-   "start_et": "2026-12-10 06:00:00 EST",
+   "pregame": 0.9515,
+   "start": 1796965200.0,
+   "start_et": "2026-12-11 00:00:00 EST",
    "url": "https://polymarket.com/event/itf-kirkin1-murtaz1-2026-12-10",
    "league": "ITF",
    "title": "M25 Islamabad: Ergi Kirkin vs Muzammil Murtaza",
@@ -27,8 +27,8 @@
     "Muzammil Murtaza"
    ],
    "eslug": "itf-kirkin1-murtaz1-2026-12-10",
-   "screened_et": "2026-12-10 05:00:41 EST",
-   "screened_at": 1796896809.4012299,
+   "screened_et": "2026-12-10 22:06:53 EST",
+   "screened_at": 1796958392.036761,
    "bet": false,
    "settled": false,
    "recorded": false
@@ -42,9 +42,9 @@
    ],
    "token": "841951162174812526228174249504778090975128826003799619527144768943926804480",
    "fav": "Edoardo Cherie Ligniere",
-   "pregame": 0.93,
-   "start": 1796904000.0,
-   "start_et": "2026-12-10 07:00:00 EST",
+   "pregame": 0.955,
+   "start": 1796968800.0,
+   "start_et": "2026-12-11 01:00:00 EST",
    "url": "https://polymarket.com/event/itf-lignie1-duran2-2026-12-10",
    "league": "ITF",
    "title": "M25 Islamabad: Edoardo Cherie Ligniere vs Tugra Duran",
@@ -53,346 +53,216 @@
     "Tugra Duran"
    ],
    "eslug": "itf-lignie1-duran2-2026-12-10",
-   "screened_et": "2026-12-10 05:00:41 EST",
-   "screened_at": 1796896809.4012299,
+   "screened_et": "2026-12-10 22:06:53 EST",
+   "screened_at": 1796958392.036761,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "itf-tona1-barbos1-2026-12-10",
-   "market_id": "7711233",
+   "key": "itf-samir1-ma2-2026-12-11",
+   "market_id": "7726478",
    "tokens": [
-    "604163777553934062174606252480522358137853575143478835781075949612771049472",
-    "604163777553934062174606252480522358137853575143478835781075949612771049473"
+    "739375438064265120605973859429563467094045990561835750701952893720908005376",
+    "739375438064265120605973859429563467094045990561835750701952893720908005377"
    ],
-   "token": "604163777553934062174606252480522358137853575143478835781075949612771049472",
-   "fav": "Miriana Tona",
-   "pregame": 0.94,
-   "start": 1796907600.0,
-   "start_et": "2026-12-10 08:00:00 EST",
-   "url": "https://polymarket.com/event/itf-tona1-barbos1-2026-12-10",
+   "token": "739375438064265120605973859429563467094045990561835750701952893720908005377",
+   "fav": "Connie Ma",
+   "pregame": 0.92,
+   "start": 1796976000.0,
+   "start_et": "2026-12-11 03:00:00 EST",
+   "url": "https://polymarket.com/event/itf-samir1-ma2-2026-12-11",
    "league": "ITF",
-   "title": "W15 Mogi das Cruzes: Miriana Tona vs Giovana Schincariol Delatorre Barbosa",
+   "title": "W35 Sharm ElSheikh: Sandra Samir vs Connie Ma",
    "outcomes": [
-    "Miriana Tona",
-    "Giovana Schincariol Delatorre Barbosa"
+    "Sandra Samir",
+    "Connie Ma"
    ],
-   "eslug": "itf-tona1-barbos1-2026-12-10",
-   "screened_et": "2026-12-10 05:00:41 EST",
-   "screened_at": 1796896809.4012299,
+   "eslug": "itf-samir1-ma2-2026-12-11",
+   "screened_et": "2026-12-10 22:06:53 EST",
+   "screened_at": 1796958392.036761,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "itf-gakhov1-tazabe1-2026-12-10",
-   "market_id": "7712688",
+   "key": "itf-vaissa1-rus1-2026-12-11",
+   "market_id": "7736401",
    "tokens": [
-    "496266152126611437774635707921489728829844416167506594313124617953004748800",
-    "496266152126611437774635707921489728829844416167506594313124617953004748801"
+    "707144813984719676952517423390564182028772281338230478184313884700259123200",
+    "707144813984719676952517423390564182028772281338230478184313884700259123201"
    ],
-   "token": "496266152126611437774635707921489728829844416167506594313124617953004748800",
-   "fav": "Ivan Gakhov",
-   "pregame": 0.94,
-   "start": 1796907600.0,
-   "start_et": "2026-12-10 08:00:00 EST",
-   "url": "https://polymarket.com/event/itf-gakhov1-tazabe1-2026-12-10",
-   "league": "ITF",
-   "title": "M25 Punta Cana: Ivan Gakhov vs Daniel Tazabekov",
-   "outcomes": [
-    "Ivan Gakhov",
-    "Daniel Tazabekov"
-   ],
-   "eslug": "itf-gakhov1-tazabe1-2026-12-10",
-   "screened_et": "2026-12-10 05:00:41 EST",
-   "screened_at": 1796896809.4012299,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "itf-mashta1-hernan11-2026-12-10",
-   "market_id": "7712689",
-   "tokens": [
-    "513606603627930854611032606767809974727844768921159110874007414845311287296",
-    "513606603627930854611032606767809974727844768921159110874007414845311287297"
-   ],
-   "token": "513606603627930854611032606767809974727844768921159110874007414845311287296",
-   "fav": "Nikita Mashtakov",
-   "pregame": 0.955,
-   "start": 1796907600.0,
-   "start_et": "2026-12-10 08:00:00 EST",
-   "url": "https://polymarket.com/event/itf-mashta1-hernan11-2026-12-10",
-   "league": "ITF",
-   "title": "M25 Punta Cana: Nikita Mashtakov vs Isaac Guerrero Hernandez",
-   "outcomes": [
-    "Nikita Mashtakov",
-    "Isaac Guerrero Hernandez"
-   ],
-   "eslug": "itf-mashta1-hernan11-2026-12-10",
-   "screened_et": "2026-12-10 05:00:41 EST",
-   "screened_at": 1796896809.4012299,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "itf-rodrig3-candio1-2026-12-10",
-   "market_id": "7711235",
-   "tokens": [
-    "588917547644898262572619115260202002704930401532806234358750711256925077504",
-    "588917547644898262572619115260202002704930401532806234358750711256925077505"
-   ],
-   "token": "588917547644898262572619115260202002704930401532806234358750711256925077505",
-   "fav": "Ana Candiotto",
-   "pregame": 0.91,
-   "start": 1796911200.0,
-   "start_et": "2026-12-10 09:00:00 EST",
-   "url": "https://polymarket.com/event/itf-rodrig3-candio1-2026-12-10",
-   "league": "ITF",
-   "title": "W15 Mogi das Cruzes: Beatriz Nahmias Melo Rodrigues vs Ana Candiotto",
-   "outcomes": [
-    "Beatriz Nahmias Melo Rodrigues",
-    "Ana Candiotto"
-   ],
-   "eslug": "itf-rodrig3-candio1-2026-12-10",
-   "screened_et": "2026-12-10 05:00:41 EST",
-   "screened_at": 1796896809.4012299,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "itf-vidal1-betton1-2026-12-10",
-   "market_id": "7711236",
-   "tokens": [
-    "455611956800116142082413680059324363149076197889140036131232468356544069632",
-    "455611956800116142082413680059324363149076197889140036131232468356544069633"
-   ],
-   "token": "455611956800116142082413680059324363149076197889140036131232468356544069632",
-   "fav": "Leticia Garcia Vidal",
-   "pregame": 0.915,
-   "start": 1796911200.0,
-   "start_et": "2026-12-10 09:00:00 EST",
-   "url": "https://polymarket.com/event/itf-vidal1-betton1-2026-12-10",
-   "league": "ITF",
-   "title": "W15 Mogi das Cruzes: Leticia Garcia Vidal vs Gabriela Carvalho Bettoni",
-   "outcomes": [
-    "Leticia Garcia Vidal",
-    "Gabriela Carvalho Bettoni"
-   ],
-   "eslug": "itf-vidal1-betton1-2026-12-10",
-   "screened_et": "2026-12-10 05:00:41 EST",
-   "screened_at": 1796896809.4012299,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "itf-soares1-rivoli1-2026-12-10",
-   "market_id": "7711237",
-   "tokens": [
-    "618995671787281744906213127103713061744260356343621092973212688555970658304",
-    "618995671787281744906213127103713061744260356343621092973212688555970658305"
-   ],
-   "token": "618995671787281744906213127103713061744260356343621092973212688555970658305",
-   "fav": "Pietra Rivoli",
-   "pregame": 0.95,
-   "start": 1796911200.0,
-   "start_et": "2026-12-10 09:00:00 EST",
-   "url": "https://polymarket.com/event/itf-soares1-rivoli1-2026-12-10",
-   "league": "ITF",
-   "title": "W15 Mogi das Cruzes: Mariana Soares vs Pietra Rivoli",
-   "outcomes": [
-    "Mariana Soares",
-    "Pietra Rivoli"
-   ],
-   "eslug": "itf-soares1-rivoli1-2026-12-10",
-   "screened_et": "2026-12-10 05:00:41 EST",
-   "screened_at": 1796896809.4012299,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "itf-zambur1-rus1-2026-12-10",
-   "market_id": "7713176",
-   "tokens": [
-    "528103565817532543369405784732970187958098253279250946744139099815314194432",
-    "528103565817532543369405784732970187958098253279250946744139099815314194433"
-   ],
-   "token": "528103565817532543369405784732970187958098253279250946744139099815314194433",
+   "token": "707144813984719676952517423390564182028772281338230478184313884700259123201",
    "fav": "Arantxa Rus",
-   "pregame": 0.91,
-   "start": 1796911200.0,
-   "start_et": "2026-12-10 09:00:00 EST",
-   "url": "https://polymarket.com/event/itf-zambur1-rus1-2026-12-10",
+   "pregame": 0.9,
+   "start": 1796995800.0,
+   "start_et": "2026-12-11 08:30:00 EST",
+   "url": "https://polymarket.com/event/itf-vaissa1-rus1-2026-12-11",
    "league": "ITF",
-   "title": "W50 Punta Cana: Ana Carmen Zamburek vs Arantxa Rus",
+   "title": "W50 Punta Cana: Dune Vaissaud vs Arantxa Rus",
    "outcomes": [
-    "Ana Carmen Zamburek",
+    "Dune Vaissaud",
     "Arantxa Rus"
    ],
-   "eslug": "itf-zambur1-rus1-2026-12-10",
-   "screened_et": "2026-12-10 05:00:41 EST",
-   "screened_at": 1796896809.4012299,
+   "eslug": "itf-vaissa1-rus1-2026-12-11",
+   "screened_et": "2026-12-10 22:06:53 EST",
+   "screened_at": 1796958392.036761,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "itf-vogt1-rain1-2026-12-10",
-   "market_id": "7713943",
+   "key": "itf-vogt1-fajard1-2026-12-11",
+   "market_id": "7735766",
    "tokens": [
-    "708801508337753276040718311131686991934780651240528346398370923565732069376",
-    "708801508337753276040718311131686991934780651240528346398370923565732069377"
+    "694763440069407715848674945669323546890268139576949261713985445741312606208",
+    "694763440069407715848674945669323546890268139576949261713985445741312606209"
    ],
-   "token": "708801508337753276040718311131686991934780651240528346398370923565732069376",
+   "token": "694763440069407715848674945669323546890268139576949261713985445741312606208",
    "fav": "Marie Vogt",
-   "pregame": 0.94,
-   "start": 1796911200.0,
-   "start_et": "2026-12-10 09:00:00 EST",
-   "url": "https://polymarket.com/event/itf-vogt1-rain1-2026-12-10",
+   "pregame": 0.92,
+   "start": 1797001200.0,
+   "start_et": "2026-12-11 10:00:00 EST",
+   "url": "https://polymarket.com/event/itf-vogt1-fajard1-2026-12-11",
    "league": "ITF",
-   "title": "W15 Lima: Marie Vogt vs Fernanda Rain",
+   "title": "W15 Lima: Marie Vogt vs Silvana Fajardo",
    "outcomes": [
     "Marie Vogt",
-    "Fernanda Rain"
+    "Silvana Fajardo"
    ],
-   "eslug": "itf-vogt1-rain1-2026-12-10",
-   "screened_et": "2026-12-10 05:00:41 EST",
-   "screened_at": 1796896809.4012299,
+   "eslug": "itf-vogt1-fajard1-2026-12-11",
+   "screened_et": "2026-12-10 22:06:53 EST",
+   "screened_at": 1796958392.036761,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "itf-presto1-mulvil1-2026-12-10",
-   "market_id": "7713945",
+   "key": "cbb-bresc-evans-2026-12-11",
+   "market_id": "7387168",
    "tokens": [
-    "838163970204932868232744473617920820322092419569159459315763657097187688448",
-    "838163970204932868232744473617920820322092419569159459315763657097187688449"
+    "86463556188193597393943034652776784152098996810544870309171518300770013898320",
+    "35477592334932772748773465999877948472823639320879381756254839390623915947087"
    ],
-   "token": "838163970204932868232744473617920820322092419569159459315763657097187688448",
-   "fav": "Janae Preston",
-   "pregame": 0.915,
-   "start": 1796918400.0,
-   "start_et": "2026-12-10 11:00:00 EST",
-   "url": "https://polymarket.com/event/itf-presto1-mulvil1-2026-12-10",
-   "league": "ITF",
-   "title": "W35 Weston, FL: Janae Preston vs Victoria Mulville",
+   "token": "35477592334932772748773465999877948472823639320879381756254839390623915947087",
+   "fav": "Evansville Purple Aces",
+   "pregame": 0.984,
+   "start": 1797008400.0,
+   "start_et": "2026-12-11 12:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-bresc-evans-2026-12-11",
+   "league": "NCAAB",
+   "title": "Brescia Bearcats vs. Evansville Purple Aces",
    "outcomes": [
-    "Janae Preston",
-    "Victoria Mulville"
+    "Brescia Bearcats",
+    "Evansville Purple Aces"
    ],
-   "eslug": "itf-presto1-mulvil1-2026-12-10",
-   "screened_et": "2026-12-10 05:00:41 EST",
-   "screened_at": 1796896809.4012299,
+   "eslug": "cbb-bresc-evans-2026-12-11",
+   "screened_et": "2026-12-10 22:06:53 EST",
+   "screened_at": 1796958392.036761,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "itf-torres4-george1-2026-12-10",
-   "market_id": "7712694",
+   "key": "cbb-ncg-ncst-2026-12-11",
+   "market_id": "7387133",
    "tokens": [
-    "604533023763439961092371008427455267021806973223793335752173710256791093248",
-    "604533023763439961092371008427455267021806973223793335752173710256791093249"
+    "69136856388274722132097406294164270058606024967404646192877808985050171044529",
+    "28381362583977222005366950378014326451918223757929113321338640254321561645871"
    ],
-   "token": "604533023763439961092371008427455267021806973223793335752173710256791093248",
-   "fav": "Juan Bautista Torres",
-   "pregame": 0.94,
-   "start": 1796922000.0,
-   "start_et": "2026-12-10 12:00:00 EST",
-   "url": "https://polymarket.com/event/itf-torres4-george1-2026-12-10",
-   "league": "ITF",
-   "title": "M25 Punta Cana: Juan Bautista Torres vs Benjamin Thomas George",
+   "token": "28381362583977222005366950378014326451918223757929113321338640254321561645871",
+   "fav": "North Carolina State Wolfpack",
+   "pregame": 0.9765,
+   "start": 1797033600.0,
+   "start_et": "2026-12-11 19:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-ncg-ncst-2026-12-11",
+   "league": "NCAAB",
+   "title": "UNCG Spartans vs. North Carolina State Wolfpack",
    "outcomes": [
-    "Juan Bautista Torres",
-    "Benjamin Thomas George"
+    "UNCG Spartans",
+    "North Carolina State Wolfpack"
    ],
-   "eslug": "itf-torres4-george1-2026-12-10",
-   "screened_et": "2026-12-10 05:00:41 EST",
-   "screened_at": 1796896809.4012299,
+   "eslug": "cbb-ncg-ncst-2026-12-11",
+   "screened_et": "2026-12-10 22:06:53 EST",
+   "screened_at": 1796958392.036761,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-lbst-illst-2026-12-10",
-   "market_id": "7363719",
+   "key": "cbb-ncc-drake-2026-12-11",
+   "market_id": "7387162",
    "tokens": [
-    "5432266248478466511420762181696558987194660851989428205574100659955642556454",
-    "30783852370020137970181078399305636420988521080026235840507477371728165836334"
+    "56022981964663675449129718634042869400814500723651801197339069961644647072980",
+    "3878870774197801141653559575696487494562268091221633009262420474303266592191"
    ],
-   "token": "30783852370020137970181078399305636420988521080026235840507477371728165836334",
-   "fav": "Illinois State Redbirds",
+   "token": "3878870774197801141653559575696487494562268091221633009262420474303266592191",
+   "fav": "Drake Bulldogs",
+   "pregame": 0.955,
+   "start": 1797035400.0,
+   "start_et": "2026-12-11 19:30:00 EST",
+   "url": "https://polymarket.com/event/cbb-ncc-drake-2026-12-11",
+   "league": "NCAAB",
+   "title": "North Carolina Central Eagles vs. Drake Bulldogs",
+   "outcomes": [
+    "North Carolina Central Eagles",
+    "Drake Bulldogs"
+   ],
+   "eslug": "cbb-ncc-drake-2026-12-11",
+   "screened_et": "2026-12-10 22:06:53 EST",
+   "screened_at": 1796958392.036761,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-pvam-sd-2026-12-11",
+   "market_id": "7387134",
+   "tokens": [
+    "60521337226569648619053124751576734004580115295613862347961026413244938646616",
+    "65108647214203004493100709291253613563485624168175509448667256014148361736120"
+   ],
+   "token": "65108647214203004493100709291253613563485624168175509448667256014148361736120",
+   "fav": "San Diego Toreros",
+   "pregame": 0.9455,
+   "start": 1797042600.0,
+   "start_et": "2026-12-11 21:30:00 EST",
+   "url": "https://polymarket.com/event/cbb-pvam-sd-2026-12-11",
+   "league": "NCAAB",
+   "title": "Prairie View A&M Panthers vs. San Diego Toreros",
+   "outcomes": [
+    "Prairie View A&M Panthers",
+    "San Diego Toreros"
+   ],
+   "eslug": "cbb-pvam-sd-2026-12-11",
+   "screened_et": "2026-12-10 22:06:53 EST",
+   "screened_at": 1796958392.036761,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-monst-sdst-2026-12-11",
+   "market_id": "7387143",
+   "tokens": [
+    "26685098732909455922785377116294497218491538123228441284614120445631627026202",
+    "45404621357088238811837190784849036981168041688043240527273665752552423220052"
+   ],
+   "token": "45404621357088238811837190784849036981168041688043240527273665752552423220052",
+   "fav": "San Diego State Aztecs",
    "pregame": 0.905,
-   "start": 1796947200.0,
-   "start_et": "2026-12-10 19:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-lbst-illst-2026-12-10",
+   "start": 1797044400.0,
+   "start_et": "2026-12-11 22:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-monst-sdst-2026-12-11",
    "league": "NCAAB",
-   "title": "Long Beach State Beach vs. Illinois State Redbirds",
+   "title": "Montana State Bobcats vs. San Diego State Aztecs",
    "outcomes": [
-    "Long Beach State Beach",
-    "Illinois State Redbirds"
+    "Montana State Bobcats",
+    "San Diego State Aztecs"
    ],
-   "eslug": "cbb-lbst-illst-2026-12-10",
-   "screened_et": "2026-12-10 05:00:41 EST",
-   "screened_at": 1796896809.4012299,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-just-dxst-2026-12-10",
-   "market_id": "7363731",
-   "tokens": [
-    "99449197499519146484398043380227142736599242144059336208192673816370062885342",
-    "84235900949708023276564192396599116950307754935859967728441693223839921029885"
-   ],
-   "token": "84235900949708023276564192396599116950307754935859967728441693223839921029885",
-   "fav": "Utah Tech Trailblazers",
-   "pregame": 0.98,
-   "start": 1796954400.0,
-   "start_et": "2026-12-10 21:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-just-dxst-2026-12-10",
-   "league": "NCAAB",
-   "title": "Justice College Lions vs. Utah Tech Trailblazers",
-   "outcomes": [
-    "Justice College Lions",
-    "Utah Tech Trailblazers"
-   ],
-   "eslug": "cbb-just-dxst-2026-12-10",
-   "screened_et": "2026-12-10 05:00:41 EST",
-   "screened_at": 1796896809.4012299,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-selou-cah-2026-12-10",
-   "market_id": "7363702",
-   "tokens": [
-    "71593547601831525796329652924707248930590792383685624508977490698364002296160",
-    "109252641752217764654806395754431335126694319271736402240074760329956826569363"
-   ],
-   "token": "109252641752217764654806395754431335126694319271736402240074760329956826569363",
-   "fav": "California Golden Bears",
-   "pregame": 0.96,
-   "start": 1796958000.0,
-   "start_et": "2026-12-10 22:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-selou-cah-2026-12-10",
-   "league": "NCAAB",
-   "title": "Southeastern Louisiana Lions vs. California Golden Bears",
-   "outcomes": [
-    "Southeastern Louisiana Lions",
-    "California Golden Bears"
-   ],
-   "eslug": "cbb-selou-cah-2026-12-10",
-   "screened_et": "2026-12-10 05:00:41 EST",
-   "screened_at": 1796896809.4012299,
+   "eslug": "cbb-monst-sdst-2026-12-11",
+   "screened_et": "2026-12-10 22:06:53 EST",
+   "screened_at": 1796958392.036761,
    "bet": false,
    "settled": false,
    "recorded": false
