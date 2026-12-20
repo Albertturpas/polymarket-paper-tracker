@@ -1,347 +1,242 @@
 {
- "updated_et": "2026-12-19 01:27:15 EST",
- "updated_at": 1797661614.726699,
+ "updated_et": "2026-12-20 02:09:30 EST",
+ "updated_at": 1797750541.0063245,
  "count": 15,
  "by_league": {
-  "ITF": 2,
-  "Counter-Strike": 2,
-  "NCAAB": 11
+  "ITF": 9,
+  "NCAAB": 6
  },
  "games": [
   {
-   "key": "itf-boussa1-paolet2-2026-12-19",
-   "market_id": "7905006",
+   "key": "itf-shanka1-trismu1-2026-12-20",
+   "market_id": "7921068",
    "tokens": [
-    "458257810934344109478700776491237090367190863182726545867514526447179923456",
-    "458257810934344109478700776491237090367190863182726545867514526447179923457"
+    "841818393326917073775917790534197673981733379628255237869707682648011309056",
+    "841818393326917073775917790534197673981733379628255237869707682648011309057"
    ],
-   "token": "458257810934344109478700776491237090367190863182726545867514526447179923457",
-   "fav": "Matilde Paoletti",
-   "pregame": 0.9,
-   "start": 1797670800.0,
-   "start_et": "2026-12-19 04:00:00 EST",
-   "url": "https://polymarket.com/event/itf-boussa1-paolet2-2026-12-19",
+   "token": "841818393326917073775917790534197673981733379628255237869707682648011309057",
+   "fav": "Gunawan Trismuwantara",
+   "pregame": 0.95,
+   "start": 1797753930.869,
+   "start_et": "2026-12-20 03:05:30 EST",
+   "url": "https://polymarket.com/event/itf-shanka1-trismu1-2026-12-20",
    "league": "ITF",
-   "title": "W15 Monastir: Sarah Boussaffir vs Matilde Paoletti",
+   "title": "M15 Bali: Mukkesh Sabaresh Vijay Shankar vs Gunawan Trismuwantara",
    "outcomes": [
-    "Sarah Boussaffir",
-    "Matilde Paoletti"
+    "Mukkesh Sabaresh Vijay Shankar",
+    "Gunawan Trismuwantara"
    ],
-   "eslug": "itf-boussa1-paolet2-2026-12-19",
-   "screened_et": "2026-12-19 01:27:15 EST",
-   "screened_at": 1797661614.726699,
+   "eslug": "itf-shanka1-trismu1-2026-12-20",
+   "screened_et": "2026-12-20 02:09:30 EST",
+   "screened_at": 1797750541.0063245,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "itf-gay2-malla1-2026-12-19",
-   "market_id": "7906399",
+   "key": "itf-zhaxem1-zyryan1-2026-12-20",
+   "market_id": "7926856",
    "tokens": [
-    "842098401328652170213623008268645092072841336983624385031023783285373272064",
-    "842098401328652170213623008268645092072841336983624385031023783285373272065"
+    "508433434011787383537546008350259098909462797311704159869992823427556179968",
+    "508433434011787383537546008350259098909462797311704159869992823427556179969"
    ],
-   "token": "842098401328652170213623008268645092072841336983624385031023783285373272065",
-   "fav": "Bastian Malla",
-   "pregame": 0.905,
-   "start": 1797688800.0,
-   "start_et": "2026-12-19 09:00:00 EST",
-   "url": "https://polymarket.com/event/itf-gay2-malla1-2026-12-19",
+   "token": "508433434011787383537546008350259098909462797311704159869992823427556179969",
+   "fav": "Anna Zyryanova",
+   "pregame": 0.9705,
+   "start": 1797754110.876,
+   "start_et": "2026-12-20 03:08:30 EST",
+   "url": "https://polymarket.com/event/itf-zhaxem1-zyryan1-2026-12-20",
    "league": "ITF",
-   "title": "M15 Santiago: Francisco Gay vs Bastian Malla",
+   "title": "W15 Antalya: Zhaniya Zhaxembay vs Anna Zyryanova",
    "outcomes": [
-    "Francisco Gay",
-    "Bastian Malla"
+    "Zhaniya Zhaxembay",
+    "Anna Zyryanova"
    ],
-   "eslug": "itf-gay2-malla1-2026-12-19",
-   "screened_et": "2026-12-19 01:27:15 EST",
-   "screened_at": 1797661614.726699,
+   "eslug": "itf-zhaxem1-zyryan1-2026-12-20",
+   "screened_et": "2026-12-20 02:09:30 EST",
+   "screened_at": 1797750541.0063245,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cs2-9z-lfc-2026-12-19",
-   "market_id": "7877688",
+   "key": "itf-chang2-muqori1-2026-12-20",
+   "market_id": "7921072",
    "tokens": [
-    "871020135338995125109733999238677110931206994677659360023987747419347484672",
-    "871020135338995125109733999238677110931206994677659360023987747419347484673"
+    "640100932949592551317030104013154515439855628486511698800678915599828516864",
+    "640100932949592551317030104013154515439855628486511698800678915599828516865"
    ],
-   "token": "871020135338995125109733999238677110931206994677659360023987747419347484672",
-   "fav": "9z",
-   "pregame": 0.963,
-   "start": 1797696000.0,
-   "start_et": "2026-12-19 11:00:00 EST",
-   "url": "https://polymarket.com/event/cs2-9z-lfc-2026-12-19",
-   "league": "Counter-Strike",
-   "title": "Counter-Strike: 9z vs LA FALCONETA (BO3) - Punto Gamers Cup Playoffs",
+   "token": "640100932949592551317030104013154515439855628486511698800678915599828516864",
+   "fav": "Alexander Chang",
+   "pregame": 0.95,
+   "start": 1797754230.855,
+   "start_et": "2026-12-20 03:10:30 EST",
+   "url": "https://polymarket.com/event/itf-chang2-muqori1-2026-12-20",
+   "league": "ITF",
+   "title": "M15 Bali: Alexander Chang vs M Mouressi Muqorib",
    "outcomes": [
-    "9z",
-    "LA FALCONETA"
+    "Alexander Chang",
+    "M Mouressi Muqorib"
    ],
-   "eslug": "cs2-9z-lfc-2026-12-19",
-   "screened_et": "2026-12-19 01:27:15 EST",
-   "screened_at": 1797661614.726699,
+   "eslug": "itf-chang2-muqori1-2026-12-20",
+   "screened_et": "2026-12-20 02:09:30 EST",
+   "screened_at": 1797750541.0063245,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-mrcy-stbon-2026-12-19",
-   "market_id": "7596404",
+   "key": "itf-panwar1-shroff1-2026-12-20",
+   "market_id": "7923147",
    "tokens": [
-    "650590435989685394845477065194122886736615825554661872359803673476945936384",
-    "650590435989685394845477065194122886736615825554661872359803673476945936385"
+    "590927358235659114259365715690445732436612623097484078518674664318031626240",
+    "590927358235659114259365715690445732436612623097484078518674664318031626241"
    ],
-   "token": "650590435989685394845477065194122886736615825554661872359803673476945936385",
-   "fav": "St. Bonaventure Bonnies",
-   "pregame": 0.94,
-   "start": 1797699600.0,
-   "start_et": "2026-12-19 12:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-mrcy-stbon-2026-12-19",
-   "league": "NCAAB",
-   "title": "Mercyhurst Lakers vs. St. Bonaventure Bonnies",
+   "token": "590927358235659114259365715690445732436612623097484078518674664318031626240",
+   "fav": "Yashaswini Panwar",
+   "pregame": 0.975,
+   "start": 1797757770.864,
+   "start_et": "2026-12-20 04:09:30 EST",
+   "url": "https://polymarket.com/event/itf-panwar1-shroff1-2026-12-20",
+   "league": "ITF",
+   "title": "W35 Pune: Yashaswini Panwar vs Sameeksha Shroff",
    "outcomes": [
-    "Mercyhurst Lakers",
-    "St. Bonaventure Bonnies"
+    "Yashaswini Panwar",
+    "Sameeksha Shroff"
    ],
-   "eslug": "cbb-mrcy-stbon-2026-12-19",
-   "screened_et": "2026-12-19 01:27:15 EST",
-   "screened_at": 1797661614.726699,
+   "eslug": "itf-panwar1-shroff1-2026-12-20",
+   "screened_et": "2026-12-20 02:09:30 EST",
+   "screened_at": 1797750541.0063245,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-murst-indst-2026-12-19",
-   "market_id": "7596514",
+   "key": "itf-dorokh2-perano1-2026-12-20",
+   "market_id": "7927153",
    "tokens": [
-    "671033749477338761721769507943434660152774871493293222588888639336383250432",
-    "671033749477338761721769507943434660152774871493293222588888639336383250433"
+    "681817427981403234906013600056577491118525198215658119881488419851039932416",
+    "681817427981403234906013600056577491118525198215658119881488419851039932417"
    ],
-   "token": "671033749477338761721769507943434660152774871493293222588888639336383250432",
-   "fav": "Murray State Racers",
-   "pregame": 0.925,
-   "start": 1797703200.0,
-   "start_et": "2026-12-19 13:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-murst-indst-2026-12-19",
-   "league": "NCAAB",
-   "title": "Murray State Racers vs. Indiana State Sycamores",
+   "token": "681817427981403234906013600056577491118525198215658119881488419851039932417",
+   "fav": "Leon Peranovic",
+   "pregame": 0.9635,
+   "start": 1797759000.0,
+   "start_et": "2026-12-20 04:30:00 EST",
+   "url": "https://polymarket.com/event/itf-dorokh2-perano1-2026-12-20",
+   "league": "ITF",
+   "title": "M15 Monastir: Fedor Dorokhov vs Leon Peranovic",
    "outcomes": [
-    "Murray State Racers",
-    "Indiana State Sycamores"
+    "Fedor Dorokhov",
+    "Leon Peranovic"
    ],
-   "eslug": "cbb-murst-indst-2026-12-19",
-   "screened_et": "2026-12-19 01:27:15 EST",
-   "screened_at": 1797661614.726699,
+   "eslug": "itf-dorokh2-perano1-2026-12-20",
+   "screened_et": "2026-12-20 02:09:30 EST",
+   "screened_at": 1797750541.0063245,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-emich-lou-2026-12-19",
-   "market_id": "7596365",
+   "key": "itf-dugard1-meiner1-2026-12-20",
+   "market_id": "7927155",
    "tokens": [
-    "872834885069751128030371188244928915750837417401207390596077115469067190272",
-    "872834885069751128030371188244928915750837417401207390596077115469067190273"
+    "600180455646297837845689730402587082023538904942197908456470944519628521472",
+    "600180455646297837845689730402587082023538904942197908456470944519628521473"
    ],
-   "token": "872834885069751128030371188244928915750837417401207390596077115469067190273",
-   "fav": "Louisville Cardinals",
-   "pregame": 0.978,
-   "start": 1797705000.0,
-   "start_et": "2026-12-19 13:30:00 EST",
-   "url": "https://polymarket.com/event/cbb-emich-lou-2026-12-19",
-   "league": "NCAAB",
-   "title": "Eastern Michigan Eagles vs. Louisville Cardinals",
+   "token": "600180455646297837845689730402587082023538904942197908456470944519628521472",
+   "fav": "Remy Dugardin",
+   "pregame": 0.9635,
+   "start": 1797759000.0,
+   "start_et": "2026-12-20 04:30:00 EST",
+   "url": "https://polymarket.com/event/itf-dugard1-meiner1-2026-12-20",
+   "league": "ITF",
+   "title": "M15 Monastir: Remy Dugardin vs Andre Meinertz",
    "outcomes": [
-    "Eastern Michigan Eagles",
-    "Louisville Cardinals"
+    "Remy Dugardin",
+    "Andre Meinertz"
    ],
-   "eslug": "cbb-emich-lou-2026-12-19",
-   "screened_et": "2026-12-19 01:27:15 EST",
-   "screened_at": 1797661614.726699,
+   "eslug": "itf-dugard1-meiner1-2026-12-20",
+   "screened_et": "2026-12-20 02:09:30 EST",
+   "screened_at": 1797750541.0063245,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-coppst-stjoe-2026-12-19",
-   "market_id": "7596442",
+   "key": "itf-visaya1-gadoiu1-2026-12-20",
+   "market_id": "7921073",
    "tokens": [
-    "500943532017699855286066815936235647620341017259294964915035557246202281984",
-    "500943532017699855286066815936235647620341017259294964915035557246202281985"
+    "722930615015430235864269581229954301644843818055161323420506638340365221888",
+    "722930615015430235864269581229954301644843818055161323420506638340365221889"
    ],
-   "token": "500943532017699855286066815936235647620341017259294964915035557246202281985",
-   "fav": "Saint Joseph's Hawks",
-   "pregame": 0.9755,
-   "start": 1797706800.0,
-   "start_et": "2026-12-19 14:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-coppst-stjoe-2026-12-19",
-   "league": "NCAAB",
-   "title": "Coppin State Eagles vs. Saint Joseph's Hawks",
+   "token": "722930615015430235864269581229954301644843818055161323420506638340365221888",
+   "fav": "Azuma Visaya",
+   "pregame": 0.9615,
+   "start": 1797759450.852,
+   "start_et": "2026-12-20 04:37:30 EST",
+   "url": "https://polymarket.com/event/itf-visaya1-gadoiu1-2026-12-20",
+   "league": "ITF",
+   "title": "M15 Bali: Azuma Visaya vs Andrei Corneliu Gadoiu",
    "outcomes": [
-    "Coppin State Eagles",
-    "Saint Joseph's Hawks"
+    "Azuma Visaya",
+    "Andrei Corneliu Gadoiu"
    ],
-   "eslug": "cbb-coppst-stjoe-2026-12-19",
-   "screened_et": "2026-12-19 01:27:15 EST",
-   "screened_at": 1797661614.726699,
+   "eslug": "itf-visaya1-gadoiu1-2026-12-20",
+   "screened_et": "2026-12-20 02:09:30 EST",
+   "screened_at": 1797750541.0063245,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-mdes-hamp-2026-12-19",
-   "market_id": "7596553",
+   "key": "itf-soussi1-collig1-2026-12-20",
+   "market_id": "7927160",
    "tokens": [
-    "745725518294794680907901265101625417319505381190224027851511523594555359232",
-    "745725518294794680907901265101625417319505381190224027851511523594555359233"
+    "813110931256010766524340321159883046497711338190843153713054937703566540800",
+    "813110931256010766524340321159883046497711338190843153713054937703566540801"
    ],
-   "token": "745725518294794680907901265101625417319505381190224027851511523594555359233",
-   "fav": "Hampton Pirates",
-   "pregame": 0.91,
-   "start": 1797706800.0,
-   "start_et": "2026-12-19 14:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-mdes-hamp-2026-12-19",
-   "league": "NCAAB",
-   "title": "Maryland Eastern Shore Hawks vs. Hampton Pirates",
+   "token": "813110931256010766524340321159883046497711338190843153713054937703566540801",
+   "fav": "Kylian Collignon",
+   "pregame": 0.955,
+   "start": 1797764400.0,
+   "start_et": "2026-12-20 06:00:00 EST",
+   "url": "https://polymarket.com/event/itf-soussi1-collig1-2026-12-20",
+   "league": "ITF",
+   "title": "M15 Monastir: Mohamed Malek Soussia vs Kylian Collignon",
    "outcomes": [
-    "Maryland Eastern Shore Hawks",
-    "Hampton Pirates"
+    "Mohamed Malek Soussia",
+    "Kylian Collignon"
    ],
-   "eslug": "cbb-mdes-hamp-2026-12-19",
-   "screened_et": "2026-12-19 01:27:15 EST",
-   "screened_at": 1797661614.726699,
+   "eslug": "itf-soussi1-collig1-2026-12-20",
+   "screened_et": "2026-12-20 02:09:30 EST",
+   "screened_at": 1797750541.0063245,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-lafay-pennst-2026-12-19",
-   "market_id": "7596371",
+   "key": "itf-chen8-ouesla1-2026-12-20",
+   "market_id": "7927173",
    "tokens": [
-    "695827736527339466764561478590192180838948928791074452841288422793437773824",
-    "695827736527339466764561478590192180838948928791074452841288422793437773825"
+    "484619612888651543728110781199493897664619921256936382421573521348052910080",
+    "484619612888651543728110781199493897664619921256936382421573521348052910081"
    ],
-   "token": "695827736527339466764561478590192180838948928791074452841288422793437773825",
-   "fav": "Penn State Nittany Lions",
-   "pregame": 0.91,
-   "start": 1797708600.0,
-   "start_et": "2026-12-19 14:30:00 EST",
-   "url": "https://polymarket.com/event/cbb-lafay-pennst-2026-12-19",
-   "league": "NCAAB",
-   "title": "Lafayette Leopards vs. Penn State Nittany Lions",
+   "token": "484619612888651543728110781199493897664619921256936382421573521348052910080",
+   "fav": "Xing Dao Chen",
+   "pregame": 0.956,
+   "start": 1797769800.0,
+   "start_et": "2026-12-20 07:30:00 EST",
+   "url": "https://polymarket.com/event/itf-chen8-ouesla1-2026-12-20",
+   "league": "ITF",
+   "title": "M15 Monastir: Xing Dao Chen vs Mohamed Amin Oueslati",
    "outcomes": [
-    "Lafayette Leopards",
-    "Penn State Nittany Lions"
+    "Xing Dao Chen",
+    "Mohamed Amin Oueslati"
    ],
-   "eslug": "cbb-lafay-pennst-2026-12-19",
-   "screened_et": "2026-12-19 01:27:15 EST",
-   "screened_at": 1797661614.726699,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-txs-txst-2026-12-19",
-   "market_id": "7596569",
-   "tokens": [
-    "533232430216173050577397415879249280844681144017821934851044970719579471872",
-    "533232430216173050577397415879249280844681144017821934851044970719579471873"
-   ],
-   "token": "533232430216173050577397415879249280844681144017821934851044970719579471873",
-   "fav": "Texas State Bobcats",
-   "pregame": 0.974,
-   "start": 1797708600.0,
-   "start_et": "2026-12-19 14:30:00 EST",
-   "url": "https://polymarket.com/event/cbb-txs-txst-2026-12-19",
-   "league": "NCAAB",
-   "title": "Texas Southern Tigers vs. Texas State Bobcats",
-   "outcomes": [
-    "Texas Southern Tigers",
-    "Texas State Bobcats"
-   ],
-   "eslug": "cbb-txs-txst-2026-12-19",
-   "screened_et": "2026-12-19 01:27:15 EST",
-   "screened_at": 1797661614.726699,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cs2-shin-ppg-2026-12-19",
-   "market_id": "7877692",
-   "tokens": [
-    "863405683907291450401445265991783970123694121869298238709116368579385622528",
-    "863405683907291450401445265991783970123694121869298238709116368579385622529"
-   ],
-   "token": "863405683907291450401445265991783970123694121869298238709116368579385622528",
-   "fav": "ShindeN",
-   "pregame": 0.925,
-   "start": 1797708600.0,
-   "start_et": "2026-12-19 14:30:00 EST",
-   "url": "https://polymarket.com/event/cs2-shin-ppg-2026-12-19",
-   "league": "Counter-Strike",
-   "title": "Counter-Strike: ShindeN vs PAPAGAIO (BO3) - Punto Gamers Cup Playoffs",
-   "outcomes": [
-    "ShindeN",
-    "PAPAGAIO"
-   ],
-   "eslug": "cs2-shin-ppg-2026-12-19",
-   "screened_et": "2026-12-19 01:27:15 EST",
-   "screened_at": 1797661614.726699,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-alaam-tenst-2026-12-19",
-   "market_id": "7596488",
-   "tokens": [
-    "686353428158428801341149675976993892572090054198841271108468987132240723968",
-    "686353428158428801341149675976993892572090054198841271108468987132240723969"
-   ],
-   "token": "686353428158428801341149675976993892572090054198841271108468987132240723969",
-   "fav": "Tennessee State Tigers",
-   "pregame": 0.9,
-   "start": 1797712200.0,
-   "start_et": "2026-12-19 15:30:00 EST",
-   "url": "https://polymarket.com/event/cbb-alaam-tenst-2026-12-19",
-   "league": "NCAAB",
-   "title": "Alabama A&M Bulldogs vs. Tennessee State Tigers",
-   "outcomes": [
-    "Alabama A&M Bulldogs",
-    "Tennessee State Tigers"
-   ],
-   "eslug": "cbb-alaam-tenst-2026-12-19",
-   "screened_et": "2026-12-19 01:27:15 EST",
-   "screened_at": 1797661614.726699,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-jax-usc-2026-12-19",
-   "market_id": "7596449",
-   "tokens": [
-    "462972616721200951939119666936758479536810841641740024683172594244290347008",
-    "462972616721200951939119666936758479536810841641740024683172594244290347009"
-   ],
-   "token": "462972616721200951939119666936758479536810841641740024683172594244290347009",
-   "fav": "USC Trojans",
-   "pregame": 0.993,
-   "start": 1797715800.0,
-   "start_et": "2026-12-19 16:30:00 EST",
-   "url": "https://polymarket.com/event/cbb-jax-usc-2026-12-19",
-   "league": "NCAAB",
-   "title": "Jacksonville Dolphins vs. USC Trojans",
-   "outcomes": [
-    "Jacksonville Dolphins",
-    "USC Trojans"
-   ],
-   "eslug": "cbb-jax-usc-2026-12-19",
-   "screened_et": "2026-12-19 01:27:15 EST",
-   "screened_at": 1797661614.726699,
+   "eslug": "itf-chen8-ouesla1-2026-12-20",
+   "screened_et": "2026-12-20 02:09:30 EST",
+   "screened_at": 1797750541.0063245,
    "bet": false,
    "settled": false,
    "recorded": false
@@ -355,7 +250,7 @@
    ],
    "token": "765309466141101597326701591881706689623839882605228936248559771976963457025",
    "fav": "Rutgers Scarlet Knights",
-   "pregame": 0.989,
+   "pregame": 0.9775,
    "start": 1797786000.0,
    "start_et": "2026-12-20 12:00:00 EST",
    "url": "https://polymarket.com/event/cbb-army-rutger-2026-12-20",
@@ -366,8 +261,8 @@
     "Rutgers Scarlet Knights"
    ],
    "eslug": "cbb-army-rutger-2026-12-20",
-   "screened_et": "2026-12-19 01:27:15 EST",
-   "screened_at": 1797661614.726699,
+   "screened_et": "2026-12-20 02:09:30 EST",
+   "screened_at": 1797750541.0063245,
    "bet": false,
    "settled": false,
    "recorded": false
@@ -381,7 +276,7 @@
    ],
    "token": "575520735464063840645548388003823869653474551474224984631508658167358685185",
    "fav": "Boston College Eagles",
-   "pregame": 0.9885,
+   "pregame": 0.987,
    "start": 1797786000.0,
    "start_et": "2026-12-20 12:00:00 EST",
    "url": "https://polymarket.com/event/cbb-nhvn-boscol-2026-12-20",
@@ -392,8 +287,112 @@
     "Boston College Eagles"
    ],
    "eslug": "cbb-nhvn-boscol-2026-12-20",
-   "screened_et": "2026-12-19 01:27:15 EST",
-   "screened_at": 1797661614.726699,
+   "screened_et": "2026-12-20 02:09:30 EST",
+   "screened_at": 1797750541.0063245,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-nw-okst-2026-12-20",
+   "market_id": "7625907",
+   "tokens": [
+    "540852593795980696051748168731758025266928019176062882571009465014359687168",
+    "540852593795980696051748168731758025266928019176062882571009465014359687169"
+   ],
+   "token": "540852593795980696051748168731758025266928019176062882571009465014359687169",
+   "fav": "Oklahoma State Cowboys",
+   "pregame": 0.915,
+   "start": 1797789600.0,
+   "start_et": "2026-12-20 13:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-nw-okst-2026-12-20",
+   "league": "NCAAB",
+   "title": "Northwestern Wildcats vs. Oklahoma State Cowboys",
+   "outcomes": [
+    "Northwestern Wildcats",
+    "Oklahoma State Cowboys"
+   ],
+   "eslug": "cbb-nw-okst-2026-12-20",
+   "screened_et": "2026-12-20 02:09:30 EST",
+   "screened_at": 1797750541.0063245,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-cencon-fordm-2026-12-20",
+   "market_id": "7625915",
+   "tokens": [
+    "663482576227609420138793140854586660367514794566079090022897355914790043648",
+    "663482576227609420138793140854586660367514794566079090022897355914790043649"
+   ],
+   "token": "663482576227609420138793140854586660367514794566079090022897355914790043649",
+   "fav": "Fordham Rams",
+   "pregame": 0.93,
+   "start": 1797793200.0,
+   "start_et": "2026-12-20 14:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-cencon-fordm-2026-12-20",
+   "league": "NCAAB",
+   "title": "Central Connecticut State Blue Devils vs. Fordham Rams",
+   "outcomes": [
+    "Central Connecticut State Blue Devils",
+    "Fordham Rams"
+   ],
+   "eslug": "cbb-cencon-fordm-2026-12-20",
+   "screened_et": "2026-12-20 02:09:30 EST",
+   "screened_at": 1797750541.0063245,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-niagra-duq-2026-12-20",
+   "market_id": "7625938",
+   "tokens": [
+    "595738147671670752006150730722631667935926611096639343988355150339213623296",
+    "595738147671670752006150730722631667935926611096639343988355150339213623297"
+   ],
+   "token": "595738147671670752006150730722631667935926611096639343988355150339213623297",
+   "fav": "Duquesne Dukes",
+   "pregame": 0.93,
+   "start": 1797793200.0,
+   "start_et": "2026-12-20 14:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-niagra-duq-2026-12-20",
+   "league": "NCAAB",
+   "title": "Niagara Purple Eagles vs. Duquesne Dukes",
+   "outcomes": [
+    "Niagara Purple Eagles",
+    "Duquesne Dukes"
+   ],
+   "eslug": "cbb-niagra-duq-2026-12-20",
+   "screened_et": "2026-12-20 02:09:30 EST",
+   "screened_at": 1797750541.0063245,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-south-cah-2026-12-20",
+   "market_id": "7625908",
+   "tokens": [
+    "901089631104314759722533643255906568087325699799094091814389659583589122048",
+    "901089631104314759722533643255906568087325699799094091814389659583589122049"
+   ],
+   "token": "901089631104314759722533643255906568087325699799094091814389659583589122049",
+   "fav": "California Golden Bears",
+   "pregame": 0.985,
+   "start": 1797796800.0,
+   "start_et": "2026-12-20 15:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-south-cah-2026-12-20",
+   "league": "NCAAB",
+   "title": "Southern Jaguars vs. California Golden Bears",
+   "outcomes": [
+    "Southern Jaguars",
+    "California Golden Bears"
+   ],
+   "eslug": "cbb-south-cah-2026-12-20",
+   "screened_et": "2026-12-20 02:09:30 EST",
+   "screened_at": 1797750541.0063245,
    "bet": false,
    "settled": false,
    "recorded": false
