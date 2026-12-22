@@ -1,6 +1,6 @@
 {
- "updated_et": "2026-12-22 10:29:50 EST",
- "updated_at": 1797953360.6135335,
+ "updated_et": "2026-12-22 15:58:30 EST",
+ "updated_at": 1797973109.4745657,
  "count": 15,
  "by_league": {
   "NCAAB": 15
@@ -145,7 +145,7 @@
    ],
    "token": "904043521146878272458274670582295337546927023929224359602942761095351238657",
    "fav": "Wake Forest Demon Deacons",
-   "pregame": 0.945,
+   "pregame": 0.942,
    "start": 1797973200.0,
    "start_et": "2026-12-22 16:00:00 EST",
    "url": "https://polymarket.com/event/cbb-presb-wake-2026-12-22",
@@ -160,7 +160,10 @@
    "screened_at": 1797953360.6135335,
    "bet": false,
    "settled": false,
-   "recorded": false
+   "recorded": true,
+   "recorded_at": 1797973109.4745657,
+   "recorded_et": "2026-12-22 15:58:29 EST",
+   "qualifies": true
   },
   {
    "key": "cbb-bing-syra-2026-12-22",
@@ -171,7 +174,7 @@
    ],
    "token": "551814945421434752195801113316843529951758602540202748930791892268179521537",
    "fav": "Syracuse Orange",
-   "pregame": 0.9905,
+   "pregame": 0.996,
    "start": 1797973200.0,
    "start_et": "2026-12-22 16:00:00 EST",
    "url": "https://polymarket.com/event/cbb-bing-syra-2026-12-22",
@@ -186,7 +189,10 @@
    "screened_at": 1797953360.6135335,
    "bet": false,
    "settled": false,
-   "recorded": false
+   "recorded": true,
+   "recorded_at": 1797973109.4745657,
+   "recorded_et": "2026-12-22 15:58:29 EST",
+   "qualifies": true
   },
   {
    "key": "cbb-ncc-sc-2026-12-22",
@@ -197,7 +203,7 @@
    ],
    "token": "646873409598893452781579945636767599384511048772185651074057293478655688705",
    "fav": "South Carolina Gamecocks",
-   "pregame": 0.9905,
+   "pregame": 0.9915,
    "start": 1797973200.0,
    "start_et": "2026-12-22 16:00:00 EST",
    "url": "https://polymarket.com/event/cbb-ncc-sc-2026-12-22",
@@ -212,7 +218,10 @@
    "screened_at": 1797953360.6135335,
    "bet": false,
    "settled": false,
-   "recorded": false
+   "recorded": true,
+   "recorded_at": 1797973109.4745657,
+   "recorded_et": "2026-12-22 15:58:29 EST",
+   "qualifies": true
   },
   {
    "key": "cbb-ucrvs-ucla-2026-12-22",
@@ -223,7 +232,7 @@
    ],
    "token": "558617912051126584033695144045317628794071376494605803957232074111513001985",
    "fav": "UCLA Bruins",
-   "pregame": 0.9965,
+   "pregame": 0.9955,
    "start": 1797973200.0,
    "start_et": "2026-12-22 16:00:00 EST",
    "url": "https://polymarket.com/event/cbb-ucrvs-ucla-2026-12-22",
@@ -238,7 +247,10 @@
    "screened_at": 1797953360.6135335,
    "bet": false,
    "settled": false,
-   "recorded": false
+   "recorded": true,
+   "recorded_at": 1797973109.4745657,
+   "recorded_et": "2026-12-22 15:58:29 EST",
+   "qualifies": true
   },
   {
    "key": "cbb-soumis-miss-2026-12-22",
@@ -249,7 +261,7 @@
    ],
    "token": "887779382428130492438689249018374194074246049167040438253994888672248332289",
    "fav": "Ole Miss Rebels",
-   "pregame": 0.987,
+   "pregame": 0.9895,
    "start": 1797973200.0,
    "start_et": "2026-12-22 16:00:00 EST",
    "url": "https://polymarket.com/event/cbb-soumis-miss-2026-12-22",
@@ -264,7 +276,10 @@
    "screened_at": 1797953360.6135335,
    "bet": false,
    "settled": false,
-   "recorded": false
+   "recorded": true,
+   "recorded_at": 1797973109.4745657,
+   "recorded_et": "2026-12-22 15:58:30 EST",
+   "qualifies": true
   },
   {
    "key": "cbb-neast-cah-2026-12-22",
