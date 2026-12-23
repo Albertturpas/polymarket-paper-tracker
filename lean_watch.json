@@ -1,63 +1,11 @@
 {
- "updated_et": "2026-12-22 19:59:57 EST",
- "updated_at": 1797987596.9393482,
- "count": 15,
+ "updated_et": "2026-12-23 01:55:44 EST",
+ "updated_at": 1798008943.252583,
+ "count": 13,
  "by_league": {
-  "NCAAB": 15
+  "NCAAB": 13
  },
  "games": [
-  {
-   "key": "cbb-alaam-ncst-2026-12-22",
-   "market_id": "7673558",
-   "tokens": [
-    "613305732902142516607050595782375384082732111209870292008002264016988667904",
-    "613305732902142516607050595782375384082732111209870292008002264016988667905"
-   ],
-   "token": "613305732902142516607050595782375384082732111209870292008002264016988667905",
-   "fav": "North Carolina State Wolfpack",
-   "pregame": 0.9905,
-   "start": 1797962400.0,
-   "start_et": "2026-12-22 13:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-alaam-ncst-2026-12-22",
-   "league": "NCAAB",
-   "title": "Alabama A&M Bulldogs vs. North Carolina State Wolfpack",
-   "outcomes": [
-    "Alabama A&M Bulldogs",
-    "North Carolina State Wolfpack"
-   ],
-   "eslug": "cbb-alaam-ncst-2026-12-22",
-   "screened_et": "2026-12-22 10:29:50 EST",
-   "screened_at": 1797953360.6135335,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-sacred-uk-2026-12-22",
-   "market_id": "7673655",
-   "tokens": [
-    "553834231293403541290416430798627932821624475396447975219363419642021281792",
-    "553834231293403541290416430798627932821624475396447975219363419642021281793"
-   ],
-   "token": "553834231293403541290416430798627932821624475396447975219363419642021281793",
-   "fav": "Kentucky Wildcats",
-   "pregame": 0.991,
-   "start": 1797962400.0,
-   "start_et": "2026-12-22 13:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-sacred-uk-2026-12-22",
-   "league": "NCAAB",
-   "title": "Sacred Heart Pioneers vs. Kentucky Wildcats",
-   "outcomes": [
-    "Sacred Heart Pioneers",
-    "Kentucky Wildcats"
-   ],
-   "eslug": "cbb-sacred-uk-2026-12-22",
-   "screened_et": "2026-12-22 10:29:50 EST",
-   "screened_at": 1797953360.6135335,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
   {
    "key": "cbb-colg-clmsn-2026-12-22",
    "market_id": "7673560",
