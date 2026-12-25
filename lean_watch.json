@@ -1,7 +1,36 @@
 {
- "updated_et": "2026-12-24 14:30:21 EST",
- "updated_at": 1798140599.9837055,
- "count": 0,
- "by_league": {},
- "games": []
+ "updated_et": "2026-12-24 22:22:42 EST",
+ "updated_at": 1798168941.9136078,
+ "count": 1,
+ "by_league": {
+  "ITF": 1
+ },
+ "games": [
+  {
+   "key": "itf-collig1-nester1-2026-12-25",
+   "market_id": "8028435",
+   "tokens": [
+    "505536314219682189438044139496523317927592835235047181195009626330881851392",
+    "505536314219682189438044139496523317927592835235047181195009626330881851393"
+   ],
+   "token": "505536314219682189438044139496523317927592835235047181195009626330881851393",
+   "fav": "Pyotr Nesterov",
+   "pregame": 0.935,
+   "start": 1798192800.0,
+   "start_et": "2026-12-25 05:00:00 EST",
+   "url": "https://polymarket.com/event/itf-collig1-nester1-2026-12-25",
+   "league": "ITF",
+   "title": "M15 Monastir: Kylian Collignon vs Pyotr Nesterov",
+   "outcomes": [
+    "Kylian Collignon",
+    "Pyotr Nesterov"
+   ],
+   "eslug": "itf-collig1-nester1-2026-12-25",
+   "screened_et": "2026-12-24 22:22:42 EST",
+   "screened_at": 1798168941.9136078,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  }
+ ]
 }
