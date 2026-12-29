@@ -1,398 +1,398 @@
 {
- "updated_et": "2026-12-28 05:57:20 EST",
- "updated_at": 1798455440.6114368,
+ "updated_et": "2026-12-28 22:45:41 EST",
+ "updated_at": 1798515911.3657568,
  "count": 15,
  "by_league": {
-  "ITF": 5,
-  "NCAAB": 10
+  "ITF": 6,
+  "NCAAB": 9
  },
  "games": [
   {
-   "key": "itf-kuhare1-singh11-2026-12-28",
-   "market_id": "8071704",
+   "key": "itf-leong1-sadiq1-2026-12-29",
+   "market_id": "8088982",
    "tokens": [
-    "476408492238362344225032396014276925735300514365673774858210128330120757248",
-    "476408492238362344225032396014276925735300514365673774858210128330120757249"
+    "872828074701611860320708857267701621628618216264753672766227825101096615936",
+    "872828074701611860320708857267701621628618216264753672766227825101096615937"
    ],
-   "token": "476408492238362344225032396014276925735300514365673774858210128330120757248",
-   "fav": "Polina Kuharenko",
-   "pregame": 0.92,
-   "start": 1798430400.0,
-   "start_et": "2026-12-27 23:00:00 EST",
-   "url": "https://polymarket.com/event/itf-kuhare1-singh11-2026-12-28",
-   "league": "ITF",
-   "title": "W35 Pune: Polina Kuharenko vs Sahira Singh",
-   "outcomes": [
-    "Polina Kuharenko",
-    "Sahira Singh"
-   ],
-   "eslug": "itf-kuhare1-singh11-2026-12-28",
-   "screened_et": "2026-12-27 22:00:33 EST",
-   "screened_at": 1798426806.4039996,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "itf-jani2-kuwata1-2026-12-28",
-   "market_id": "8071715",
-   "tokens": [
-    "507220081464187096796427170792067655717561124490992570023620056617416916992",
-    "507220081464187096796427170792067655717561124490992570023620056617416916993"
-   ],
-   "token": "507220081464187096796427170792067655717561124490992570023620056617416916993",
-   "fav": "Hiroko Kuwata",
-   "pregame": 0.94,
-   "start": 1798446600.0,
-   "start_et": "2026-12-28 03:30:00 EST",
-   "url": "https://polymarket.com/event/itf-jani2-kuwata1-2026-12-28",
-   "league": "ITF",
-   "title": "W35 Pune: Vidhi Jani vs Hiroko Kuwata",
-   "outcomes": [
-    "Vidhi Jani",
-    "Hiroko Kuwata"
-   ],
-   "eslug": "itf-jani2-kuwata1-2026-12-28",
-   "screened_et": "2026-12-27 22:00:33 EST",
-   "screened_at": 1798426806.4039996,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "itf-leong1-gowda2-2026-12-28",
-   "market_id": "8071718",
-   "tokens": [
-    "474582102507744148761186918669057998977455712240102662344159763204457627648",
-    "474582102507744148761186918669057998977455712240102662344159763204457627649"
-   ],
-   "token": "474582102507744148761186918669057998977455712240102662344159763204457627648",
+   "token": "872828074701611860320708857267701621628618216264753672766227825101096615936",
    "fav": "Shihomi Li Xuan Leong",
-   "pregame": 0.969,
-   "start": 1798446600.0,
-   "start_et": "2026-12-28 03:30:00 EST",
-   "url": "https://polymarket.com/event/itf-leong1-gowda2-2026-12-28",
+   "pregame": 0.925,
+   "start": 1798520400.0,
+   "start_et": "2026-12-29 00:00:00 EST",
+   "url": "https://polymarket.com/event/itf-leong1-sadiq1-2026-12-29",
    "league": "ITF",
-   "title": "W35 Pune: Shihomi Li Xuan Leong vs Lakshmi Gowda",
+   "title": "W35 Pune: Shihomi Li Xuan Leong vs Soha Sadiq",
    "outcomes": [
     "Shihomi Li Xuan Leong",
-    "Lakshmi Gowda"
+    "Soha Sadiq"
    ],
-   "eslug": "itf-leong1-gowda2-2026-12-28",
-   "screened_et": "2026-12-27 22:00:33 EST",
-   "screened_at": 1798426806.4039996,
+   "eslug": "itf-leong1-sadiq1-2026-12-29",
+   "screened_et": "2026-12-28 22:45:41 EST",
+   "screened_at": 1798515911.3657568,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "itf-khan1-knani1-2026-12-28",
-   "market_id": "8076861",
+   "key": "itf-kumru1-brunet1-2026-12-29",
+   "market_id": "8091712",
    "tokens": [
-    "717291968439332844098781478552119257792523664971399829116745256060814622720",
-    "717291968439332844098781478552119257792523664971399829116745256060814622721"
+    "619094455748948229380098079795053368854657000490718299787493839607896735744",
+    "619094455748948229380098079795053368854657000490718299787493839607896735745"
    ],
-   "token": "717291968439332844098781478552119257792523664971399829116745256060814622721",
-   "fav": "Omar Knani",
-   "pregame": 0.9705,
-   "start": 1798450200.0,
-   "start_et": "2026-12-28 04:30:00 EST",
-   "url": "https://polymarket.com/event/itf-khan1-knani1-2026-12-28",
+   "token": "619094455748948229380098079795053368854657000490718299787493839607896735744",
+   "fav": "Ada Kumru",
+   "pregame": 0.935,
+   "start": 1798536600.0,
+   "start_et": "2026-12-29 04:30:00 EST",
+   "url": "https://polymarket.com/event/itf-kumru1-brunet1-2026-12-29",
    "league": "ITF",
-   "title": "M15 Monastir: Meaizur Rahman Khan vs Omar Knani",
+   "title": "W15 Monastir: Ada Kumru vs Anna Brunet-Brady",
    "outcomes": [
-    "Meaizur Rahman Khan",
-    "Omar Knani"
+    "Ada Kumru",
+    "Anna Brunet-Brady"
    ],
-   "eslug": "itf-khan1-knani1-2026-12-28",
-   "screened_et": "2026-12-27 22:00:33 EST",
-   "screened_at": 1798426806.4039996,
+   "eslug": "itf-kumru1-brunet1-2026-12-29",
+   "screened_et": "2026-12-28 22:45:41 EST",
+   "screened_at": 1798515911.3657568,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "itf-yousse2-semeni1-2026-12-28",
-   "market_id": "8077167",
+   "key": "itf-laskut1-moneva1-2026-12-29",
+   "market_id": "8091713",
    "tokens": [
-    "733709110348639051546821367467715546853050110996111301783082167540440367104",
-    "733709110348639051546821367467715546853050110996111301783082167540440367105"
+    "765566033338718366788182146863086093555015899190575886112202415970583576576",
+    "765566033338718366788182146863086093555015899190575886112202415970583576577"
    ],
-   "token": "733709110348639051546821367467715546853050110996111301783082167540440367105",
-   "fav": "Marija Semenistaja",
-   "pregame": 0.9655,
-   "start": 1798455600.0,
-   "start_et": "2026-12-28 06:00:00 EST",
-   "url": "https://polymarket.com/event/itf-yousse2-semeni1-2026-12-28",
+   "token": "765566033338718366788182146863086093555015899190575886112202415970583576576",
+   "fav": "Ksenia Laskutova",
+   "pregame": 0.952,
+   "start": 1798536600.0,
+   "start_et": "2026-12-29 04:30:00 EST",
+   "url": "https://polymarket.com/event/itf-laskut1-moneva1-2026-12-29",
    "league": "ITF",
-   "title": "W15 Monastir: LINA YOUSSEF vs Marija Semenistaja",
+   "title": "W15 Monastir: Ksenia Laskutova vs Yoana Moneva",
    "outcomes": [
-    "LINA YOUSSEF",
-    "Marija Semenistaja"
+    "Ksenia Laskutova",
+    "Yoana Moneva"
    ],
-   "eslug": "itf-yousse2-semeni1-2026-12-28",
-   "screened_et": "2026-12-27 22:00:33 EST",
-   "screened_at": 1798426806.4039996,
+   "eslug": "itf-laskut1-moneva1-2026-12-29",
+   "screened_et": "2026-12-28 22:45:41 EST",
+   "screened_at": 1798515911.3657568,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-manhv-fairdk-2026-12-28",
-   "market_id": "7808460",
+   "key": "itf-naw1-amiri1-2026-12-29",
+   "market_id": "8093860",
    "tokens": [
-    "828366957921067996473054939135578462742200104205212560175615729193638166528",
-    "828366957921067996473054939135578462742200104205212560175615729193638166529"
+    "846704327549200050086086746402184328866491375816852999300877030805727084544",
+    "846704327549200050086086746402184328866491375816852999300877030805727084545"
    ],
-   "token": "828366957921067996473054939135578462742200104205212560175615729193638166529",
-   "fav": "Fairleigh Dickinson Knights",
-   "pregame": 0.985,
-   "start": 1798477200.0,
-   "start_et": "2026-12-28 12:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-manhv-fairdk-2026-12-28",
+   "token": "846704327549200050086086746402184328866491375816852999300877030805727084544",
+   "fav": "Hazem Naw",
+   "pregame": 0.9615,
+   "start": 1798536600.0,
+   "start_et": "2026-12-29 04:30:00 EST",
+   "url": "https://polymarket.com/event/itf-naw1-amiri1-2026-12-29",
+   "league": "ITF",
+   "title": "M15 Monastir: Hazem Naw vs Farzan Amiri",
+   "outcomes": [
+    "Hazem Naw",
+    "Farzan Amiri"
+   ],
+   "eslug": "itf-naw1-amiri1-2026-12-29",
+   "screened_et": "2026-12-28 22:45:41 EST",
+   "screened_at": 1798515911.3657568,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-houas1-mandel2-2026-12-29",
+   "market_id": "8091715",
+   "tokens": [
+    "493298041784477771328294200112462170931396294577259972242027217878591209472",
+    "493298041784477771328294200112462170931396294577259972242027217878591209473"
+   ],
+   "token": "493298041784477771328294200112462170931396294577259972242027217878591209473",
+   "fav": "Katerina Mandelikova",
+   "pregame": 0.935,
+   "start": 1798542000.0,
+   "start_et": "2026-12-29 06:00:00 EST",
+   "url": "https://polymarket.com/event/itf-houas1-mandel2-2026-12-29",
+   "league": "ITF",
+   "title": "W15 Monastir: lamiss Houas vs Katerina Mandelikova",
+   "outcomes": [
+    "lamiss Houas",
+    "Katerina Mandelikova"
+   ],
+   "eslug": "itf-houas1-mandel2-2026-12-29",
+   "screened_et": "2026-12-28 22:45:41 EST",
+   "screened_at": 1798515911.3657568,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "itf-ezzedi1-jialin1-2026-12-29",
+   "market_id": "8091717",
+   "tokens": [
+    "805634426041489615489791967991190147004133095579567629337681807592417918976",
+    "805634426041489615489791967991190147004133095579567629337681807592417918977"
+   ],
+   "token": "805634426041489615489791967991190147004133095579567629337681807592417918977",
+   "fav": "Jialin Tian",
+   "pregame": 0.925,
+   "start": 1798542000.0,
+   "start_et": "2026-12-29 06:00:00 EST",
+   "url": "https://polymarket.com/event/itf-ezzedi1-jialin1-2026-12-29",
+   "league": "ITF",
+   "title": "W15 Monastir: Meriem Ben Ezzedine vs Jialin Tian",
+   "outcomes": [
+    "Meriem Ben Ezzedine",
+    "Jialin Tian"
+   ],
+   "eslug": "itf-ezzedi1-jialin1-2026-12-29",
+   "screened_et": "2026-12-28 22:45:41 EST",
+   "screened_at": 1798515911.3657568,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-houbap-okst-2026-12-29",
+   "market_id": "7830185",
+   "tokens": [
+    "829210477496296502488527509479557128565630146241178912119590620809522053120",
+    "829210477496296502488527509479557128565630146241178912119590620809522053121"
+   ],
+   "token": "829210477496296502488527509479557128565630146241178912119590620809522053121",
+   "fav": "Oklahoma State Cowboys",
+   "pregame": 0.9815,
+   "start": 1798570800.0,
+   "start_et": "2026-12-29 14:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-houbap-okst-2026-12-29",
    "league": "NCAAB",
-   "title": "Manhattanville Valiants vs. Fairleigh Dickinson Knights",
+   "title": "Houston Christian Huskies vs. Oklahoma State Cowboys",
    "outcomes": [
-    "Manhattanville Valiants",
-    "Fairleigh Dickinson Knights"
+    "Houston Christian Huskies",
+    "Oklahoma State Cowboys"
    ],
-   "eslug": "cbb-manhv-fairdk-2026-12-28",
-   "screened_et": "2026-12-27 22:00:33 EST",
-   "screened_at": 1798426806.4039996,
+   "eslug": "cbb-houbap-okst-2026-12-29",
+   "screened_et": "2026-12-28 22:45:41 EST",
+   "screened_at": 1798515911.3657568,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-stlb-flatl-2026-12-28",
-   "market_id": "7808470",
+   "key": "cbb-gcl-del-2026-12-29",
+   "market_id": "7830254",
    "tokens": [
-    "620284997186541067682433922976223718985306433936934167928873232448666730496",
-    "620284997186541067682433922976223718985306433936934167928873232448666730497"
+    "739775901787904823799834673302379740829889752049834975490037958516383154176",
+    "739775901787904823799834673302379740829889752049834975490037958516383154177"
    ],
-   "token": "620284997186541067682433922976223718985306433936934167928873232448666730497",
-   "fav": "Florida Atlantic Owls",
-   "pregame": 0.9905,
-   "start": 1798480800.0,
-   "start_et": "2026-12-28 13:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-stlb-flatl-2026-12-28",
+   "token": "739775901787904823799834673302379740829889752049834975490037958516383154177",
+   "fav": "Delaware Fightin' Blue Hens",
+   "pregame": 0.989,
+   "start": 1798570800.0,
+   "start_et": "2026-12-29 14:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-gcl-del-2026-12-29",
    "league": "NCAAB",
-   "title": "St. Thomas (FL) Bobcats vs. Florida Atlantic Owls",
+   "title": "Georgian Court Lions vs. Delaware Fightin' Blue Hens",
    "outcomes": [
-    "St. Thomas (FL) Bobcats",
-    "Florida Atlantic Owls"
+    "Georgian Court Lions",
+    "Delaware Fightin' Blue Hens"
    ],
-   "eslug": "cbb-stlb-flatl-2026-12-28",
-   "screened_et": "2026-12-27 22:00:33 EST",
-   "screened_at": 1798426806.4039996,
+   "eslug": "cbb-gcl-del-2026-12-29",
+   "screened_et": "2026-12-28 22:45:41 EST",
+   "screened_at": 1798515911.3657568,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-ftlaud-jax-2026-12-28",
-   "market_id": "7808441",
+   "key": "cbb-spbmtd-ncashe-2026-12-29",
+   "market_id": "7830276",
    "tokens": [
-    "475122116011074089282394450859520978455864173153188857132487437218295578624",
-    "475122116011074089282394450859520978455864173153188857132487437218295578625"
+    "694136785842538559346345720514517521843336224441503320084128655624223326208",
+    "694136785842538559346345720514517521843336224441503320084128655624223326209"
    ],
-   "token": "475122116011074089282394450859520978455864173153188857132487437218295578625",
-   "fav": "Jacksonville Dolphins",
-   "pregame": 0.9925,
-   "start": 1798484400.0,
-   "start_et": "2026-12-28 14:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-ftlaud-jax-2026-12-28",
+   "token": "694136785842538559346345720514517521843336224441503320084128655624223326209",
+   "fav": "UNC Asheville Bulldogs",
+   "pregame": 0.989,
+   "start": 1798570800.0,
+   "start_et": "2026-12-29 14:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-spbmtd-ncashe-2026-12-29",
    "league": "NCAAB",
-   "title": "Fort Lauderdale Eagles vs. Jacksonville Dolphins",
+   "title": "Spartanburg Methodist Pioneers vs. UNC Asheville Bulldogs",
    "outcomes": [
-    "Fort Lauderdale Eagles",
-    "Jacksonville Dolphins"
+    "Spartanburg Methodist Pioneers",
+    "UNC Asheville Bulldogs"
    ],
-   "eslug": "cbb-ftlaud-jax-2026-12-28",
-   "screened_et": "2026-12-27 22:00:33 EST",
-   "screened_at": 1798426806.4039996,
+   "eslug": "cbb-spbmtd-ncashe-2026-12-29",
+   "screened_et": "2026-12-28 22:45:41 EST",
+   "screened_at": 1798515911.3657568,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-fltech-flgc-2026-12-28",
-   "market_id": "7808443",
+   "key": "cbb-emer-maslow-2026-12-29",
+   "market_id": "7830283",
    "tokens": [
-    "588778042868156518784195213496534766324286612578588747495171482582729621504",
-    "588778042868156518784195213496534766324286612578588747495171482582729621505"
+    "731177986366294897756698922643811489316953421134153853741066044441305808896",
+    "731177986366294897756698922643811489316953421134153853741066044441305808897"
    ],
-   "token": "588778042868156518784195213496534766324286612578588747495171482582729621505",
-   "fav": "Florida Gulf Coast Eagles",
-   "pregame": 0.9895,
-   "start": 1798484400.0,
-   "start_et": "2026-12-28 14:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-fltech-flgc-2026-12-28",
+   "token": "731177986366294897756698922643811489316953421134153853741066044441305808897",
+   "fav": "Massachusetts-Lowell River Hawks",
+   "pregame": 0.986,
+   "start": 1798570800.0,
+   "start_et": "2026-12-29 14:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-emer-maslow-2026-12-29",
    "league": "NCAAB",
-   "title": "Florida Tech Panthers vs. Florida Gulf Coast Eagles",
+   "title": "Emerson Lions vs. Massachusetts-Lowell River Hawks",
    "outcomes": [
-    "Florida Tech Panthers",
-    "Florida Gulf Coast Eagles"
+    "Emerson Lions",
+    "Massachusetts-Lowell River Hawks"
    ],
-   "eslug": "cbb-fltech-flgc-2026-12-28",
-   "screened_et": "2026-12-27 22:00:33 EST",
-   "screened_at": 1798426806.4039996,
+   "eslug": "cbb-emer-maslow-2026-12-29",
+   "screened_et": "2026-12-28 22:45:41 EST",
+   "screened_at": 1798515911.3657568,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-true-ncc-2026-12-28",
-   "market_id": "7808453",
+   "key": "cbb-tamu-hou-2026-12-29",
+   "market_id": "7830285",
    "tokens": [
-    "465072900928206331210165424363183570615499119061701582565395858960395796480",
-    "465072900928206331210165424363183570615499119061701582565395858960395796481"
+    "560645297320782642774006328651134814301888900867348570428127016394462068736",
+    "560645297320782642774006328651134814301888900867348570428127016394462068737"
    ],
-   "token": "465072900928206331210165424363183570615499119061701582565395858960395796481",
-   "fav": "North Carolina Central Eagles",
-   "pregame": 0.9885,
-   "start": 1798484400.0,
-   "start_et": "2026-12-28 14:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-true-ncc-2026-12-28",
+   "token": "560645297320782642774006328651134814301888900867348570428127016394462068737",
+   "fav": "Houston Cougars",
+   "pregame": 0.989,
+   "start": 1798570800.0,
+   "start_et": "2026-12-29 14:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-tamu-hou-2026-12-29",
    "league": "NCAAB",
-   "title": "Truett-McConnell Bears vs. North Carolina Central Eagles",
+   "title": "Texas A&M-Corpus Christi Islanders vs. Houston Cougars",
    "outcomes": [
-    "Truett-McConnell Bears",
-    "North Carolina Central Eagles"
+    "Texas A&M-Corpus Christi Islanders",
+    "Houston Cougars"
    ],
-   "eslug": "cbb-true-ncc-2026-12-28",
-   "screened_et": "2026-12-27 22:00:33 EST",
-   "screened_at": 1798426806.4039996,
+   "eslug": "cbb-tamu-hou-2026-12-29",
+   "screened_et": "2026-12-28 22:45:41 EST",
+   "screened_at": 1798515911.3657568,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-morri-winth-2026-12-28",
-   "market_id": "7808452",
+   "key": "cbb-bryst-ohio-2026-12-29",
+   "market_id": "7830297",
    "tokens": [
-    "605052556561816487489834901784040816268657398176519507178549101584313221120",
-    "605052556561816487489834901784040816268657398176519507178549101584313221121"
+    "611910246394228997268093038591105146439830502809998245548358248373180956672",
+    "611910246394228997268093038591105146439830502809998245548358248373180956673"
    ],
-   "token": "605052556561816487489834901784040816268657398176519507178549101584313221121",
-   "fav": "Winthrop Eagles",
+   "token": "611910246394228997268093038591105146439830502809998245548358248373180956673",
+   "fav": "Ohio Bobcats",
    "pregame": 0.99,
-   "start": 1798488000.0,
-   "start_et": "2026-12-28 15:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-morri-winth-2026-12-28",
+   "start": 1798574400.0,
+   "start_et": "2026-12-29 15:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-bryst-ohio-2026-12-29",
    "league": "NCAAB",
-   "title": "Morris College Hornets vs. Winthrop Eagles",
+   "title": "Bryant & Stratton (OH) Bobcats vs. Ohio Bobcats",
    "outcomes": [
-    "Morris College Hornets",
-    "Winthrop Eagles"
+    "Bryant & Stratton (OH) Bobcats",
+    "Ohio Bobcats"
    ],
-   "eslug": "cbb-morri-winth-2026-12-28",
-   "screened_et": "2026-12-27 22:00:33 EST",
-   "screened_at": 1798426806.4039996,
+   "eslug": "cbb-bryst-ohio-2026-12-29",
+   "screened_et": "2026-12-28 22:45:41 EST",
+   "screened_at": 1798515911.3657568,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-snok-south-2026-12-28",
-   "market_id": "7808456",
+   "key": "cbb-bcook-cin-2026-12-29",
+   "market_id": "7830267",
    "tokens": [
-    "783098800278622254364575742123985771459962277400267787342426775946461708288",
-    "783098800278622254364575742123985771459962277400267787342426775946461708289"
+    "692233063217188490456490115249013261026338151048360361912640573133922762752",
+    "692233063217188490456490115249013261026338151048360361912640573133922762753"
    ],
-   "token": "783098800278622254364575742123985771459962277400267787342426775946461708289",
-   "fav": "Southern Jaguars",
+   "token": "692233063217188490456490115249013261026338151048360361912640573133922762753",
+   "fav": "Cincinnati Bearcats",
    "pregame": 0.985,
-   "start": 1798488000.0,
-   "start_et": "2026-12-28 15:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-snok-south-2026-12-28",
+   "start": 1798581600.0,
+   "start_et": "2026-12-29 17:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-bcook-cin-2026-12-29",
    "league": "NCAAB",
-   "title": "Southern-New Orleans Knights vs. Southern Jaguars",
+   "title": "Bethune-Cookman Wildcats vs. Cincinnati Bearcats",
    "outcomes": [
-    "Southern-New Orleans Knights",
-    "Southern Jaguars"
+    "Bethune-Cookman Wildcats",
+    "Cincinnati Bearcats"
    ],
-   "eslug": "cbb-snok-south-2026-12-28",
-   "screened_et": "2026-12-27 22:00:33 EST",
-   "screened_at": 1798426806.4039996,
+   "eslug": "cbb-bcook-cin-2026-12-29",
+   "screened_et": "2026-12-28 22:45:41 EST",
+   "screened_at": 1798515911.3657568,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-ever-port-2026-12-28",
-   "market_id": "7808436",
+   "key": "cbb-tamsa-txs-2026-12-29",
+   "market_id": "7830304",
    "tokens": [
-    "700539417713430065067177352319400949527813566762313969857853288836621139968",
-    "700539417713430065067177352319400949527813566762313969857853288836621139969"
+    "483468829591045374453611608160783459623648762279710074084112181431298424832",
+    "483468829591045374453611608160783459623648762279710074084112181431298424833"
    ],
-   "token": "700539417713430065067177352319400949527813566762313969857853288836621139969",
-   "fav": "Portland Pilots",
-   "pregame": 0.9875,
-   "start": 1798495200.0,
-   "start_et": "2026-12-28 17:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-ever-port-2026-12-28",
+   "token": "483468829591045374453611608160783459623648762279710074084112181431298424833",
+   "fav": "Texas Southern Tigers",
+   "pregame": 0.985,
+   "start": 1798581600.0,
+   "start_et": "2026-12-29 17:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-tamsa-txs-2026-12-29",
    "league": "NCAAB",
-   "title": "Evergreen State Geoducks vs. Portland Pilots",
+   "title": "Texas A&M-San Antonio Jaguars vs. Texas Southern Tigers",
    "outcomes": [
-    "Evergreen State Geoducks",
-    "Portland Pilots"
+    "Texas A&M-San Antonio Jaguars",
+    "Texas Southern Tigers"
    ],
-   "eslug": "cbb-ever-port-2026-12-28",
-   "screened_et": "2026-12-27 22:00:33 EST",
-   "screened_at": 1798426806.4039996,
+   "eslug": "cbb-tamsa-txs-2026-12-29",
+   "screened_et": "2026-12-28 22:45:41 EST",
+   "screened_at": 1798515911.3657568,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-camp-mspst-2026-12-28",
-   "market_id": "7808435",
+   "key": "cbb-scarst-sc-2026-12-29",
+   "market_id": "7830266",
    "tokens": [
-    "497905664495113564234954583175683216472617883980430072240269019756894355456",
-    "497905664495113564234954583175683216472617883980430072240269019756894355457"
+    "462208198125997281027299695378832541916128248757090477685687333609279586304",
+    "462208198125997281027299695378832541916128248757090477685687333609279586305"
    ],
-   "token": "497905664495113564234954583175683216472617883980430072240269019756894355457",
-   "fav": "Mississippi State Bulldogs",
-   "pregame": 0.94,
-   "start": 1798504200.0,
-   "start_et": "2026-12-28 19:30:00 EST",
-   "url": "https://polymarket.com/event/cbb-camp-mspst-2026-12-28",
+   "token": "462208198125997281027299695378832541916128248757090477685687333609279586305",
+   "fav": "South Carolina Gamecocks",
+   "pregame": 0.99,
+   "start": 1798585200.0,
+   "start_et": "2026-12-29 18:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-scarst-sc-2026-12-29",
    "league": "NCAAB",
-   "title": "Campbell Fighting Camels vs. Mississippi State Bulldogs",
+   "title": "South Carolina State Bulldogs vs. South Carolina Gamecocks",
    "outcomes": [
-    "Campbell Fighting Camels",
-    "Mississippi State Bulldogs"
+    "South Carolina State Bulldogs",
+    "South Carolina Gamecocks"
    ],
-   "eslug": "cbb-camp-mspst-2026-12-28",
-   "screened_et": "2026-12-27 22:00:33 EST",
-   "screened_at": 1798426806.4039996,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-msvlst-txtech-2026-12-28",
-   "market_id": "7808439",
-   "tokens": [
-    "495731548177171148477044187278631726504197005732418803021755969960339832832",
-    "495731548177171148477044187278631726504197005732418803021755969960339832833"
-   ],
-   "token": "495731548177171148477044187278631726504197005732418803021755969960339832833",
-   "fav": "Texas Tech Red Raiders",
-   "pregame": 0.992,
-   "start": 1798504200.0,
-   "start_et": "2026-12-28 19:30:00 EST",
-   "url": "https://polymarket.com/event/cbb-msvlst-txtech-2026-12-28",
-   "league": "NCAAB",
-   "title": "Mississippi Valley State Delta Devils vs. Texas Tech Red Raiders",
-   "outcomes": [
-    "Mississippi Valley State Delta Devils",
-    "Texas Tech Red Raiders"
-   ],
-   "eslug": "cbb-msvlst-txtech-2026-12-28",
-   "screened_et": "2026-12-27 22:00:33 EST",
-   "screened_at": 1798426806.4039996,
+   "eslug": "cbb-scarst-sc-2026-12-29",
+   "screened_et": "2026-12-28 22:45:41 EST",
+   "screened_at": 1798515911.3657568,
    "bet": false,
    "settled": false,
    "recorded": false
