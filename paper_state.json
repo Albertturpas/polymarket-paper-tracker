@@ -1,20 +1,5 @@
 {
  "games": {
-  "itf-kuhare1-singh11-2026-12-28": {
-   "title": "W35 Pune: Polina Kuharenko vs Sahira Singh",
-   "league": "ITF",
-   "start": 1798430400.0,
-   "market_id": "8071704",
-   "fav": "Polina Kuharenko",
-   "token": "476408492238362344225032396014276925735300514365673774858210128330120757248",
-   "pregame": 0.92,
-   "recorded": 1798455440.6114368,
-   "recorded_et": "2026-12-28 05:57:20 EST",
-   "url": "https://polymarket.com/event/itf-kuhare1-singh11-2026-12-28",
-   "bet": false,
-   "settled": false,
-   "below_since": null
-  },
   "itf-jani2-kuwata1-2026-12-28": {
    "title": "W35 Pune: Vidhi Jani vs Hiroko Kuwata",
    "league": "ITF",
@@ -59,8 +44,38 @@
    "bet": false,
    "settled": false,
    "below_since": null
+  },
+  "itf-omarkh1-dorokh1-2026-12-31": {
+   "title": "M15 Monastir: Amir Omarkhanov vs Ivan Dorokhov",
+   "league": "ITF",
+   "start": 1798705800.0,
+   "market_id": "8141813",
+   "fav": "Amir Omarkhanov",
+   "token": "592013330097895808834336823141169683984638852530421801053197718878269997056",
+   "pregame": 0.9505,
+   "recorded": 1798705385.5979536,
+   "recorded_et": "2026-12-31 03:23:05 EST",
+   "url": "https://polymarket.com/event/itf-omarkh1-dorokh1-2026-12-31",
+   "bet": false,
+   "settled": false,
+   "below_since": null
+  },
+  "itf-pikkaa1-banks1-2026-12-31": {
+   "title": "W15 Monastir: Charlotte Pikkaart vs Amarni Banks",
+   "league": "ITF",
+   "start": 1798705800.0,
+   "market_id": "8142101",
+   "fav": "Amarni Banks",
+   "token": "835326507837943264007460311260088226319019850722787653082277647545610010625",
+   "pregame": 0.955,
+   "recorded": 1798705385.5979536,
+   "recorded_et": "2026-12-31 03:23:05 EST",
+   "url": "https://polymarket.com/event/itf-pikkaa1-banks1-2026-12-31",
+   "bet": false,
+   "settled": false,
+   "below_since": null
   }
  },
- "last_run_et": "2026-12-28 05:57:20 EST",
- "last_lean_check_et": "2026-12-28 05:57:20 EST"
+ "last_run_et": "2026-12-31 03:23:05 EST",
+ "last_lean_check_et": "2026-12-31 03:23:05 EST"
 }
