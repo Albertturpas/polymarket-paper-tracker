@@ -1,242 +1,320 @@
 {
- "updated_et": "2026-12-31 17:05:32 EST",
- "updated_at": 1798754731.6235914,
- "count": 9,
+ "updated_et": "2027-01-01 18:30:50 EST",
+ "updated_at": 1798846225.4412954,
+ "count": 12,
  "by_league": {
-  "ITF": 1,
-  "NCAAB": 8
+  "Counter-Strike": 3,
+  "NCAAB": 9
  },
  "games": [
   {
-   "key": "itf-kopp1-khotch1-2026-12-31",
-   "market_id": "8143970",
+   "key": "cs2-tyloo-mad11-2027-01-02",
+   "market_id": "8148123",
    "tokens": [
-    "625498457369241555567026404473568896508109020587398566534450306496193363968",
-    "625498457369241555567026404473568896508109020587398566534450306496193363969"
+    "505903461769666875839472892822041464331218537510322238417470712577603403776",
+    "505903461769666875839472892822041464331218537510322238417470712577603403777"
    ],
-   "token": "625498457369241555567026404473568896508109020587398566534450306496193363968",
-   "fav": "Sandro Kopp",
-   "pregame": 0.966,
-   "start": 1798714800.0,
-   "start_et": "2026-12-31 06:00:00 EST",
-   "url": "https://polymarket.com/event/itf-kopp1-khotch1-2026-12-31",
-   "league": "ITF",
-   "title": "M25 Marrakech: Sandro Kopp vs Egor Khotchenkov",
+   "token": "505903461769666875839472892822041464331218537510322238417470712577603403776",
+   "fav": "TYLOO",
+   "pregame": 0.915,
+   "start": 1798880400.0,
+   "start_et": "2027-01-02 04:00:00 EST",
+   "url": "https://polymarket.com/event/cs2-tyloo-mad11-2027-01-02",
+   "league": "Counter-Strike",
+   "title": "Counter-Strike: TYLOO vs madlikewizards (BO3) - Asian Champions League Challenger Playoffs",
    "outcomes": [
-    "Sandro Kopp",
-    "Egor Khotchenkov"
+    "TYLOO",
+    "madlikewizards"
    ],
-   "eslug": "itf-kopp1-khotch1-2026-12-31",
-   "screened_et": "2026-12-31 03:23:05 EST",
-   "screened_at": 1798705357.514636,
+   "eslug": "cs2-tyloo-mad11-2027-01-02",
+   "screened_et": "2027-01-01 18:30:50 EST",
+   "screened_at": 1798846225.4412954,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-sarl-colmb-2026-12-31",
-   "market_id": "7875783",
+   "key": "cs2-big5-1113-2027-01-02",
+   "market_id": "8137780",
    "tokens": [
-    "721526433297015982283857820603058684138175877757786370725563332126398480384",
-    "721526433297015982283857820603058684138175877757786370725563332126398480385"
+    "580754873434000994295431343957201019992729327794859864212156999220135460864",
+    "580754873434000994295431343957201019992729327794859864212156999220135460865"
    ],
-   "token": "721526433297015982283857820603058684138175877757786370725563332126398480385",
-   "fav": "Columbia Lions",
-   "pregame": 0.989,
-   "start": 1798740000.0,
-   "start_et": "2026-12-31 13:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-sarl-colmb-2026-12-31",
+   "token": "580754873434000994295431343957201019992729327794859864212156999220135460864",
+   "fav": "BIG",
+   "pregame": 0.935,
+   "start": 1798884000.0,
+   "start_et": "2027-01-02 05:00:00 EST",
+   "url": "https://polymarket.com/event/cs2-big5-1113-2027-01-02",
+   "league": "Counter-Strike",
+   "title": "Counter-Strike: BIG vs 1113 (BO3) - RES Showdown Europe Playoffs",
+   "outcomes": [
+    "BIG",
+    "1113"
+   ],
+   "eslug": "cs2-big5-1113-2027-01-02",
+   "screened_et": "2027-01-01 18:30:50 EST",
+   "screened_at": 1798846225.4412954,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-gtech-syra-2027-01-02",
+   "market_id": "7917125",
+   "tokens": [
+    "617053126205406318570048849222565549168637146456508119012051375876669964288",
+    "617053126205406318570048849222565549168637146456508119012051375876669964289"
+   ],
+   "token": "617053126205406318570048849222565549168637146456508119012051375876669964289",
+   "fav": "Syracuse Orange",
+   "pregame": 0.925,
+   "start": 1798909200.0,
+   "start_et": "2027-01-02 12:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-gtech-syra-2027-01-02",
    "league": "NCAAB",
-   "title": "Sarah Lawrence Gryphons vs. Columbia Lions",
+   "title": "Georgia Tech Yellow Jackets vs. Syracuse Orange",
    "outcomes": [
-    "Sarah Lawrence Gryphons",
-    "Columbia Lions"
+    "Georgia Tech Yellow Jackets",
+    "Syracuse Orange"
    ],
-   "eslug": "cbb-sarl-colmb-2026-12-31",
-   "screened_et": "2026-12-31 03:23:05 EST",
-   "screened_at": 1798705357.514636,
+   "eslug": "cbb-gtech-syra-2027-01-02",
+   "screened_et": "2027-01-01 18:30:50 EST",
+   "screened_at": 1798846225.4412954,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-regen-hamp-2026-12-31",
-   "market_id": "7875784",
+   "key": "cbb-kanst-bayl-2027-01-02",
+   "market_id": "7917370",
    "tokens": [
-    "807531450857565788034531990583420384613180484847837504316220160724084719616",
-    "807531450857565788034531990583420384613180484847837504316220160724084719617"
+    "568593099865975182318239903106596252789866838602089082425179301302893543424",
+    "568593099865975182318239903106596252789866838602089082425179301302893543425"
    ],
-   "token": "807531450857565788034531990583420384613180484847837504316220160724084719617",
-   "fav": "Hampton Pirates",
-   "pregame": 0.989,
-   "start": 1798740000.0,
-   "start_et": "2026-12-31 13:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-regen-hamp-2026-12-31",
-   "league": "NCAAB",
-   "title": "Regent Royals vs. Hampton Pirates",
-   "outcomes": [
-    "Regent Royals",
-    "Hampton Pirates"
-   ],
-   "eslug": "cbb-regen-hamp-2026-12-31",
-   "screened_et": "2026-12-31 03:23:05 EST",
-   "screened_at": 1798705357.514636,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-bowst-howrd-2026-12-31",
-   "market_id": "7875790",
-   "tokens": [
-    "854585521916352362517134107552586955254275362838602520426445485375454445568",
-    "854585521916352362517134107552586955254275362838602520426445485375454445569"
-   ],
-   "token": "854585521916352362517134107552586955254275362838602520426445485375454445569",
-   "fav": "Howard Bison",
-   "pregame": 0.985,
-   "start": 1798740000.0,
-   "start_et": "2026-12-31 13:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-bowst-howrd-2026-12-31",
-   "league": "NCAAB",
-   "title": "Bowie St. Bulldogs vs. Howard Bison",
-   "outcomes": [
-    "Bowie St. Bulldogs",
-    "Howard Bison"
-   ],
-   "eslug": "cbb-bowst-howrd-2026-12-31",
-   "screened_et": "2026-12-31 03:23:05 EST",
-   "screened_at": 1798705357.514636,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-lamon-old-2026-12-31",
-   "market_id": "7875757",
-   "tokens": [
-    "753791659741221492658070104859385938481193047296050068709270964130134622208",
-    "753791659741221492658070104859385938481193047296050068709270964130134622209"
-   ],
-   "token": "753791659741221492658070104859385938481193047296050068709270964130134622209",
-   "fav": "Old Dominion Monarchs",
-   "pregame": 0.905,
-   "start": 1798743600.0,
-   "start_et": "2026-12-31 14:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-lamon-old-2026-12-31",
-   "league": "NCAAB",
-   "title": "Louisiana-Monroe Warhawks vs. Old Dominion Monarchs",
-   "outcomes": [
-    "Louisiana-Monroe Warhawks",
-    "Old Dominion Monarchs"
-   ],
-   "eslug": "cbb-lamon-old-2026-12-31",
-   "screened_et": "2026-12-31 03:23:05 EST",
-   "screened_at": 1798705357.514636,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-pug-neom-2026-12-31",
-   "market_id": "7875788",
-   "tokens": [
-    "725558729549006377196949718788843644075331450706958248139840906671763226624",
-    "725558729549006377196949718788843644075331450706958248139840906671763226625"
-   ],
-   "token": "725558729549006377196949718788843644075331450706958248139840906671763226625",
-   "fav": "Omaha Mavericks",
-   "pregame": 0.989,
-   "start": 1798743600.0,
-   "start_et": "2026-12-31 14:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-pug-neom-2026-12-31",
-   "league": "NCAAB",
-   "title": "Park-Gilbert Buccaneers vs. Omaha Mavericks",
-   "outcomes": [
-    "Park-Gilbert Buccaneers",
-    "Omaha Mavericks"
-   ],
-   "eslug": "cbb-pug-neom-2026-12-31",
-   "screened_et": "2026-12-31 03:23:05 EST",
-   "screened_at": 1798705357.514636,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-concne-ndkst-2026-12-31",
-   "market_id": "7875789",
-   "tokens": [
-    "775724975862160221202445108631386683380848181356030298384872993150010916864",
-    "775724975862160221202445108631386683380848181356030298384872993150010916865"
-   ],
-   "token": "775724975862160221202445108631386683380848181356030298384872993150010916865",
-   "fav": "North Dakota State Bison",
-   "pregame": 0.981,
-   "start": 1798743600.0,
-   "start_et": "2026-12-31 14:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-concne-ndkst-2026-12-31",
-   "league": "NCAAB",
-   "title": "Concordia (NE) Bulldogs vs. North Dakota State Bison",
-   "outcomes": [
-    "Concordia (NE) Bulldogs",
-    "North Dakota State Bison"
-   ],
-   "eslug": "cbb-concne-ndkst-2026-12-31",
-   "screened_et": "2026-12-31 03:23:05 EST",
-   "screened_at": 1798705357.514636,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-msrst-smho-2026-12-31",
-   "market_id": "7875765",
-   "tokens": [
-    "854185494305957746855176837360585288261095211084384157202920822700341460992",
-    "854185494305957746855176837360585288261095211084384157202920822700341460993"
-   ],
-   "token": "854185494305957746855176837360585288261095211084384157202920822700341460993",
-   "fav": "Sam Houston Bearkats",
+   "token": "568593099865975182318239903106596252789866838602089082425179301302893543425",
+   "fav": "Baylor Bears",
    "pregame": 0.92,
-   "start": 1798749000.0,
-   "start_et": "2026-12-31 15:30:00 EST",
-   "url": "https://polymarket.com/event/cbb-msrst-smho-2026-12-31",
+   "start": 1798909200.0,
+   "start_et": "2027-01-02 12:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-kanst-bayl-2027-01-02",
    "league": "NCAAB",
-   "title": "Missouri State Bears vs. Sam Houston Bearkats",
+   "title": "Kansas State Wildcats vs. Baylor Bears",
    "outcomes": [
-    "Missouri State Bears",
-    "Sam Houston Bearkats"
+    "Kansas State Wildcats",
+    "Baylor Bears"
    ],
-   "eslug": "cbb-msrst-smho-2026-12-31",
-   "screened_et": "2026-12-31 03:23:05 EST",
-   "screened_at": 1798705357.514636,
+   "eslug": "cbb-kanst-bayl-2027-01-02",
+   "screened_et": "2027-01-01 18:30:50 EST",
+   "screened_at": 1798846225.4412954,
    "bet": false,
    "settled": false,
    "recorded": false
   },
   {
-   "key": "cbb-life-sdst-2026-12-31",
-   "market_id": "7875787",
+   "key": "cbb-duq-vcu-2027-01-02",
+   "market_id": "7917469",
    "tokens": [
-    "518413949787749535286022276153455406028420327003680622742638580117553545216",
-    "518413949787749535286022276153455406028420327003680622742638580117553545217"
+    "578825110016628243010193725513652228915870912332332683253809213830214975488",
+    "578825110016628243010193725513652228915870912332332683253809213830214975489"
    ],
-   "token": "518413949787749535286022276153455406028420327003680622742638580117553545217",
-   "fav": "San Diego State Aztecs",
-   "pregame": 0.9865,
-   "start": 1798754400.0,
-   "start_et": "2026-12-31 17:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-life-sdst-2026-12-31",
+   "token": "578825110016628243010193725513652228915870912332332683253809213830214975489",
+   "fav": "VCU Rams",
+   "pregame": 0.91,
+   "start": 1798911000.0,
+   "start_et": "2027-01-02 12:30:00 EST",
+   "url": "https://polymarket.com/event/cbb-duq-vcu-2027-01-02",
    "league": "NCAAB",
-   "title": "Life Pacific Warriors vs. San Diego State Aztecs",
+   "title": "Duquesne Dukes vs. VCU Rams",
    "outcomes": [
-    "Life Pacific Warriors",
-    "San Diego State Aztecs"
+    "Duquesne Dukes",
+    "VCU Rams"
    ],
-   "eslug": "cbb-life-sdst-2026-12-31",
-   "screened_et": "2026-12-31 03:23:05 EST",
-   "screened_at": 1798705357.514636,
+   "eslug": "cbb-duq-vcu-2027-01-02",
+   "screened_et": "2027-01-01 18:30:50 EST",
+   "screened_at": 1798846225.4412954,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-holy-amercn-2027-01-02",
+   "market_id": "7917290",
+   "tokens": [
+    "743045489583759439004500149366131472807680108980560700110671493698458484736",
+    "743045489583759439004500149366131472807680108980560700110671493698458484737"
+   ],
+   "token": "743045489583759439004500149366131472807680108980560700110671493698458484737",
+   "fav": "American Eagles",
+   "pregame": 0.92,
+   "start": 1798916400.0,
+   "start_et": "2027-01-02 14:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-holy-amercn-2027-01-02",
+   "league": "NCAAB",
+   "title": "Holy Cross Crusaders vs. American Eagles",
+   "outcomes": [
+    "Holy Cross Crusaders",
+    "American Eagles"
+   ],
+   "eslug": "cbb-holy-amercn-2027-01-02",
+   "screened_et": "2027-01-01 18:30:50 EST",
+   "screened_at": 1798846225.4412954,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-cah-duke-2027-01-02",
+   "market_id": "7917130",
+   "tokens": [
+    "531835792251179328393163759426001489514327228001522453158883398414931853312",
+    "531835792251179328393163759426001489514327228001522453158883398414931853313"
+   ],
+   "token": "531835792251179328393163759426001489514327228001522453158883398414931853313",
+   "fav": "Duke Blue Devils",
+   "pregame": 0.936,
+   "start": 1798917300.0,
+   "start_et": "2027-01-02 14:15:00 EST",
+   "url": "https://polymarket.com/event/cbb-cah-duke-2027-01-02",
+   "league": "NCAAB",
+   "title": "California Golden Bears vs. Duke Blue Devils",
+   "outcomes": [
+    "California Golden Bears",
+    "Duke Blue Devils"
+   ],
+   "eslug": "cbb-cah-duke-2027-01-02",
+   "screened_et": "2027-01-01 18:30:50 EST",
+   "screened_at": 1798846225.4412954,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cs2-imp11-dkr-2027-01-02",
+   "market_id": "8147512",
+   "tokens": [
+    "770952460893674456305871379731542108382749204249465706948413162780320858112",
+    "770952460893674456305871379731542108382749204249465706948413162780320858113"
+   ],
+   "token": "770952460893674456305871379731542108382749204249465706948413162780320858112",
+   "fav": "Imperial",
+   "pregame": 0.97,
+   "start": 1798923600.0,
+   "start_et": "2027-01-02 16:00:00 EST",
+   "url": "https://polymarket.com/event/cs2-imp11-dkr-2027-01-02",
+   "league": "Counter-Strike",
+   "title": "Counter-Strike: Imperial vs DKR (BO3) - RES Showdown South America Playoffs",
+   "outcomes": [
+    "Imperial",
+    "DKR"
+   ],
+   "eslug": "cs2-imp11-dkr-2027-01-02",
+   "screened_et": "2027-01-01 18:30:50 EST",
+   "screened_at": 1798846225.4412954,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-arpb-alaam-2027-01-02",
+   "market_id": "7917431",
+   "tokens": [
+    "480450889483849046422007468238235872546439955315624095261237944332410945536",
+    "480450889483849046422007468238235872546439955315624095261237944332410945537"
+   ],
+   "token": "480450889483849046422007468238235872546439955315624095261237944332410945537",
+   "fav": "Alabama A&M Bulldogs",
+   "pregame": 0.91,
+   "start": 1798927200.0,
+   "start_et": "2027-01-02 17:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-arpb-alaam-2027-01-02",
+   "league": "NCAAB",
+   "title": "Arkansas-Pine Bluff Golden Lions vs. Alabama A&M Bulldogs",
+   "outcomes": [
+    "Arkansas-Pine Bluff Golden Lions",
+    "Alabama A&M Bulldogs"
+   ],
+   "eslug": "cbb-arpb-alaam-2027-01-02",
+   "screened_et": "2027-01-01 18:30:50 EST",
+   "screened_at": 1798846225.4412954,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-gcan-ucdv-2027-01-02",
+   "market_id": "7917208",
+   "tokens": [
+    "573743799681042683198845716491903695706149791513855475012590783543566663680",
+    "573743799681042683198845716491903695706149791513855475012590783543566663681"
+   ],
+   "token": "573743799681042683198845716491903695706149791513855475012590783543566663680",
+   "fav": "Grand Canyon Antelopes",
+   "pregame": 0.9,
+   "start": 1798938000.0,
+   "start_et": "2027-01-02 20:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-gcan-ucdv-2027-01-02",
+   "league": "NCAAB",
+   "title": "Grand Canyon Antelopes vs. UC Davis Aggies",
+   "outcomes": [
+    "Grand Canyon Antelopes",
+    "UC Davis Aggies"
+   ],
+   "eslug": "cbb-gcan-ucdv-2027-01-02",
+   "screened_et": "2027-01-01 18:30:50 EST",
+   "screened_at": 1798846225.4412954,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-ill-wisc-2027-01-02",
+   "market_id": "7917328",
+   "tokens": [
+    "564993754227045663152308822280395243033789815396724094382736399967946014720",
+    "564993754227045663152308822280395243033789815396724094382736399967946014721"
+   ],
+   "token": "564993754227045663152308822280395243033789815396724094382736399967946014720",
+   "fav": "Illinois Fighting Illini",
+   "pregame": 0.9,
+   "start": 1798938000.0,
+   "start_et": "2027-01-02 20:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-ill-wisc-2027-01-02",
+   "league": "NCAAB",
+   "title": "Illinois Fighting Illini vs. Wisconsin Badgers",
+   "outcomes": [
+    "Illinois Fighting Illini",
+    "Wisconsin Badgers"
+   ],
+   "eslug": "cbb-ill-wisc-2027-01-02",
+   "screened_et": "2027-01-01 18:30:50 EST",
+   "screened_at": 1798846225.4412954,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-ndak-unlv-2027-01-02",
+   "market_id": "7917395",
+   "tokens": [
+    "902129555548411012354458287142340290249974067845500365970521440186919813120",
+    "902129555548411012354458287142340290249974067845500365970521440186919813121"
+   ],
+   "token": "902129555548411012354458287142340290249974067845500365970521440186919813121",
+   "fav": "UNLV Runnin' Rebels",
+   "pregame": 0.92,
+   "start": 1798938000.0,
+   "start_et": "2027-01-02 20:00:00 EST",
+   "url": "https://polymarket.com/event/cbb-ndak-unlv-2027-01-02",
+   "league": "NCAAB",
+   "title": "North Dakota Fighting Hawks vs. UNLV Runnin' Rebels",
+   "outcomes": [
+    "North Dakota Fighting Hawks",
+    "UNLV Runnin' Rebels"
+   ],
+   "eslug": "cbb-ndak-unlv-2027-01-02",
+   "screened_et": "2027-01-01 18:30:50 EST",
+   "screened_at": 1798846225.4412954,
    "bet": false,
    "settled": false,
    "recorded": false
