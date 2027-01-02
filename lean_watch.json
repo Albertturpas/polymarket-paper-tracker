@@ -1,10 +1,10 @@
 {
- "updated_et": "2027-01-01 18:30:50 EST",
- "updated_at": 1798846225.4412954,
- "count": 12,
+ "updated_et": "2027-01-01 22:37:53 EST",
+ "updated_at": 1798861052.2360203,
+ "count": 11,
  "by_league": {
   "Counter-Strike": 3,
-  "NCAAB": 9
+  "NCAAB": 8
  },
  "games": [
   {
@@ -27,8 +27,8 @@
     "madlikewizards"
    ],
    "eslug": "cs2-tyloo-mad11-2027-01-02",
-   "screened_et": "2027-01-01 18:30:50 EST",
-   "screened_at": 1798846225.4412954,
+   "screened_et": "2027-01-01 22:37:53 EST",
+   "screened_at": 1798861052.2360203,
    "bet": false,
    "settled": false,
    "recorded": false
@@ -42,7 +42,7 @@
    ],
    "token": "580754873434000994295431343957201019992729327794859864212156999220135460864",
    "fav": "BIG",
-   "pregame": 0.935,
+   "pregame": 0.925,
    "start": 1798884000.0,
    "start_et": "2027-01-02 05:00:00 EST",
    "url": "https://polymarket.com/event/cs2-big5-1113-2027-01-02",
@@ -53,8 +53,8 @@
     "1113"
    ],
    "eslug": "cs2-big5-1113-2027-01-02",
-   "screened_et": "2027-01-01 18:30:50 EST",
-   "screened_at": 1798846225.4412954,
+   "screened_et": "2027-01-01 22:37:53 EST",
+   "screened_at": 1798861052.2360203,
    "bet": false,
    "settled": false,
    "recorded": false
@@ -79,8 +79,8 @@
     "Syracuse Orange"
    ],
    "eslug": "cbb-gtech-syra-2027-01-02",
-   "screened_et": "2027-01-01 18:30:50 EST",
-   "screened_at": 1798846225.4412954,
+   "screened_et": "2027-01-01 22:37:53 EST",
+   "screened_at": 1798861052.2360203,
    "bet": false,
    "settled": false,
    "recorded": false
@@ -94,7 +94,7 @@
    ],
    "token": "568593099865975182318239903106596252789866838602089082425179301302893543425",
    "fav": "Baylor Bears",
-   "pregame": 0.92,
+   "pregame": 0.925,
    "start": 1798909200.0,
    "start_et": "2027-01-02 12:00:00 EST",
    "url": "https://polymarket.com/event/cbb-kanst-bayl-2027-01-02",
@@ -105,8 +105,8 @@
     "Baylor Bears"
    ],
    "eslug": "cbb-kanst-bayl-2027-01-02",
-   "screened_et": "2027-01-01 18:30:50 EST",
-   "screened_at": 1798846225.4412954,
+   "screened_et": "2027-01-01 22:37:53 EST",
+   "screened_at": 1798861052.2360203,
    "bet": false,
    "settled": false,
    "recorded": false
@@ -120,7 +120,7 @@
    ],
    "token": "578825110016628243010193725513652228915870912332332683253809213830214975489",
    "fav": "VCU Rams",
-   "pregame": 0.91,
+   "pregame": 0.915,
    "start": 1798911000.0,
    "start_et": "2027-01-02 12:30:00 EST",
    "url": "https://polymarket.com/event/cbb-duq-vcu-2027-01-02",
@@ -131,8 +131,8 @@
     "VCU Rams"
    ],
    "eslug": "cbb-duq-vcu-2027-01-02",
-   "screened_et": "2027-01-01 18:30:50 EST",
-   "screened_at": 1798846225.4412954,
+   "screened_et": "2027-01-01 22:37:53 EST",
+   "screened_at": 1798861052.2360203,
    "bet": false,
    "settled": false,
    "recorded": false
@@ -146,7 +146,7 @@
    ],
    "token": "743045489583759439004500149366131472807680108980560700110671493698458484737",
    "fav": "American Eagles",
-   "pregame": 0.92,
+   "pregame": 0.915,
    "start": 1798916400.0,
    "start_et": "2027-01-02 14:00:00 EST",
    "url": "https://polymarket.com/event/cbb-holy-amercn-2027-01-02",
@@ -157,8 +157,8 @@
     "American Eagles"
    ],
    "eslug": "cbb-holy-amercn-2027-01-02",
-   "screened_et": "2027-01-01 18:30:50 EST",
-   "screened_at": 1798846225.4412954,
+   "screened_et": "2027-01-01 22:37:53 EST",
+   "screened_at": 1798861052.2360203,
    "bet": false,
    "settled": false,
    "recorded": false
@@ -183,8 +183,34 @@
     "Duke Blue Devils"
    ],
    "eslug": "cbb-cah-duke-2027-01-02",
-   "screened_et": "2027-01-01 18:30:50 EST",
-   "screened_at": 1798846225.4412954,
+   "screened_et": "2027-01-01 22:37:53 EST",
+   "screened_at": 1798861052.2360203,
+   "bet": false,
+   "settled": false,
+   "recorded": false
+  },
+  {
+   "key": "cbb-bcook-flam-2027-01-02",
+   "market_id": "7917424",
+   "tokens": [
+    "787666166720510604964789205309622811125916329353221064878755735144396488704",
+    "787666166720510604964789205309622811125916329353221064878755735144396488705"
+   ],
+   "token": "787666166720510604964789205309622811125916329353221064878755735144396488704",
+   "fav": "Bethune-Cookman Wildcats",
+   "pregame": 0.92,
+   "start": 1798921800.0,
+   "start_et": "2027-01-02 15:30:00 EST",
+   "url": "https://polymarket.com/event/cbb-bcook-flam-2027-01-02",
+   "league": "NCAAB",
+   "title": "Bethune-Cookman Wildcats vs. Florida A&M Rattlers",
+   "outcomes": [
+    "Bethune-Cookman Wildcats",
+    "Florida A&M Rattlers"
+   ],
+   "eslug": "cbb-bcook-flam-2027-01-02",
+   "screened_et": "2027-01-01 22:37:53 EST",
+   "screened_at": 1798861052.2360203,
    "bet": false,
    "settled": false,
    "recorded": false
@@ -198,7 +224,7 @@
    ],
    "token": "770952460893674456305871379731542108382749204249465706948413162780320858112",
    "fav": "Imperial",
-   "pregame": 0.97,
+   "pregame": 0.971,
    "start": 1798923600.0,
    "start_et": "2027-01-02 16:00:00 EST",
    "url": "https://polymarket.com/event/cs2-imp11-dkr-2027-01-02",
@@ -209,8 +235,8 @@
     "DKR"
    ],
    "eslug": "cs2-imp11-dkr-2027-01-02",
-   "screened_et": "2027-01-01 18:30:50 EST",
-   "screened_at": 1798846225.4412954,
+   "screened_et": "2027-01-01 22:37:53 EST",
+   "screened_at": 1798861052.2360203,
    "bet": false,
    "settled": false,
    "recorded": false
@@ -235,60 +261,8 @@
     "Alabama A&M Bulldogs"
    ],
    "eslug": "cbb-arpb-alaam-2027-01-02",
-   "screened_et": "2027-01-01 18:30:50 EST",
-   "screened_at": 1798846225.4412954,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-gcan-ucdv-2027-01-02",
-   "market_id": "7917208",
-   "tokens": [
-    "573743799681042683198845716491903695706149791513855475012590783543566663680",
-    "573743799681042683198845716491903695706149791513855475012590783543566663681"
-   ],
-   "token": "573743799681042683198845716491903695706149791513855475012590783543566663680",
-   "fav": "Grand Canyon Antelopes",
-   "pregame": 0.9,
-   "start": 1798938000.0,
-   "start_et": "2027-01-02 20:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-gcan-ucdv-2027-01-02",
-   "league": "NCAAB",
-   "title": "Grand Canyon Antelopes vs. UC Davis Aggies",
-   "outcomes": [
-    "Grand Canyon Antelopes",
-    "UC Davis Aggies"
-   ],
-   "eslug": "cbb-gcan-ucdv-2027-01-02",
-   "screened_et": "2027-01-01 18:30:50 EST",
-   "screened_at": 1798846225.4412954,
-   "bet": false,
-   "settled": false,
-   "recorded": false
-  },
-  {
-   "key": "cbb-ill-wisc-2027-01-02",
-   "market_id": "7917328",
-   "tokens": [
-    "564993754227045663152308822280395243033789815396724094382736399967946014720",
-    "564993754227045663152308822280395243033789815396724094382736399967946014721"
-   ],
-   "token": "564993754227045663152308822280395243033789815396724094382736399967946014720",
-   "fav": "Illinois Fighting Illini",
-   "pregame": 0.9,
-   "start": 1798938000.0,
-   "start_et": "2027-01-02 20:00:00 EST",
-   "url": "https://polymarket.com/event/cbb-ill-wisc-2027-01-02",
-   "league": "NCAAB",
-   "title": "Illinois Fighting Illini vs. Wisconsin Badgers",
-   "outcomes": [
-    "Illinois Fighting Illini",
-    "Wisconsin Badgers"
-   ],
-   "eslug": "cbb-ill-wisc-2027-01-02",
-   "screened_et": "2027-01-01 18:30:50 EST",
-   "screened_at": 1798846225.4412954,
+   "screened_et": "2027-01-01 22:37:53 EST",
+   "screened_at": 1798861052.2360203,
    "bet": false,
    "settled": false,
    "recorded": false
@@ -302,7 +276,7 @@
    ],
    "token": "902129555548411012354458287142340290249974067845500365970521440186919813121",
    "fav": "UNLV Runnin' Rebels",
-   "pregame": 0.92,
+   "pregame": 0.93,
    "start": 1798938000.0,
    "start_et": "2027-01-02 20:00:00 EST",
    "url": "https://polymarket.com/event/cbb-ndak-unlv-2027-01-02",
@@ -313,8 +287,8 @@
     "UNLV Runnin' Rebels"
    ],
    "eslug": "cbb-ndak-unlv-2027-01-02",
-   "screened_et": "2027-01-01 18:30:50 EST",
-   "screened_at": 1798846225.4412954,
+   "screened_et": "2027-01-01 22:37:53 EST",
+   "screened_at": 1798861052.2360203,
    "bet": false,
    "settled": false,
    "recorded": false
